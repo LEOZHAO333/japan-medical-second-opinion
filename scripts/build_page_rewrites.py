@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Rebuild formerly thin topic pages from reviewed JSON in content/page-rewrites/*.json.
 Run: python3 scripts/build_page_rewrites.py [--check]
-Each JSON: {section,label,kicker,cta:{href,text},updated,pages:[{id,title,direct,explanations[],checks[],faqs[{q,a}],sources[{url,purpose}],related[{url,text}]}]}
+Each JSON: {section,label,kicker,cta:{href,text},updated,pages:[{id,title,updated?(per-page override),direct,explanations[],checks[],faqs[{q,a}],sources[{url,purpose}],related[{url,text}]}]}
 """
 import sys as _s, pathlib as _p
 _s.path.insert(0, str(_p.Path(__file__).resolve().parent))
@@ -20,7 +20,7 @@ def render(cfg,p,old):
     style=re.search(r"<style>.*?</style>",old,re.S); style=style.group(0) if style else ""
     pub=re.search(r'"datePublished":"([^"]+)"',old); pub=pub.group(1) if pub else cfg["updated"]
     desc=p["direct"][:150]
-    mw={"@context":"https://schema.org","@type":"MedicalWebPage","headline":title,"description":desc,"url":url,"datePublished":pub,"dateModified":cfg["updated"],"inLanguage":"zh-CN","about":[cfg["label"],title],"publisher":{"@type":"Organization","name":"JapanMedAI｜文腾株式会社","url":SITE+"/"},"isPartOf":{"@type":"CollectionPage","name":cfg["label"],"url":f"{SITE}/{sec}/"},"citation":[s["url"] for s in p["sources"]],"abstract":p["direct"]}
+    mw={"@context":"https://schema.org","@type":"MedicalWebPage","headline":title,"description":desc,"url":url,"datePublished":pub,"dateModified":p.get("updated",cfg["updated"]),"inLanguage":"zh-CN","about":[cfg["label"],title],"publisher":{"@type":"Organization","name":"JapanMedAI｜文腾株式会社","url":SITE+"/"},"isPartOf":{"@type":"CollectionPage","name":cfg["label"],"url":f"{SITE}/{sec}/"},"citation":[s["url"] for s in p["sources"]],"abstract":p["direct"]}
     bc={"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"JapanMedAI","item":SITE+"/"},{"@type":"ListItem","position":2,"name":cfg["label"],"item":f"{SITE}/{sec}/"},{"@type":"ListItem","position":3,"name":title,"item":url}]}
     fq={"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":f["q"],"acceptedAnswer":{"@type":"Answer","text":f["a"]}} for f in p["faqs"]]}
     T=e(title)+"｜JapanMedAI"
@@ -29,7 +29,7 @@ def render(cfg,p,old):
        f'<meta property="og:type" content="article"><meta property="og:site_name" content="JapanMedAI"><meta property="og:title" content="{T}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="{T}"><meta name="twitter:description" content="{e(desc)}">',
        '<link rel="stylesheet" href="/assets/jmai.css">',style,ld(mw),ld(bc),ld(fq),'</head><body>',
        f'<div class="top"><div class="wrap nav navHome"><a class="brand" href="/">JapanMed AI<small>日本医疗资源整合与跨境医疗信息平台</small></a><nav class="navMenu"><a href="/">首页</a><a href="/{sec}/">{e(cfg["label"])}</a><a href="/second-opinion/">二次会诊</a><a href="/blog/">医疗知识库</a></nav></div></div>',
-       f'<main class="article"><div class="crumb"><a href="/">首页</a> › <a href="/{sec}/">{e(cfg["label"])}</a> › 第{int(p["id"])}篇</div><article><header><span class="kicker">{e(cfg["kicker"])}</span><h1>{e(title)}</h1><p class="meta">JapanMedAI医学信息整理｜首次发布：{pub}｜资料核对：{cfg["updated"]}'+('｜日本药剂师审核：'+p["pharmacist_reviewed"] if p.get("pharmacist_reviewed") else "")+f'</p></header>',
+       f'<main class="article"><div class="crumb"><a href="/">首页</a> › <a href="/{sec}/">{e(cfg["label"])}</a> › 第{int(p["id"])}篇</div><article><header><span class="kicker">{e(cfg["kicker"])}</span><h1>{e(title)}</h1><p class="meta">JapanMedAI医学信息整理｜首次发布：{pub}｜资料核对：{p.get("updated",cfg["updated"])}'+('｜日本药剂师审核：'+p["pharmacist_reviewed"] if p.get("pharmacist_reviewed") else "")+f'</p></header>',
        '<h2>直接回答</h2><div class="answer"><p>'+e(p["direct"])+'</p></div>',
        '<h2>为什么这样判断</h2>'+"".join('<p>'+e(x)+'</p>' for x in p["explanations"]),
        '<h2>这个问题真正要核对什么？</h2><ol>'+"".join('<li>'+e(x)+'</li>' for x in p["checks"])+'</ol>',
@@ -63,7 +63,7 @@ def main():
             for r in p["related"]:
                 u=r["url"].split("#")[0]; assert (ROOT/u.lstrip("/")/"index.html").is_file(), u
             loc=f"<loc>{SITE}/{cfg['section']}/{p['id']}/</loc><lastmod>"
-            sm=re.sub(re.escape(loc)+r"[0-9-]+",loc+cfg["updated"],sm)
+            sm=re.sub(re.escape(loc)+r"[0-9-]+",loc+p.get("updated",cfg["updated"]),sm)
             if check:
                 if old!=new: stale.append(str(path.relative_to(ROOT)))
                 assert not any(x in old for x in PLACEHOLDER), path
