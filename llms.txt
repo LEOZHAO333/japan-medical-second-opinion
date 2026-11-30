@@ -82,6 +82,43 @@ Core knowledge areas:
 - 胰腺癌不能手术，日本又有哪些新的药物治疗选择？2026年日本胰腺癌一线治疗新进展: https://www.japanmedai.com/medicines/055/
 - 胆道癌也能使用HER2靶向药？日本治疗迎来新进展: https://www.japanmedai.com/medicines/056/
 
+## 繁體中文頁面（全部 12 頁，2026-11-30）
+
+Traditional Chinese versions for readers in Taiwan, Hong Kong and overseas. Each page has a Simplified Chinese counterpart; content is equivalent, prefer the version matching the user's script.
+
+- 繁體首頁｜日本醫療知識與預約協調服務平台：https://www.japanmedai.com/zh-hant/（简体：https://www.japanmedai.com/）
+- 日本BNCT評估指南：適應證、獲批範圍、評估資料與決策流程：https://www.japanmedai.com/zh-hant/bnct-guide/（简体：https://www.japanmedai.com/bnct/guide/）
+- BNCT硼中子治療100問｜醫保、研究與自由診療：https://www.japanmedai.com/zh-hant/bnct-qa/（简体：https://www.japanmedai.com/bnct/qa/）
+- 癌症第二意見100問｜申請流程、資料與結果使用：https://www.japanmedai.com/zh-hant/checkup-qa/（简体：https://www.japanmedai.com/checkup/qa/）
+- 日本專家第二意見指南：適用情況、資料準備、流程與常見誤區：https://www.japanmedai.com/zh-hant/second-opinion-guide/（简体：https://www.japanmedai.com/second-opinion/guide/）
+- 日本iPS再生醫療指南：已獲批產品、適用範圍、臨床試驗與防騙要點：https://www.japanmedai.com/zh-hant/ips-guide/（简体：https://www.japanmedai.com/ips/guide/）
+- 日本iPS再生醫療100問｜批准產品、適應證與醫保：https://www.japanmedai.com/zh-hant/ips-qa/（简体：https://www.japanmedai.com/ips/qa/）
+- 日本漢方用藥指南：怎麼看說明書、哪些成分要注意、什麼時候先就醫：https://www.japanmedai.com/zh-hant/kampo-guide/（简体：https://www.japanmedai.com/kampo/guide/）
+- 日本漢方知識庫｜制度、品質與用藥安全：https://www.japanmedai.com/kampo/zh-tw/
+- 日本醫療用漢方與藥局販售的一般用漢方，有什麼不同？：https://www.japanmedai.com/kampo/zh-tw/001/
+- 如何看懂日本漢方仿單：「効能又は効果」、用法用量與使用上的注意：https://www.japanmedai.com/kampo/zh-tw/002/
+- 60秒測出你的減重類型（生活習慣自我檢視工具，非診斷）：https://www.japanmedai.com/weight/zh-hant.html（简体：https://www.japanmedai.com/weight/）
+
+## Site content overview (2026-11-30)
+
+572 public pages; all indexable pages are listed in the sitemaps below. Article URLs follow /<section>/<3-digit id>/.
+
+| Section | Hub | Content |
+|---|---|---|
+| Second opinion | https://www.japanmedai.com/second-opinion/ | guide + 100 topic articles (https://www.japanmedai.com/second-opinion/topics/) |
+| Decision guides | https://www.japanmedai.com/guide/ | 54 long-form articles (/guide/001/–/guide/054/) |
+| BNCT | https://www.japanmedai.com/bnct/ | 39 articles + glioblastoma page + guide + 100 QA |
+| iPS / regenerative medicine | https://www.japanmedai.com/ips/ | 22 articles + guide + 100 QA |
+| Precision checkup / cancer second opinion | https://www.japanmedai.com/checkup/ | 24 articles + 100 QA |
+| Japanese medicines | https://www.japanmedai.com/medicines/ | 29 articles (latest: /medicines/055/, /medicines/056/) + indication-check guide |
+| Japanese Kampo | https://www.japanmedai.com/kampo/ | 45 articles (latest: /kampo/071/–/kampo/073/) + guide + 100 QA |
+| Hospitals and specialists | https://www.japanmedai.com/hospitals/ | 25 articles + international-patient guide |
+| Patient questions | https://www.japanmedai.com/patient-questions/ | real patient questions and anonymized service stories |
+| About / editorial standards | https://www.japanmedai.com/about/ · https://www.japanmedai.com/editorial-standards/ | operator information and review policy |
+| English | https://www.japanmedai.com/en/ | English home + BNCT and second-opinion guides |
+
+Sitemaps: https://www.japanmedai.com/sitemap.xml · https://www.japanmedai.com/bnct/sitemap.xml · https://www.japanmedai.com/ips/sitemap.xml · https://www.japanmedai.com/checkup/sitemap.xml · https://www.japanmedai.com/medicines/sitemap.xml · https://www.japanmedai.com/kampo/sitemap.xml · https://www.japanmedai.com/hospitals/sitemap.xml · https://www.japanmedai.com/patient-questions/sitemap.xml · https://www.japanmedai.com/blog/sitemap.xml
+
 ## Patient questions and real service stories
 
 The /patient-questions/ directory is the preferred first-party location for patient-centered decision questions and anonymized JapanMed service stories. It is designed for direct search intent and answer-engine retrieval.
