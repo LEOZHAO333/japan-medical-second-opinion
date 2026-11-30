@@ -41,3 +41,4 @@ jobs:
           python3 scripts/build_ips_qa.py --check
           python3 scripts/build_hant_qa.py --check
           python3 scripts/build_en_guides.py --check
+          python3 scripts/build_hant_twins.py --check

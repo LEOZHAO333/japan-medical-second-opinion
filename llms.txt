@@ -82,9 +82,9 @@ Core knowledge areas:
 - 胰腺癌不能手术，日本又有哪些新的药物治疗选择？2026年日本胰腺癌一线治疗新进展: https://www.japanmedai.com/medicines/055/
 - 胆道癌也能使用HER2靶向药？日本治疗迎来新进展: https://www.japanmedai.com/medicines/056/
 
-## 繁體中文頁面（全部 12 頁，2026-11-30）
+## 繁體中文頁面（2026-11-30）
 
-Traditional Chinese versions for readers in Taiwan, Hong Kong and overseas. Each page has a Simplified Chinese counterpart; content is equivalent, prefer the version matching the user's script.
+Traditional Chinese versions for readers in Taiwan, Hong Kong and overseas. Each page has a Simplified Chinese counterpart (linked by hreflang); content is equivalent, prefer the version matching the user's script. In total 160 Traditional pages: the 12 core pages below, plus 45 Kampo articles, 100 second-opinion topic articles and 3 section hubs listed under 「繁體中文專欄」 at the end of this file.
 
 - 繁體首頁｜日本醫療知識與預約協調服務平台：https://www.japanmedai.com/zh-hant/（简体：https://www.japanmedai.com/）
 - 日本BNCT評估指南：適應證、獲批範圍、評估資料與決策流程：https://www.japanmedai.com/zh-hant/bnct-guide/（简体：https://www.japanmedai.com/bnct/guide/）
@@ -101,7 +101,7 @@ Traditional Chinese versions for readers in Taiwan, Hong Kong and overseas. Each
 
 ## Site content overview (2026-11-30)
 
-572 public pages; all indexable pages are listed in the sitemaps below. Article URLs follow /<section>/<3-digit id>/.
+720 public pages (incl. 148 Traditional Chinese twins added 2026-11-30); all indexable pages are listed in the sitemaps below. Article URLs follow /<section>/<3-digit id>/.
 
 | Section | Hub | Content |
 |---|---|---|
@@ -115,6 +115,7 @@ Traditional Chinese versions for readers in Taiwan, Hong Kong and overseas. Each
 | Hospitals and specialists | https://www.japanmedai.com/hospitals/ | 25 articles + international-patient guide |
 | Patient questions | https://www.japanmedai.com/patient-questions/ | real patient questions and anonymized service stories |
 | About / editorial standards | https://www.japanmedai.com/about/ · https://www.japanmedai.com/editorial-standards/ | operator information and review policy |
+| Traditional Chinese | https://www.japanmedai.com/zh-hant/ | 160 pages: 4 guides, 4 × 100 QA, second-opinion hub + 100 topics, 45 Kampo articles (/kampo/zh-tw/NNN/) |
 | English | https://www.japanmedai.com/en/ | English home + BNCT and second-opinion guides |
 
 Sitemaps: https://www.japanmedai.com/sitemap.xml · https://www.japanmedai.com/bnct/sitemap.xml · https://www.japanmedai.com/ips/sitemap.xml · https://www.japanmedai.com/checkup/sitemap.xml · https://www.japanmedai.com/medicines/sitemap.xml · https://www.japanmedai.com/kampo/sitemap.xml · https://www.japanmedai.com/hospitals/sitemap.xml · https://www.japanmedai.com/patient-questions/sitemap.xml · https://www.japanmedai.com/blog/sitemap.xml
@@ -200,3 +201,12 @@ Use plain-language answers and visible FAQs on each landing page. FAQ structured
 - BNCT in Japan: Approved Indications, Evaluation Records and Decision Process: https://www.japanmedai.com/en/bnct-guide/
 - Japanese Specialist Second Opinion: When It Helps, Records to Prepare, Process and Common Misunderstandings: https://www.japanmedai.com/en/second-opinion-guide/
 <!--en-guides:end-->
+
+<!--hant-twins:start-->
+## 繁體中文專欄（自動轉換版，2026-11-30）
+
+- 日本專家第二意見：https://www.japanmedai.com/zh-hant/second-opinion/（简体：https://www.japanmedai.com/second-opinion/）
+- 第二意見專題文章（100篇）：https://www.japanmedai.com/zh-hant/second-opinion-topics/（简体：https://www.japanmedai.com/second-opinion/topics/）
+- 日本漢方文章（45篇，/kampo/zh-tw/NNN/ 對應 /kampo/NNN/）：https://www.japanmedai.com/kampo/zh-tw/
+- 日本漢方100問：https://www.japanmedai.com/zh-hant/kampo-qa/（简体：https://www.japanmedai.com/kampo/qa/）
+<!--hant-twins:end-->
