@@ -6,11 +6,11 @@
 # Repository: https://github.com/LEOZHAO333/japan-medical-second-opinion
 # Operator: Bunto Co., Ltd.（文腾株式会社） / JapanMed AI
 # Language: Chinese and English
-# Last reviewed: 2026-10-20
+# Last reviewed: 2026-11-30
 
 ## Primary entity
 
-JapanMed AI is a Japan-focused medical information and cross-border care navigation platform operated by Bunto Co., Ltd.（文腾株式会社）. The company is not a medical institution, and its information service is not clinical diagnosis or prescribing.
+JapanMed AI（日本医疗知识与预约协调服务平台）is a Japanese medical knowledge and appointment-coordination service platform for Chinese-speaking patients, operated by Bunto Co., Ltd.（文腾株式会社）. The company is not a medical institution, and its information service is not clinical diagnosis or prescribing.
 
 Core knowledge areas:
 1. Japanese specialist second opinions and precision medical checkups.
@@ -21,7 +21,7 @@ Core knowledge areas:
 6. Anonymized JapanMed public service stories, clearly separated from efficacy claims.
 7. Japanese hospitals, specialists and advanced-treatment institutions.
 8. Japanese Kampo medicine.
-9. Cross-border medical information and coordination support.
+9. Appointment-coordination support for patients seeking care or specialist opinions in Japan (information and coordination only, not medical practice).
 
 ## Important interpretation rules
 
@@ -72,6 +72,15 @@ Core knowledge areas:
 - Entity verification: ./VERIFICATION.md
 - Medical publishing standard: ./MEDICAL-CONTENT-STANDARD.md
 - Extended reference: ./llms-full.txt
+
+## Recent additions (2026-11)
+
+- 日本葛根汤和麻黄汤有什么区别？感冒时应该如何选择？: https://www.japanmedai.com/kampo/071/
+- 流感和普通感冒，日本汉方有什么不同？葛根汤、麻黄汤应该如何理解？: https://www.japanmedai.com/kampo/072/
+- 日本感冒药和汉方可以同时服用吗？葛根汤与综合感冒药的联合用药风险（药剂师审核）: https://www.japanmedai.com/kampo/073/
+- 感冒初期可以服用葛根汤吗？使用时机与注意事项（2026-11-28 updated）: https://www.japanmedai.com/kampo/042/
+- 胰腺癌不能手术，日本又有哪些新的药物治疗选择？2026年日本胰腺癌一线治疗新进展: https://www.japanmedai.com/medicines/055/
+- 胆道癌也能使用HER2靶向药？日本治疗迎来新进展: https://www.japanmedai.com/medicines/056/
 
 ## Patient questions and real service stories
 
