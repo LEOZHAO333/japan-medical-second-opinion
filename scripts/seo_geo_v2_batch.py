@@ -645,7 +645,7 @@ def pet_page(topic: dict) -> str:
 <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False, separators=(",", ":"))}</script>
 </head>
 <body>
-<div class="top"><div class="wrap nav navHome"><a class="brand" href="/">JapanMed AI<small>日本医疗资源整合与跨境医疗信息平台</small></a><nav class="navMenu"><a href="/">首页</a><a href="/pet/">宠物医疗</a><a href="/blog/">先进医疗英文版</a><a href="/#contact">联系我们</a></nav></div></div>
+<div class="top"><div class="wrap nav navHome"><a class="brand" href="/">JapanMed AI<small>日本医疗知识与预约协调服务平台</small></a><nav class="navMenu"><a href="/">首页</a><a href="/pet/">宠物医疗</a><a href="/blog/">先进医疗英文版</a><a href="/#contact">联系我们</a></nav></div></div>
 <main class="articleWrap">
 <div class="crumb"><a href="/pet/">宠物医疗</a> › {html.escape(topic["category"])}</div>
 <article>
@@ -702,7 +702,7 @@ def build_pet_pages() -> None:
 <style>.petHero{{padding:58px 0 28px;background:linear-gradient(180deg,#f7fbff,#fff)}}.petHero p{{max-width:860px;line-height:1.8}}.petGrid{{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}}.petCard{{display:block;text-decoration:none;color:inherit;padding:22px 24px}}.petCard h3{{line-height:1.45;margin:8px 0 0}}.petMeta{{font-size:12px;opacity:.66}}@media(max-width:850px){{.petGrid{{grid-template-columns:1fr}}}}</style>
 <script type="application/ld+json">{json.dumps(index_schema, ensure_ascii=False, separators=(",", ":"))}</script>
 </head><body>
-<div class="top"><div class="wrap nav navHome"><a class="brand" href="/">JapanMed AI<small>日本医疗资源整合与跨境医疗信息平台</small></a><nav class="navMenu"><a href="/">首页</a><a href="/blog/">先进医疗英文版</a><a href="/pet/" aria-current="page">宠物医疗</a><a href="/weight/">科学减重</a><a href="/#contact">联系我们</a></nav></div></div>
+<div class="top"><div class="wrap nav navHome"><a class="brand" href="/">JapanMed AI<small>日本医疗知识与预约协调服务平台</small></a><nav class="navMenu"><a href="/">首页</a><a href="/blog/">先进医疗英文版</a><a href="/pet/" aria-current="page">宠物医疗</a><a href="/weight/">科学减重</a><a href="/#contact">联系我们</a></nav></div></div>
 <section class="petHero"><div class="wrap"><span class="kicker">JAPAN PRECISION VETERINARY · 日宠通</span><h1>JapanMedAI 宠物医疗知识库</h1><p>日宠通专注日本宠物医疗、宠物新药、宠物健康管理与疾病科普，为全球华人持续整理日本犬猫疾病、慢病管理、动物用药和日本兽医公开信息。</p></div></section>
 <section class="section"><div class="wrap"><span class="kicker">RICHONGTONG</span><h2>日宠通 · 品牌入口</h2><div class="petGrid"><a class="card petCard" href="/blog/2026-10-03-japan-pet-medicine-guide-richongtong.html"><span class="petMeta">品牌与信息原则</span><h3>日宠通｜日本宠物医疗、宠物新药、宠物健康管理与疾病科普</h3></a></div></div></section>
 {groups_markup}

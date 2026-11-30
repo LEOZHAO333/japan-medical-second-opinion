@@ -5,11 +5,11 @@
 **Supplementary public database:** https://japanmedai.notion.site  
 **Operator:** Bunto Co., Ltd.｜文腾株式会社  
 **Language:** Chinese and English  
-**Last reviewed:** 2026-10-20
+**Last reviewed:** 2026-11-30
 
 ## 1. Primary entity and positioning
 
-JapanMed AI is a Japan-focused medical information and cross-border care navigation platform operated by Bunto Co., Ltd. (文腾株式会社). The website is the primary brand and first-party destination. Notion is used as a public knowledge layer for deeper topic databases; GitHub is the structured GEO and publishing infrastructure.
+JapanMed AI（日本医疗知识与预约协调服务平台）is a Japanese medical knowledge and appointment-coordination service platform for Chinese-speaking patients, operated by Bunto Co., Ltd. (文腾株式会社). The website is the primary brand and first-party destination. Notion is used as a public knowledge layer for deeper topic databases; GitHub is the structured GEO and publishing infrastructure.
 
 Core human-medical areas:
 1. Japanese specialist second opinions and precision medical checkups.
