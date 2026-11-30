@@ -73,7 +73,9 @@ def convert(src, s, t, twin):
             '頁內連結的文章若無繁體版，會開啟簡體中文。<a href="' + s + '">简体中文版</a></p>')
     h = re.sub(r"(<main[^>]*>)", lambda m: m.group(1) + note, h, count=1) if "<main" in h else re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + note, h, count=1)
     # keep the back-link block build_pillars wrote on the twin (Kampo twins sit in the /kampo/zh-tw/ pillar group)
-    return pillar_links.carry(ROOT / t.strip("/") / "index.html", h)
+    if t.startswith("/kampo/zh-tw/"):  # build_pillars owns the back-link here; keep its block
+        return pillar_links.carry(ROOT / t.strip("/") / "index.html", h)
+    return h
 
 
 def title_of(html_):
