@@ -23,11 +23,9 @@ _cc = None
 
 
 def hant(text):
-    global _cc
-    if _cc is None:
-        import opencc
-        _cc = opencc.OpenCC("s2twp")
-    return _cc.convert(text).replace("釋出", "發布").replace("稽核", "審核")
+    """Simplified → Traditional for Taiwan readers (medical-safe; see scripts/hant_tw.py)."""
+    from hant_tw import to_tw
+    return to_tw(text)
 
 
 def ld(o):

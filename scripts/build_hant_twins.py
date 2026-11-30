@@ -3,7 +3,7 @@
 
 Run after the simplified generators: python3 scripts/build_hant_twins.py [--check]
 
-Twins (OpenCC s2tw + Taiwan wording whitelist; page handling as build_hant_qa.py):
+Twins (Taiwan wording via scripts/hant_tw.py; page handling as build_hant_qa.py):
   /kampo/NNN/                  -> /kampo/zh-tw/NNN/        (kampo/sitemap.xml; listed on /kampo/zh-tw/)
   /kampo/qa/                   -> /zh-hant/kampo-qa/
   /second-opinion/             -> /zh-hant/second-opinion/
@@ -19,28 +19,10 @@ import pathlib, re, sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import pillar_links  # noqa: E402
-from build_pillars import sync_sitemap, marker_sync, SITE  # noqa: E402
+from build_pillars import hant, sync_sitemap, marker_sync, SITE  # noqa: E402  (hant = scripts/hant_tw.py)
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 LASTMOD = "2026-11-30"
-# Medical text: OpenCC s2tw (characters + Taiwan variants only), then a short whitelist of Taiwan wording.
-# Not s2twp: its IT phrase table turns 局部→區域性, 图像→影象, 类型→型別, 项目→專案, 文件→檔案, 对象→物件, 支持→支援.
-TW_WORDS = [("信息", "資訊"), ("視頻", "影片"), ("鏈接", "連結"), ("網絡", "網路"), ("默認", "預設"), ("軟件", "軟體"),
-            ("屏幕", "螢幕"), ("打印", "列印"), ("發佈", "發布"), ("酰", "醯")]
-_cc = None
-
-
-def hant(text):
-    global _cc
-    if _cc is None:
-        import opencc
-        _cc = opencc.OpenCC("s2tw")
-    out = _cc.convert(text)
-    for a, b in TW_WORDS:
-        out = out.replace(a, b)
-    return out
-
-
 def indexable(rel):
     p = ROOT / rel
     if not p.is_file():
