@@ -14,7 +14,7 @@ TW_TERMS = [
     ("家庭醫生", "家庭醫師"), ("醫生", "醫師"), ("護士", "護理師"), ("藥劑師", "藥師"),
     ("藥店", "藥局"), ("藥房", "藥局"), ("醫保", "健保"),
     # --- visits and follow-up
-    ("隨訪", "追蹤"), ("複診", "回診"), ("體檢", "健檢"), ("篩查", "篩檢"), ("並發症", "併發症"),
+    ("隨訪", "追蹤"), ("複診", "回診"), ("篩查", "篩檢"), ("並發症", "併發症"),
     # --- tests and imaging
     ("超聲波", "超音波"), ("超聲", "超音波"), ("B超", "超音波"), ("核磁共振", "磁振造影"),
     ("內窺鏡", "內視鏡"), ("內鏡", "內視鏡"), ("造影劑", "顯影劑"),
@@ -47,6 +47,16 @@ TW_TERMS = [
 ]
 # undo 質量→品質 where 質量 means mass (BMI = 身體質量指數 in Taiwan)
 POST_FIX = [("體品質指數", "身體質量指數"), ("身身體質量", "身體質量"), ("平臺", "平台"), ("瞭解", "了解")]
+# OpenCC s2tw mis-conversions (发红→髮紅, 只是→隻是, 表现→錶現, 和面部→和麵部 ...) and guarded rules.
+# 體檢→健檢 must not touch 身體檢查 / 抗體檢測 (round-2 bug found 2026-12-01).
+CHAR_FIX = [("錶現", "表現"), ("錶示", "表示"), ("排洩", "排泄"), ("和麵", "和面"), ("頻髮", "頻發"), ("繼髮", "繼發"),
+            ("衝淨", "沖淨"), ("衝洗", "沖洗")]
+REGEX = [
+    (r"(?<![身抗整])體檢(?![測查驗])", "健檢"),
+    (r"髮(?=[紅紫炎癢黃白燒情抖熱黑青硬燙作病])", "發"),
+    (r"(?<![一兩二三四五六七八九十每幾另哪某這那多單整])隻", "只"),
+    (r"(?<!子)宮頸", "子宮頸"),
+]
 _cc = None
 
 
@@ -56,9 +66,12 @@ def to_tw(text):
         import opencc
         _cc = opencc.OpenCC("s2tw")
     out = _cc.convert(text)
+    for a, b in CHAR_FIX:
+        out = out.replace(a, b)
     for a, b in TW_TERMS:
         out = out.replace(a, b)
-    out = re.sub(r"(?<!子)宮頸", "子宮頸", out)
+    for pat, rep in REGEX:
+        out = re.sub(pat, rep, out)
     for a, b in POST_FIX:
         out = out.replace(a, b)
     return out
