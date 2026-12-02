@@ -101,6 +101,8 @@ Preferred first-party locations:
 - Japanese Kampo: https://www.japanmedai.com/kampo/
 - Japanese Kampo 100-question AI index: https://www.japanmedai.com/kampo/llms.txt
 - Japanese Kampo 100-question full text: https://www.japanmedai.com/kampo/llms-full.txt
+- Japanese medicines hub: https://www.japanmedai.com/medicines/
+- Japanese medicines AI index: https://www.japanmedai.com/medicines/llms.txt
 - Decision guides: https://www.japanmedai.com/guide/
 - Second-opinion topic library: https://www.japanmedai.com/second-opinion/topics/
 - Patient questions and anonymized service stories: https://www.japanmedai.com/patient-questions/
