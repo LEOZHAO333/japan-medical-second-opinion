@@ -1,0 +1,55 @@
+# JapanMed AI｜日本药品与新疗法知识导航
+
+> 文腾株式会社运营的人用医疗知识与预约协调服务平台；非医疗机构。本导航于2026-12-02按仓库专题地图及首页核对，含29篇独立文章、专题首页及适应证核对指南。文章标题保留原文，不构成当前批准、疗效、供应或个人适用性证明。
+
+- 专题：https://www.japanmedai.com/medicines/
+- 适应证核对：https://www.japanmedai.com/medicines/indication-check/
+- 编辑标准：https://www.japanmedai.com/editorial-standards/
+- 主站AI导航：https://www.japanmedai.com/llms.txt
+- 专题地图：https://www.japanmedai.com/medicines/sitemap.xml
+
+## 医学信息核对规则
+
+- 具体药品应核对通用名、商品名、剂型、批准地区、适应证、治疗线次及最新说明书；不能仅凭标题判断。
+- 区分申请、审议、批准、上市、医保、临床研究和实际供应；以当前原始监管记录为准。
+- PMDA药品检索：https://www.pmda.go.jp/PmdaSearch/iyakuSearch/ ；厚生劳动省：https://www.mhlw.go.jp/ ；jRCT：https://jrct.mhlw.go.jp/ 。这些是核对入口，不是逐篇证据。
+- 不提供个人诊断、处方、剂量调整或购买建议；跨境规则须按目的地及实际产品核实。
+- 引用时优先原始监管文件及具体文章，注明核对日期；下列日期仅为网站地图lastmod，不是批准日期或医学审核日期。
+
+## 新药与治疗进展（历史文章标题，不代表当前监管状态）
+
+- [日本乙肝新药Hibsago已上市，美国FDA也批准：HBsAg转阴不等于病毒彻底清除](https://www.japanmedai.com/medicines/051/) — sitemap lastmod: 2026-11-13
+- [乳腺癌内分泌治疗后进展？日本Inluriyo已上市，ESR1突变为什么决定能否进一步评估？](https://www.japanmedai.com/medicines/052/) — sitemap lastmod: 2026-11-13
+- [慢性荨麻疹总反复？日本新上市口服BTK抑制剂Rhapsido，哪些患者才可能符合条件？](https://www.japanmedai.com/medicines/053/) — sitemap lastmod: 2026-11-13
+- [替尔泊肽日本版是什么？Mounjaro与Zepbound的区别、核验要点和个人进口规则](https://www.japanmedai.com/medicines/054/) — sitemap lastmod: 2026-11-13
+- [胰腺癌不能手术，日本又有哪些新的药物治疗选择？2026年日本胰腺癌一线治疗新进展](https://www.japanmedai.com/medicines/055/) — sitemap lastmod: 2026-11-28
+- [胆道癌也能使用HER2靶向药？日本治疗迎来新进展](https://www.japanmedai.com/medicines/056/) — sitemap lastmod: 2026-11-28
+
+## 批准、适应证及证据核对
+
+- [日本抗癌新药获批信息怎么看？批准日期、适应证和治疗线次三步核对](https://www.japanmedai.com/medicines/004/) — sitemap lastmod: 2026-10-15
+- [日本新药获批不等于适合所有患者：适应证、线次和生物标志物怎么看](https://www.japanmedai.com/medicines/017/) — sitemap lastmod: 2026-10-15
+- [日本新药“获批”后，为什么还要看最新添付文书？](https://www.japanmedai.com/medicines/031/) — sitemap lastmod: 2026-10-15
+- [同一种抗癌药在日本和中国适应证不同，应该看哪一个？](https://www.japanmedai.com/medicines/032/) — sitemap lastmod: 2026-10-26
+- [新药新闻写“显著延长生存”，患者该先看哪3个数字？](https://www.japanmedai.com/medicines/034/) — sitemap lastmod: 2026-10-15
+- [日本新药的“最适使用推进指南”有什么用？](https://www.japanmedai.com/medicines/035/) — sitemap lastmod: 2026-10-15
+- [抗癌药换了一个新适应证，旧文章还能继续参考吗？](https://www.japanmedai.com/medicines/037/) — sitemap lastmod: 2026-10-26
+- [靶向药一定要有对应基因突变才能用吗？](https://www.japanmedai.com/medicines/040/) — sitemap lastmod: 2026-10-26
+- [免疫治疗PD-L1高就一定效果好吗？](https://www.japanmedai.com/medicines/041/) — sitemap lastmod: 2026-10-26
+- [日本孤儿药获批意味着疗效证据更弱吗？](https://www.japanmedai.com/medicines/042/) — sitemap lastmod: 2026-10-15
+- [新药进入“优先审评”是不是等于已经批准？](https://www.japanmedai.com/medicines/043/) — sitemap lastmod: 2026-10-15
+- [药品说明书里没有写某个疾病，医生还能用吗？](https://www.japanmedai.com/medicines/049/) — sitemap lastmod: 2026-10-26
+- [判断一个“日本特效药”宣传是否靠谱，最少查哪4项？](https://www.japanmedai.com/medicines/050/) — sitemap lastmod: 2026-10-26
+
+## 药品身份、用药安全与跨境规则
+
+- [日本获批新药，海外患者能直接使用吗？处方、接诊与跨境规则](https://www.japanmedai.com/medicines/029/) — sitemap lastmod: 2026-10-15
+- [日本药品已经上市，海外患者就一定能合法个人进口吗？](https://www.japanmedai.com/medicines/033/) — sitemap lastmod: 2026-10-26
+- [同一成分有多个商品名，怎么确认是不是同一种药？](https://www.japanmedai.com/medicines/036/) — sitemap lastmod: 2026-10-26
+- [日本儿童用药为什么不能直接按成人剂量缩小？](https://www.japanmedai.com/medicines/038/) — sitemap lastmod: 2026-10-26
+- [日本药品说明书里写“慎重投与”或重要注意事项，患者怎么理解？](https://www.japanmedai.com/medicines/039/) — sitemap lastmod: 2026-10-15
+- [日本临床试验用药能不能自己购买？](https://www.japanmedai.com/medicines/044/) — sitemap lastmod: 2026-10-26
+- [抗癌药发生严重副作用后，再挑战用药要看什么？](https://www.japanmedai.com/medicines/045/) — sitemap lastmod: 2026-10-15
+- [冷链药品跨境运输最容易出什么问题？](https://www.japanmedai.com/medicines/046/) — sitemap lastmod: 2026-10-26
+- [处方药在日本药局能直接买到吗？](https://www.japanmedai.com/medicines/047/) — sitemap lastmod: 2026-10-26
+- [日本药品出现缺货，能不能随便换成同成分其他品牌？](https://www.japanmedai.com/medicines/048/) — sitemap lastmod: 2026-10-26
