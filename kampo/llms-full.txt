@@ -3,7 +3,11 @@
 > 内容版本：2026-10-20。以下100题已完成编辑复核；不代表临床医生逐题终审。来源中 PMDA 药品检索首页仅是检索入口，不是特定制剂的直接仿单链接。具体产品效能、组成、禁忌和警示须按该产品最新版仿单复核。
 
 - 官网专题：https://www.japanmedai.com/kampo/
-- 已有公开文章：https://www.japanmedai.com/kampo/031/ 至 https://www.japanmedai.com/kampo/070/（40篇已有独立网页；不能据此推断本100题均有独立网页）
+- 已有独立文章：专题地图列出45个简体文章网址与47个繁体文章网址（导航核对：2026-12-02；不代表搜索引擎已收录）。繁体47篇＝45篇简体文章的对应繁体版＋2篇仅有繁体版的台湾向文章（/kampo/zh-tw/001/、/kampo/zh-tw/002/）。100问仍按主题聚合，不等于100个独立文章网页。
+- 繁體中文文章入口：https://www.japanmedai.com/kampo/zh-tw/
+- 繁體中文100問：https://www.japanmedai.com/zh-hant/kampo-qa/
+- 汉方阅读指南：https://www.japanmedai.com/kampo/guide/
+- 专题网站地图：https://www.japanmedai.com/kampo/sitemap.xml
 - 日本药品官方检索：https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
 - 日本东洋医学会 EKAT：https://www.jsom.or.jp/ebm/ekat/
 - 日本东洋医学会 KCPG：https://www.jsom.or.jp/ebm/cpg/
@@ -860,3 +864,29 @@
 - 流感和普通感冒，日本汉方有什么不同？葛根汤、麻黄汤应该如何理解？：https://www.japanmedai.com/kampo/072/
 - 日本感冒药和汉方可以同时服用吗？葛根汤与综合感冒药的联合用药风险：https://www.japanmedai.com/kampo/073/
 <!-- kampo-articles:end -->
+
+## 已发布简体文章导航：早期文章（按专题网站地图核对）
+
+- 本节列出 010、011、031–050 共22篇；051 起的23篇见上方由网站生成器自动同步的区块，合计45篇简体独立文章。
+- [日本处方级汉方怎么查适应证？别只看“主治疾病速查表”](https://www.japanmedai.com/kampo/010/)
+- [日本医保汉方和药店OTC汉方有什么区别](https://www.japanmedai.com/kampo/011/)
+- [日本处方汉方和药妆店汉方，最大的区别是什么？](https://www.japanmedai.com/kampo/031/)
+- [同名汉方方剂，不同厂家成分一定一样吗？](https://www.japanmedai.com/kampo/032/)
+- [日本汉方可以长期吃吗？](https://www.japanmedai.com/kampo/033/)
+- [多个汉方一起吃，为什么要特别注意甘草重复？](https://www.japanmedai.com/kampo/034/)
+- [汉方“对证”是不是等于不用看现代医学诊断？](https://www.japanmedai.com/kampo/035/)
+- [日本汉方和中药汤剂是一回事吗？](https://www.japanmedai.com/kampo/036/)
+- [汉方颗粒写了某个适应证，是不是所有同症状的人都适合？](https://www.japanmedai.com/kampo/037/)
+- [汉方吃了以后血压升高，要不要怀疑药物因素？](https://www.japanmedai.com/kampo/038/)
+- [日本汉方为什么也会有肝损伤风险？](https://www.japanmedai.com/kampo/039/)
+- [小柴胡汤是不是感冒或肝病都能长期吃？](https://www.japanmedai.com/kampo/040/)
+- [防风通圣散是不是所有减肥人群都适合？](https://www.japanmedai.com/kampo/041/)
+- [感冒初期可以服用葛根汤吗？日本葛根汤的使用时机与注意事项](https://www.japanmedai.com/kampo/042/)
+- [六君子汤适合所有胃口不好的人吗？](https://www.japanmedai.com/kampo/043/)
+- [大建中汤在日本医院里主要怎么用？](https://www.japanmedai.com/kampo/044/)
+- [芍药甘草汤腿抽筋时可以天天吃吗？](https://www.japanmedai.com/kampo/045/)
+- [牛车肾气丸用于麻木或夜尿时要注意什么？](https://www.japanmedai.com/kampo/046/)
+- [补中益气汤“补气”是不是身体虚就能吃？](https://www.japanmedai.com/kampo/047/)
+- [抑肝散用于老年人烦躁时，为什么要先排除其他原因？](https://www.japanmedai.com/kampo/048/)
+- [日本汉方能和西药一起吃吗？](https://www.japanmedai.com/kampo/049/)
+- [怎么看一篇“日本汉方神方”文章是否可信？](https://www.japanmedai.com/kampo/050/)
