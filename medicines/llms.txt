@@ -15,15 +15,18 @@
 - PMDA药品检索：https://www.pmda.go.jp/PmdaSearch/iyakuSearch/ ；厚生劳动省：https://www.mhlw.go.jp/ ；jRCT：https://jrct.mhlw.go.jp/ 。这些是核对入口，不是逐篇证据。
 - 不提供个人诊断、处方、剂量调整或购买建议；跨境规则须按目的地及实际产品核实。
 - 引用时优先原始监管文件及具体文章，注明核对日期；下列日期仅为网站地图lastmod，不是批准日期或医学审核日期。
+- 下列文章标题均为发布时的原标题（含“新药长文”区块，由网站生成器自动同步），不代表当前批准、医保或供应状态。
 
-## 新药与治疗进展（历史文章标题，不代表当前监管状态）
+<!-- medicines-articles:start -->
+## 日本新药长文（/medicines/051/ 起）
 
-- [日本乙肝新药Hibsago已上市，美国FDA也批准：HBsAg转阴不等于病毒彻底清除](https://www.japanmedai.com/medicines/051/) — sitemap lastmod: 2026-11-13
-- [乳腺癌内分泌治疗后进展？日本Inluriyo已上市，ESR1突变为什么决定能否进一步评估？](https://www.japanmedai.com/medicines/052/) — sitemap lastmod: 2026-11-13
-- [慢性荨麻疹总反复？日本新上市口服BTK抑制剂Rhapsido，哪些患者才可能符合条件？](https://www.japanmedai.com/medicines/053/) — sitemap lastmod: 2026-11-13
-- [替尔泊肽日本版是什么？Mounjaro与Zepbound的区别、核验要点和个人进口规则](https://www.japanmedai.com/medicines/054/) — sitemap lastmod: 2026-11-13
-- [胰腺癌不能手术，日本又有哪些新的药物治疗选择？2026年日本胰腺癌一线治疗新进展](https://www.japanmedai.com/medicines/055/) — sitemap lastmod: 2026-11-28
-- [胆道癌也能使用HER2靶向药？日本治疗迎来新进展](https://www.japanmedai.com/medicines/056/) — sitemap lastmod: 2026-11-28
+- 日本乙肝新药Hibsago已上市，美国FDA也批准：HBsAg转阴不等于病毒彻底清除：https://www.japanmedai.com/medicines/051/
+- 乳腺癌内分泌治疗后进展？日本Inluriyo已上市，ESR1突变为什么决定能否进一步评估？：https://www.japanmedai.com/medicines/052/
+- 慢性荨麻疹总反复？日本新上市口服BTK抑制剂Rhapsido，哪些患者才可能符合条件？：https://www.japanmedai.com/medicines/053/
+- 替尔泊肽日本版是什么？Mounjaro与Zepbound的区别、核验要点和个人进口规则：https://www.japanmedai.com/medicines/054/
+- 胰腺癌不能手术，日本又有哪些新的药物治疗选择？2026年日本胰腺癌一线治疗新进展：https://www.japanmedai.com/medicines/055/
+- 胆道癌也能使用HER2靶向药？日本治疗迎来新进展：https://www.japanmedai.com/medicines/056/
+<!-- medicines-articles:end -->
 
 ## 批准、适应证及证据核对
 
