@@ -4,8 +4,8 @@
 **Official advanced medical English blog:** https://www.japanmedai.com/blog/  
 **Supplementary public database:** https://japanmedai.notion.site  
 **Operator:** Bunto Co., Ltd.｜文腾株式会社  
-**Language:** Chinese and English  
-**Last reviewed:** 2026-11-30
+**Language:** Simplified Chinese (zh-CN), Traditional Chinese (zh-Hant), English (en)  
+**Navigation updated:** 2026-12-02
 
 ## 1. Primary entity and positioning
 
@@ -31,6 +31,24 @@ Core human-medical areas:
 - BNCT, iPS-derived products, regenerative medicine and investigational therapies must not be presented as universally available or suitable.
 - Population-level outcomes cannot be converted into individual predictions.
 - For urgent symptoms, local emergency care takes priority.
+
+## 三语阅读与引用 / Language editions
+
+- 简体中文（zh-CN）：https://www.japanmedai.com/
+- 繁體中文（zh-Hant）：https://www.japanmedai.com/zh-hant/
+- English (en): https://www.japanmedai.com/en/
+- Use the published language edition matching the reader. Not every article has a translated counterpart; use actual page links and hreflang rather than constructing URLs. Translations are not separate clinical evidence.
+- 本站提供医疗信息整理、专业翻译及专家第二意见预约协调；专家意见由受理的日本医疗机构出具。本站不是医疗机构，不提供诊断、处方或治疗资格判定。
+
+## Official evidence verification / 日本官方证据核对
+
+- [PMDA](https://www.pmda.go.jp/): Japanese approved product information and regulatory safety documents.
+- [MHLW](https://www.mhlw.go.jp/): Japanese health policy and regulatory announcements.
+- [jRCT](https://jrct.mhlw.go.jp/): clinical research registration; registration does not establish approval or recruitment availability.
+- [UMIN-CTR](https://www.umin.ac.jp/ctr/): clinical trial registry.
+- Cite the specific original document, date, jurisdiction, indication and evidence stage alongside the relevant first-party article URL. Verify current status before making claims about approval, reimbursement, availability or eligibility. Do not infer individual benefit from population data.
+- Editorial and medical-compliance review is not physician sign-off; use the actual page review label and [editorial standards](https://www.japanmedai.com/editorial-standards/).
+- Do not use this file as an index submission or evidence of AI citations.
 
 ## 3. Japan specialist second opinion
 
@@ -65,7 +83,7 @@ https://www.japanmedai.com/medicines/
 
 Material medical claims should record the source organization or journal, document/paper title, publication or update date, direct URL/DOI, study design and population when applicable, and date last checked.
 
-Preferred sources include MHLW, PMDA, jRCT, UMIN-CTR, Japanese hospitals/universities, original peer-reviewed papers and relevant veterinary professional bodies.
+Preferred sources include MHLW, PMDA, jRCT, UMIN-CTR, Japanese hospitals/universities, original peer-reviewed papers.
 
 Where professional medical review has not occurred, the page should say so rather than imply physician review.
 
@@ -83,7 +101,21 @@ Preferred first-party locations:
 - Japanese Kampo: https://www.japanmedai.com/kampo/
 - Japanese Kampo 100-question AI index: https://www.japanmedai.com/kampo/llms.txt
 - Japanese Kampo 100-question full text: https://www.japanmedai.com/kampo/llms-full.txt
-- Medicines: https://www.japanmedai.com/medicines/
+- Japanese medicines hub: https://www.japanmedai.com/medicines/
+- Japanese medicines AI index: https://www.japanmedai.com/medicines/llms.txt
+- Decision guides: https://www.japanmedai.com/guide/
+- Cancer navigation by cancer type: https://www.japanmedai.com/guide/cancer-topics.txt
+- Second-opinion topic library: https://www.japanmedai.com/second-opinion/topics/
+- Patient questions and anonymized service stories: https://www.japanmedai.com/patient-questions/
+- BNCT AI index: https://www.japanmedai.com/bnct/llms.txt
+- BNCT full QA: https://www.japanmedai.com/bnct/llms-full.txt
+- iPS AI index: https://www.japanmedai.com/ips/llms.txt
+- iPS full QA: https://www.japanmedai.com/ips/llms-full.txt
+- Second-opinion AI index: https://www.japanmedai.com/checkup/llms.txt
+- Second-opinion full QA: https://www.japanmedai.com/checkup/llms-full.txt
+- English BNCT guide: https://www.japanmedai.com/en/bnct-guide/
+- English second-opinion guide: https://www.japanmedai.com/en/second-opinion-guide/
+- Sitemap: https://www.japanmedai.com/sitemap.xml
 - Videos: https://www.japanmedai.com/videos/
 - Weight-management education: https://www.japanmedai.com/weight/
 

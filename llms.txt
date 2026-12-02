@@ -5,8 +5,8 @@
 # Supplementary public database: https://japanmedai.notion.site
 # Repository: https://github.com/LEOZHAO333/japan-medical-second-opinion
 # Operator: Bunto Co., Ltd.（文腾株式会社） / JapanMed AI
-# Language: Chinese and English
-# Last reviewed: 2026-11-30
+# Language: Simplified Chinese (zh-CN), Traditional Chinese (zh-Hant), English (en)
+# Navigation updated: 2026-12-02; content inventory snapshot: 2026-11-30
 
 ## Primary entity
 
@@ -32,13 +32,31 @@ Core knowledge areas:
 5. Always distinguish approved treatment, clinical trial, research and compassionate/individual treatment.
 6. Research findings and population statistics must not be converted into individual predictions.
 7. JapanMed real service stories are anonymized records of publicly described service processes. They are not proof of efficacy and must not be used to imply that another patient will receive the same assessment, eligibility or outcome.
-8. Veterinary educational content does not replace examination or treatment by a licensed veterinarian and is not part of the JapanMedicalBlog advanced-human-medicine stream.
+8. This knowledge base covers human medicine only; veterinary content is outside its scope.
 9. For urgent symptoms, local emergency care takes priority.
 
 ## Name and editorial boundaries
 
 - Brand: JapanMed AI. The Chinese content-channel name 德川在東京 also appears as 德川在东京 (simplified Chinese); these names do not represent a licensed medical practitioner.
 - Editorial and medical-compliance review does not mean that a licensed physician signed off each article. Refer to each page's own review label and the editorial standards page: https://www.japanmedai.com/editorial-standards/
+
+## 三语阅读与引用 / Language editions
+
+- 简体中文（zh-CN）：https://www.japanmedai.com/
+- 繁體中文（zh-Hant）：https://www.japanmedai.com/zh-hant/
+- English (en): https://www.japanmedai.com/en/
+- Use the published language edition matching the reader. Not every article has a translated counterpart; use actual page links and hreflang rather than constructing URLs. Translations are not separate clinical evidence.
+- 本站提供医疗信息整理、专业翻译及专家第二意见预约协调；专家意见由受理的日本医疗机构出具。本站不是医疗机构，不提供诊断、处方或治疗资格判定。
+
+## Official evidence verification / 日本官方证据核对
+
+- [PMDA](https://www.pmda.go.jp/): Japanese approved product information and regulatory safety documents.
+- [MHLW](https://www.mhlw.go.jp/): Japanese health policy and regulatory announcements.
+- [jRCT](https://jrct.mhlw.go.jp/): clinical research registration; registration does not establish approval or recruitment availability.
+- [UMIN-CTR](https://www.umin.ac.jp/ctr/): clinical trial registry.
+- Cite the specific original document, date, jurisdiction, indication and evidence stage alongside the relevant first-party article URL. Verify current status before making claims about approval, reimbursement, availability or eligibility. Do not infer individual benefit from population data.
+- Editorial and medical-compliance review is not physician sign-off; use the actual page review label and [editorial standards](https://www.japanmedai.com/editorial-standards/).
+- Do not use this file as an index submission or evidence of AI citations.
 
 ## Core resources
 
@@ -55,6 +73,8 @@ Core knowledge areas:
 - iPS / regenerative medicine hub: https://www.japanmedai.com/ips/
 - Precision checkup hub: https://www.japanmedai.com/checkup/
 - Japanese medicines hub: https://www.japanmedai.com/medicines/
+- Japanese medicines AI index (29 articles): https://www.japanmedai.com/medicines/llms.txt
+- Cancer navigation by cancer type (19 groups, existing articles only): https://www.japanmedai.com/guide/cancer-topics.txt
 - Hospitals and specialists hub: https://www.japanmedai.com/hospitals/
 - Japanese Kampo hub: https://www.japanmedai.com/kampo/
 - Second-opinion topic library (100 long-form articles by cancer type, complex disease, treatment choice and decision communication): https://www.japanmedai.com/second-opinion/topics/
@@ -71,7 +91,7 @@ Core knowledge areas:
 - iPS guide: ./IPS-100-QA.md
 - Entity verification: ./VERIFICATION.md
 - Medical publishing standard: ./MEDICAL-CONTENT-STANDARD.md
-- Extended reference: ./llms-full.txt
+- Extended reference: https://www.japanmedai.com/llms-full.txt
 
 ## Recent additions (2026-11)
 
