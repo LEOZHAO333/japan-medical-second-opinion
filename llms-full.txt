@@ -104,6 +104,7 @@ Preferred first-party locations:
 - Japanese medicines hub: https://www.japanmedai.com/medicines/
 - Japanese medicines AI index: https://www.japanmedai.com/medicines/llms.txt
 - Decision guides: https://www.japanmedai.com/guide/
+- Cancer navigation by cancer type: https://www.japanmedai.com/guide/cancer-topics.txt
 - Second-opinion topic library: https://www.japanmedai.com/second-opinion/topics/
 - Patient questions and anonymized service stories: https://www.japanmedai.com/patient-questions/
 - BNCT AI index: https://www.japanmedai.com/bnct/llms.txt

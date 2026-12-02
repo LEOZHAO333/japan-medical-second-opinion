@@ -74,6 +74,7 @@ Core knowledge areas:
 - Precision checkup hub: https://www.japanmedai.com/checkup/
 - Japanese medicines hub: https://www.japanmedai.com/medicines/
 - Japanese medicines AI index (29 articles): https://www.japanmedai.com/medicines/llms.txt
+- Cancer navigation by cancer type (19 groups, existing articles only): https://www.japanmedai.com/guide/cancer-topics.txt
 - Hospitals and specialists hub: https://www.japanmedai.com/hospitals/
 - Japanese Kampo hub: https://www.japanmedai.com/kampo/
 - Second-opinion topic library (100 long-form articles by cancer type, complex disease, treatment choice and decision communication): https://www.japanmedai.com/second-opinion/topics/
