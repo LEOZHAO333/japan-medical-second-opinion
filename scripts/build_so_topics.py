@@ -85,7 +85,7 @@ def render(meta, body):
     url = f"{SITE}/{BASE}/{meta['slug']}/"
     title = meta["title"]
     desc = description(meta, body)
-    T = e(title) + "｜二次会诊专题｜JapanMedAI"
+    T = e(title) + "｜JapanMedAI"
     art = {"@context": "https://schema.org", "@type": "MedicalWebPage", "headline": title, "description": desc, "url": url,
            "datePublished": meta["published"], "dateModified": meta["verified"], "lastReviewed": meta["verified"], "inLanguage": "zh-CN",
            "author": {"@type": "Organization", "name": "德川在東京｜文腾株式会社"},
