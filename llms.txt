@@ -227,6 +227,6 @@ Use plain-language answers and visible FAQs on each landing page. FAQ structured
 
 - 日本專家第二意見：https://www.japanmedai.com/zh-hant/second-opinion/（简体：https://www.japanmedai.com/second-opinion/）
 - 第二意見專題文章（100篇）：https://www.japanmedai.com/zh-hant/second-opinion-topics/（简体：https://www.japanmedai.com/second-opinion/topics/）
-- 日本漢方文章（45篇，/kampo/zh-tw/NNN/ 對應 /kampo/NNN/）：https://www.japanmedai.com/kampo/zh-tw/
+- 日本漢方文章（51篇，/kampo/zh-tw/NNN/ 對應 /kampo/NNN/）：https://www.japanmedai.com/kampo/zh-tw/
 - 日本漢方100問：https://www.japanmedai.com/zh-hant/kampo-qa/（简体：https://www.japanmedai.com/kampo/qa/）
 <!--hant-twins:end-->
