@@ -126,7 +126,7 @@ Traditional Chinese versions for readers in Taiwan, Hong Kong and overseas. Each
 | Section | Hub | Content |
 |---|---|---|
 | Second opinion | https://www.japanmedai.com/second-opinion/ | guide + 100 topic articles (https://www.japanmedai.com/second-opinion/topics/) |
-| Decision guides | https://www.japanmedai.com/guide/ | 54 long-form articles (/guide/001/–/guide/054/) |
+| Decision guides | https://www.japanmedai.com/guide/ | 55 long-form articles (/guide/001/–/guide/055/) |
 | BNCT | https://www.japanmedai.com/bnct/ | 39 articles + glioblastoma page + guide + 100 QA |
 | iPS / regenerative medicine | https://www.japanmedai.com/ips/ | 22 articles + guide + 100 QA |
 | Precision checkup / cancer second opinion | https://www.japanmedai.com/checkup/ | 24 articles + 100 QA |
