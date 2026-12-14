@@ -1,5 +1,13 @@
 name: IndexNow reviewed published pages
 on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "full = 一次性通知名单内全部已上线网址（需 Founder 同意）"
+        required: true
+        default: "full"
+        type: choice
+        options: [full]
   push:
     branches: [main]
     paths:
@@ -29,4 +37,5 @@ jobs:
         env:
           BEFORE_SHA: ${{ github.event.before }}
           AFTER_SHA: ${{ github.sha }}
+          MODE: ${{ inputs.mode }}
         run: python scripts/notify_indexnow.py

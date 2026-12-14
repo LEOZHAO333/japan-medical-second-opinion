@@ -16,6 +16,7 @@ HOST = "www.japanmedai.com"
 ORIGIN = "https://" + HOST
 KEY = "2314dd35f50668e36564dfd274329af5"
 MAX_URLS = 20
+MAX_FULL = 1000  # manual full mode only
 
 class Head(HTMLParser):
     def __init__(self):
@@ -73,10 +74,61 @@ def live_matches(url, content):
     return (hashlib.sha256(production).digest() == hashlib.sha256(content).digest()
             and not head.noindex and head.canonical == url)
 
+def path_for(url):
+    rel = url[len(ORIGIN) + 1:]
+    return rel + "index.html" if rel == "" or rel.endswith("/") else rel
+
+def full(approved, listed):
+    """Manual one-time backfill (workflow_dispatch, MODE=full): every approved URL that is
+    in a sitemap, indexable locally and byte-identical in production. Founder 2026-12-14「同意推送」."""
+    from concurrent.futures import ThreadPoolExecutor
+    candidates = []
+    for url in sorted(approved & listed):
+        path = Path(path_for(url))
+        if not url.startswith(ORIGIN + "/") or not path.is_file():
+            print("SKIP not published:", url)
+            continue
+        local = path.read_bytes()
+        head = parse_head(local)
+        if head.noindex or head.canonical != url:
+            print("SKIP noindex or canonical mismatch:", url)
+            continue
+        candidates.append((url, local))
+    if len(candidates) > MAX_FULL:
+        raise SystemExit("SAFETY HOLD: more than %d URLs in full mode" % MAX_FULL)
+    def check(item):
+        try:
+            return item[0], live_matches(*item)
+        except Exception as error:
+            return item[0], False
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        results = list(pool.map(check, candidates))
+    urls = [u for u, ok in results if ok]
+    for u, ok in results:
+        if not ok:
+            print("HOLD production differs or unreachable:", u)
+    print("Full mode: %d candidates, %d verified live" % (len(candidates), len(urls)))
+    if not urls:
+        raise SystemExit("No verified production URL; nothing sent.")
+    payload = json.dumps({"host": HOST, "key": KEY, "urlList": urls}).encode("utf-8")
+    request = urllib.request.Request(
+        "https://api.indexnow.org/indexnow", data=payload, method="POST",
+        headers={"Content-Type": "application/json; charset=utf-8"})
+    try:
+        with urllib.request.urlopen(request, timeout=30) as response:
+            status = response.status
+    except urllib.error.HTTPError as error:
+        status = error.code
+    print("IndexNow HTTP:", status, "submitted:", len(urls), "URLs")
+    if status not in (200, 202):
+        raise SystemExit("IndexNow API did not accept notification")
+
 def main():
     approved = {s.strip() for s in Path(".github/indexnow-approved-urls.txt").read_text().splitlines()
                 if s.strip() and not s.lstrip().startswith("#")}
     listed = sitemap_urls()
+    if os.getenv("MODE") == "full":
+        return full(approved, listed)
     eligible = []
     for path in changed_html(os.getenv("BEFORE_SHA"), os.getenv("AFTER_SHA")):
         url = url_for(path)
