@@ -1,5 +1,5 @@
 ---
-title: "JapanMed真实服务案例｜13岁脑癌患儿：从国内治疗困境到寻求BNCT海外医疗"
+title: "JapanMed真实服务案例｜脑癌患儿：从国内治疗困境到寻求BNCT海外医疗"
 date: 2026-10-16
 canonical_url: https://www.japanmedai.com/patient-questions/case-pediatric-brain-tumor-bnct/
 notion_url: https://app.notion.com/3fbb079dc606814182f0eb7dc8567286
@@ -14,7 +14,7 @@ review_note: "AI 审查（Claude-2），未经医生复核"
 archive_revision_date: "2026-10-20"
 archive_revision_status: "Draft; pending Claude review and Founder merge decision"
 review_scope_note: "reviewed_date/review_note沿用Hub任务回执6258642205指定的既有AI审查标记；不表示本次GPT修改已经Claude复审或医生审核通过。"
-summary: "一名约13岁的脑肿瘤患儿家庭，在国内治疗进入复杂阶段后，希望进一步了解BNCT海外医疗的可能性。JapanMed现有公开记录聚焦于：如何整理既往医疗资料、如何查找海外BNCT相关医疗信息，以及如何进入进一步专业评估。"
+summary: "一名脑肿瘤患儿家庭，在国内治疗进入复杂阶段后，希望进一步了解BNCT海外医疗的可能性。JapanMed现有公开记录聚焦于：如何整理既往医疗资料、如何查找海外BNCT相关医疗信息，以及如何进入进一步专业评估。"
 primary_sources:
   - organization: "德川在東京内容团队（文腾株式会社）"
     title: "JapanMed原始公开服务记录（非独立医学证据）"
@@ -29,11 +29,11 @@ primary_sources:
     checked_date: "2026-10-20"
 ---
 
-# 13岁脑癌患儿：从国内治疗困境到寻求BNCT海外医疗
+# 脑癌患儿：从国内治疗困境到寻求BNCT海外医疗
 
 **案例属性：JapanMed已公开真实服务记录｜匿名化展示。**
 
-一名约13岁的脑肿瘤患儿家庭，在国内治疗进入复杂阶段后，希望进一步了解BNCT海外医疗的可能性。JapanMed现有公开记录聚焦于：如何整理既往医疗资料、如何查找海外BNCT相关医疗信息，以及如何进入进一步专业评估。
+一名脑肿瘤患儿家庭，在国内治疗进入复杂阶段后，希望进一步了解BNCT海外医疗的可能性。JapanMed现有公开记录聚焦于：如何整理既往医疗资料、如何查找海外BNCT相关医疗信息，以及如何进入进一步专业评估。
 
 对复杂脑肿瘤家庭而言，海外医疗第一步通常不是购买机票或直接预约某项治疗，而是把病理、原始影像、既往手术、放疗和药物治疗经过整理完整，再由相关专业团队判断是否存在进一步评估价值。
 
