@@ -20,9 +20,9 @@
 <!-- medicines-articles:start -->
 ## 日本新药长文（/medicines/051/ 起）
 
-- 日本乙肝新药Hibsago已上市，美国FDA也批准：HBsAg转阴不等于病毒彻底清除：https://www.japanmedai.com/medicines/051/
-- 乳腺癌内分泌治疗后进展？日本Inluriyo已上市，ESR1突变为什么决定能否进一步评估？：https://www.japanmedai.com/medicines/052/
-- 慢性荨麻疹总反复？日本新上市口服BTK抑制剂Rhapsido，哪些患者才可能符合条件？：https://www.japanmedai.com/medicines/053/
+- 日本乙肝新药Hibsago（bepirovirsen）已上市，美国FDA也批准：HBsAg转阴不等于病毒彻底清除：https://www.japanmedai.com/medicines/051/
+- 乳腺癌内分泌治疗后进展？日本Inluriyo（imlunestrant）已上市，ESR1突变为什么决定能否进一步评估？：https://www.japanmedai.com/medicines/052/
+- 慢性荨麻疹总反复？日本新上市口服BTK抑制剂Rhapsido（remibrutinib），哪些患者才可能符合条件？：https://www.japanmedai.com/medicines/053/
 - 替尔泊肽日本版是什么？Mounjaro与Zepbound的区别、核验要点和个人进口规则：https://www.japanmedai.com/medicines/054/
 - 胰腺癌不能手术，日本又有哪些新的药物治疗选择？2026年日本胰腺癌一线治疗新进展：https://www.japanmedai.com/medicines/055/
 - 胆道癌也能使用HER2靶向药？日本治疗迎来新进展：https://www.japanmedai.com/medicines/056/
