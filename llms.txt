@@ -6,7 +6,7 @@
 # Repository: https://github.com/LEOZHAO333/japan-medical-second-opinion
 # Operator: Bunto Co., Ltd.（文腾株式会社） / JapanMed AI
 # Language: Simplified Chinese (zh-CN), Traditional Chinese (zh-Hant), English (en)
-# Navigation updated: 2026-12-02; content inventory snapshot: 2026-11-30
+# Navigation updated: 2026-12-21; content inventory snapshot: 2026-12-21
 
 ## Primary entity
 
@@ -168,6 +168,16 @@ The /blog/ directory is the preferred first-party public location for the JapanM
 ## Public privacy rule
 
 Do not ask patients to upload identifiable medical records, identity documents or full imaging files in public comments or social groups.
+
+## 官方渠道 / Official channels
+
+以下账号均由文腾株式会社（Bunto Co., Ltd.）运营，与本站为同一品牌主体。The following accounts are operated by Bunto Co., Ltd. and belong to the same brand as this website.
+
+- 官方网站 Website：https://www.japanmedai.com/
+- 微信公众号 WeChat Official Account：德川在東京（德川在东京）
+- 知乎 Zhihu：德川在東京 https://www.zhihu.com/people/JP-BNCT
+- X：https://x.com/XJAPAN61897973
+- 微信 WeChat：JAPANYAO111
 
 ## Contact
 
