@@ -76,6 +76,7 @@ Core knowledge areas:
 - Japanese medicines hub: https://www.japanmedai.com/medicines/
 - Japanese medicines AI index (34 articles): https://www.japanmedai.com/medicines/llms.txt
 - Japan-specific medicines hub (approved first or only in Japan): https://www.japanmedai.com/medicines/japan-specific/
+- Japanese pediatric medicines hub (30 children's medicines commonly prescribed and distinctive to Japan): https://www.japanmedai.com/medicines/japan-pediatric/
 - Cancer navigation by cancer type (19 groups, existing articles only): https://www.japanmedai.com/guide/cancer-topics.txt
 - Hospitals and specialists hub: https://www.japanmedai.com/hospitals/
 - Japanese Kampo hub: https://www.japanmedai.com/kampo/
@@ -128,7 +129,7 @@ Traditional Chinese versions for readers in Taiwan, Hong Kong and overseas. Each
 | Section | Hub | Content |
 |---|---|---|
 | Second opinion | https://www.japanmedai.com/second-opinion/ | guide + 100 topic articles (https://www.japanmedai.com/second-opinion/topics/) |
-| Decision guides | https://www.japanmedai.com/guide/ | 63 long-form articles (/guide/001/–/guide/063/) |
+| Decision guides | https://www.japanmedai.com/guide/ | 103 long-form articles (/guide/001/–/guide/103/) |
 | BNCT | https://www.japanmedai.com/bnct/ | 39 articles + glioblastoma page + guide + 100 QA |
 | iPS / regenerative medicine | https://www.japanmedai.com/ips/ | 22 articles + guide + 100 QA |
 | Precision checkup / cancer second opinion | https://www.japanmedai.com/checkup/ | 24 articles + 100 QA |
@@ -212,21 +213,58 @@ The weight tool is a lifestyle self-reflection tool. It is not a diagnosis, trea
 
 These pages describe Japanese approval status only. They are not supply, purchase, import or eligibility guidance. Cross-border rules depend on the destination country and must be checked separately.
 
-- 专题页 / Hub（14款）: https://www.japanmedai.com/medicines/japan-specific/
+- 专题页 / Hub（15款）: https://www.japanmedai.com/medicines/japan-specific/
 - 低浓度阿托品（リジュセアミニ点眼液0.025% / Atropine sulfate hydrate，参天制药）：延缓儿童近视进展；日本批准 2024-12-27；欧盟、英国批准的是另一款0.01%产品；美国FDA未批准：https://www.japanmedai.com/guide/059/
-- 地夸磷索（ジクアス点眼液3% / Diquafosol sodium，参天制药（美国Inspire公司授权））：干眼症；日本批准 2010-04；韩国也已批准；同成分在美国的上市申请未获批准（详细页整理中）
-- 利帕舒地（グラナテック点眼液0.4% / Ripasudil hydrochloride hydrate，兴和）：青光眼、高眼压（其他药物效果不足时）；日本批准 2014-09-26；未检索到美国批准（详细页整理中）
+- 地夸磷索（ジクアス点眼液3% / Diquafosol sodium，参天制药（美国Inspire公司授权））：干眼症；日本批准 2010-04；中国2017年批准进口，已有国产仿制药；韩国已批准；美国未获批：https://www.japanmedai.com/guide/065/
+- 利帕舒地（グラナテック点眼液0.4% / Ripasudil hydrochloride hydrate，兴和（DWTI创制））：青光眼、高眼压（其他药物效果不足时）；日本批准 2014-09-26，全球首个ROCK抑制剂；泰国、新加坡、马来西亚已上市，韩国已批准；美国未批准：https://www.japanmedai.com/guide/066/
 - 纳呋拉啡（レミッチ / Nalfurafine hydrochloride，东丽（原研））：透析患者、慢性肝病患者的难治性瘙痒；日本批准 2009-01 透析；2015-05 慢性肝病；中国仅批准透析瘙痒，并按第二类精神药品管理；美国未批准：https://www.japanmedai.com/guide/063/
-- 超大剂量甲钴胺（ロゼバラミン筋注用25mg / Mecobalamin，卫材）：延缓渐冻症（ALS）功能障碍进展；日本批准 2024-09-24，全球首批；美国未批准（详细页整理中）
-- 他替瑞林（セレジスト / Taltirelin hydrate，田边三菱制药（原研））：改善脊髓小脑变性的共济失调；日本批准 2000-07；未检索到美国批准（详细页整理中）
-- 米罗巴林（タリージェ / Mirogabalin besilate，第一三共（原研））：神经障碍性疼痛；日本批准 2019-01；韩国、台湾、中国大陆、泰国已批准；美国未批准（详细页整理中）
-- 依帕司他（キネダック / Epalrestat，アルフレッサ ファーマ（小野药品原研））：糖尿病周围神经病变；日本批准 1992年上市；未检索到美国批准（详细页整理中）
-- 伊美格列汀（ツイミーグ / Imeglimin hydrochloride，住友制药（法国Poxel公司授权））：2型糖尿病；日本批准 2021-06-23，全球首批；美国未批准（详细页整理中）
-- 佩玛贝特（パルモディア / Pemafibrate，兴和（原研））：高脂血症；日本批准 2017-07，全球首批；美国未批准（详细页整理中）
+- 超大剂量甲钴胺（ロゼバラミン筋注用25mg / Mecobalamin，卫材）：延缓渐冻症（ALS）功能障碍进展；日本批准 2024-09-24，全球首批；美国未批准：https://www.japanmedai.com/guide/064/
+- 他替瑞林（セレジスト / Taltirelin hydrate，田边三菱制药（原研））：改善脊髓小脑变性的共济失调；日本批准 2000-07，全球首个口服TRH衍生物；韩国有同成分产品；未检索到美国、欧盟批准：https://www.japanmedai.com/guide/067/
+- 米罗巴林（タリージェ / Mirogabalin besilate，第一三共（原研））：神经障碍性疼痛；日本批准 2019-01；韩国、台湾、中国大陆已批准；美国未批准：https://www.japanmedai.com/guide/068/
+- 依帕司他（キネダック / Epalrestat，アルフレッサ ファーマ（小野药品原研））：糖尿病周围神经病变；日本批准 1992-01；中国已有多家国产仿制药；美国未批准：https://www.japanmedai.com/guide/069/
+- 伊美格列汀（ツイミーグ / Imeglimin hydrochloride，住友制药（法国Poxel公司授权））：2型糖尿病；日本批准 2021-06-23，全球首批；印度2022年已批准；美国、欧盟未批准：https://www.japanmedai.com/guide/070/
+- 佩玛贝特（パルモディア / Pemafibrate，兴和（原研））：高脂血症；日本批准 2017-07，全球首批；中国2025年已批准；美国未批准：https://www.japanmedai.com/guide/071/
 - 阿那莫林（エドルミズ錠50mg / Anamorelin hydrochloride，小野药品（瑞士Helsinn公司授权））：四种癌症的恶病质（消瘦、食欲不振）；日本批准 2021-01-22；欧盟2017年拒批；美国未批准：https://www.japanmedai.com/guide/060/
 - 伐美妥司他（エザルミア / Valemetostat tosilate，第一三共（原研））：复发难治的成人T细胞白血病/淋巴瘤、外周T细胞淋巴瘤；日本批准 2022-09；2024-06 增加PTCL；全球首个EZH1/EZH2双重抑制剂；未检索到美国、欧盟批准：https://www.japanmedai.com/guide/061/
 - 皮米司匹（ジェセリ錠40mg / Pimitespib，大鹏药品（原研））：标准靶向药治疗后进展的胃肠间质瘤；日本批准 2022-06-20，全球首批；未检索到美国、欧盟、中国批准：https://www.japanmedai.com/guide/062/
-- 他苏格拉替尼（タスフィゴ錠35mg / Tasurgratinib succinate，卫材（原研））：FGFR2融合基因阳性的胆道癌；日本批准 2024-09，全球首批；美国已有同类FGFR抑制剂（详细页整理中）
+- 他苏格拉替尼（タスフィゴ錠35mg / Tasurgratinib succinate，卫材（原研））：FGFR2融合基因阳性的胆道癌；日本批准 2024-09，全球首批；中国上市申请已受理；未检索到美国、欧盟批准：https://www.japanmedai.com/guide/072/
+- 德戈替尼（コレクチム軟膏0.5%・0.25% / Delgocitinib，盐野义制药（日本烟草原研））：特应性皮炎（成人和儿童）；日本批准 2020-01-23，全球首个外用JAK抑制剂；欧盟、美国、中国只批准同成分乳膏用于慢性手部湿疹；特应性皮炎适应症为日本独有：https://www.japanmedai.com/guide/073/
+
+## 日本儿童常用药 / Japanese pediatric medicines (verified 2026-12-26)
+
+Children's medicines commonly prescribed in Japan and distinctive to Japan (Japanese-discovered, Japan-first/only, or Japan-specific pediatric forms or uses). Pediatric share = ages 0-14 prescription value / all ages, 11th NDB Open Data (FY2024, public-expense claims excluded). Regulatory and educational information only; no dosing, supply or purchase guidance.
+
+- 专题页 / Hub（30款）: https://www.japanmedai.com/medicines/japan-pediatric/ ｜ 繁體: https://www.japanmedai.com/zh-hant/japan-pediatric-medicines/ ｜ English: https://www.japanmedai.com/en/japan-pediatric-medicines/
+- 日本杉花粉舌下片（シダキュアスギ花粉舌下錠 / Japanese cedar pollen extract，鸟居药品）：日本杉花粉症的舌下免疫治疗；日本首个成人和儿童均可用的舌下片；只在日本获批；2024年度日本医保处方中14岁以下儿童占比 55%：https://www.japanmedai.com/guide/074/
+- 屋尘螨舌下片（ミティキュアダニ舌下錠 / House dust mite extract，鸟居药品）：尘螨过敏性鼻炎的舌下免疫治疗；2018年起儿童使用不设年龄限制；2024年度日本医保处方中14岁以下儿童占比 72%：https://www.japanmedai.com/guide/087/
+- 奥洛他定（アレロック顆粒・錠 / Olopatadine hydrochloride，协和麒麟（原研））：过敏性鼻炎、荨麻疹、皮肤瘙痒；日本原研；颗粒剂可用于2岁以上；2024年度日本医保处方中14岁以下儿童占比 40%：https://www.japanmedai.com/guide/089/
+- 依匹斯汀眼药水（アレジオンLX点眼液0.1% / Epinastine hydrochloride，参天制药）：过敏性结膜炎；日本开发的每天2次无防腐剂剂型；2024年度日本医保处方中14岁以下儿童占比 22%：https://www.japanmedai.com/guide/090/
+- 丙卡特罗（メプチン / Procaterol hydrochloride hydrate，大冢制药（原研））：哮喘、支气管炎的气道阻塞症状；日本原研；糖浆、干糖浆等儿童剂型；2024年度日本医保处方中14岁以下儿童占比 83%：https://www.japanmedai.com/guide/077/
+- 妥洛特罗贴剂（ホクナリンテープ / Tulobuterol，Viatris（日东电工共同开发））：哮喘、支气管炎的气道阻塞症状；1998年在日本首次上市的贴剂；半岁以上可用；2024年度日本医保处方中14岁以下儿童占比 31%：https://www.japanmedai.com/guide/078/
+- 替培啶（アスベリン / Tipepidine hibenzate，田边制药原研）：感冒、支气管炎引起的咳嗽；日本原研非麻醉性止咳药；基本只在日本使用；2024年度日本医保处方中14岁以下儿童占比 71%：https://www.japanmedai.com/guide/079/
+- 普仑司特（オノンドライシロップ / Pranlukast hydrate，小野药品（原研））：儿童哮喘、过敏性鼻炎；1995年世界首个获批的白三烯受体拮抗剂；2024年度日本医保处方中14岁以下儿童占比 38%：https://www.japanmedai.com/guide/080/
+- 羧甲司坦（ムコダインシロップ / L-Carbocisteine，杏林制药）：化痰；鼻窦炎排脓；渗出性中耳炎排液；日本说明书批准渗出性中耳炎排液；2024年度日本医保处方中14岁以下儿童占比 27%：https://www.japanmedai.com/guide/088/
+- 托氟沙星小儿用（オゼックス細粒小児用15% / Tosufloxacin tosilate hydrate，富士胶片富山化学（原研））：其他药效果不佳的儿童肺炎、中耳炎；日本首个儿童用新喹诺酮；口服制剂仅日韩获批；2024年度日本医保处方中14岁以下儿童占比 83%：https://www.japanmedai.com/guide/075/
+- 替比培南匹伏酯（オラペネム小児用細粒10% / Tebipenem pivoxil，Meiji Seika Pharma）：其他药效果不佳的儿童肺炎、中耳炎、鼻窦炎；世界首个口服碳青霉烯；儿童剂型仅日本；2024年度日本医保处方中14岁以下儿童占比 99%：https://www.japanmedai.com/guide/076/
+- 头孢妥仑匹酯（メイアクトMS小児用細粒10% / Cefditoren pivoxil，Meiji Seika Pharma（原研））：中耳炎、鼻窦炎、肺炎等；日本原研口服第三代头孢；2026年追加Pivoxil警示；2024年度日本医保处方中14岁以下儿童占比 41%：https://www.japanmedai.com/guide/084/
+- 克拉霉素小儿用（クラリス錠50小児用・ドライシロップ / Clarithromycin，大正制药（创制））：支原体、百日咳等感染；克拉霉素由日本大正制药创制；2024年度日本医保处方中14岁以下儿童占比 32%：https://www.japanmedai.com/guide/085/
+- 法罗培南（ファロムドライシロップ小児用10% / Faropenem sodium hydrate，マルホ（三得利创制））：皮肤、呼吸道、尿路、耳鼻感染等；日本唯一上市的口服青霉烯类；2024年度日本医保处方中14岁以下儿童占比 17%：https://www.japanmedai.com/guide/086/
+- 拉尼米韦（イナビル / Laninamivir octanoate hydrate，第一三共（原研））：甲型、乙型流感的治疗和预防；吸入一次完成治疗；仅日本获批；2024年度日本医保处方中14岁以下儿童占比 20%：https://www.japanmedai.com/guide/081/
+- 玛巴洛沙韦颗粒（ゾフルーザ顆粒2%分包 / Baloxavir marboxil，盐野义制药（原研））：甲型、乙型流感的治疗和预防；2025年颗粒剂可用于体重不足20公斤儿童；2024年度日本医保处方中14岁以下儿童占比 16%：https://www.japanmedai.com/guide/082/
+- 二氟米拉斯特（モイゼルト軟膏 / Difamilast，大冢制药（原研））：特应性皮炎；日本原研外用PDE4抑制剂；仅日本获批；2024年度日本医保处方中14岁以下儿童占比 44%：https://www.japanmedai.com/guide/083/
+- 肝素类似物质（ヒルドイド / Heparinoid，マルホ）：皮脂缺乏症等的保湿治疗；在日本作为医保处方保湿剂广泛用于婴幼儿；2024年度日本医保处方中14岁以下儿童占比 23%：https://www.japanmedai.com/guide/098/
+- 他克莫司软膏小儿用（プロトピック軟膏0.03%小児用 / Tacrolimus hydrate，マルホ（藤泽药品发现成分））：2岁以上儿童特应性皮炎；成分由藤泽药品1984年发现；2026年讨论放宽到6个月以上；2024年度日本医保处方中14岁以下儿童占比 14%：https://www.japanmedai.com/guide/099/
+- 宫入菌（ミヤBM / Clostridium butyricum MIYAIRI，宫入菌制药）：肠道菌群异常引起的症状；日本1968年获批的酪酸菌制剂；可与抗生素同服；2024年度日本医保处方中14岁以下儿童占比 5%：https://www.japanmedai.com/guide/091/
+- 耐性乳酸菌（ビオフェルミンR / Antibiotics-resistant lactic acid bacteria，ビオフェルミン制药）：服用抗生素时的肠道菌群紊乱；专门配合抗生素疗程的耐性乳酸菌处方药；2024年度日本医保处方中14岁以下儿童占比 33%：https://www.japanmedai.com/guide/092/
+- 多潘立酮栓（ナウゼリン坐剤 / Domperidone，协和麒麟）：儿童呕吐、恶心、食欲不振；儿童规格止吐栓剂；2024年度日本医保处方中14岁以下儿童占比 79%：https://www.japanmedai.com/guide/093/
+- 婴幼儿成分营养剂（エレンタールP乳幼児用配合内用剤 / Elemental diet for infants，EA Pharma）：消化吸收障碍等的营养管理；日本首个成分营养剂的婴幼儿专用型；作为药品管理；2024年度日本医保处方中14岁以下儿童占比 87%：https://www.japanmedai.com/guide/094/
+- 地西泮栓（ダイアップ坐剤 / Diazepam，高田制药）：热性惊厥的复发预防；日本儿科特有的发热时栓剂预防用法；管制精神药品；2024年度日本医保处方中14岁以下儿童占比 77%：https://www.japanmedai.com/guide/095/
+- 对乙酰氨基酚栓（アンヒバ坐剤小児用 / Acetaminophen，Viatris）：儿童退热和止痛；日本儿科最常用的退烧栓剂之一；2024年度日本医保处方中14岁以下儿童占比 92%：https://www.japanmedai.com/guide/096/
+- 褪黑素颗粒（メラトベル顆粒小児用0.2% / Melatonin，诺贝尔制药）：神经发育障碍伴随的入睡困难；日本首个医用褪黑素；2025年中国获批；2024年度日本医保处方中14岁以下儿童占比 80%：https://www.japanmedai.com/guide/097/
+- 去氨加压素口腔崩解片（ミニリンメルトOD錠 / Desmopressin acetate hydrate，辉凌制药）：夜尿症；日本首个口服去氨加压素制剂；2024年度日本医保处方中14岁以下儿童占比 60%：https://www.japanmedai.com/guide/100/
+- 维生素K2糖浆（ケイツーシロップ0.2% / Menatetrenone，卫材）：新生儿和婴儿维生素K缺乏性出血症的预防；日本新生儿以口服维生素K2预防为主；2024年度日本医保处方中14岁以下儿童占比 —：https://www.japanmedai.com/guide/101/
+- 溶性焦磷酸铁糖浆（インクレミンシロップ5% / Ferric pyrophosphate, soluble，Alfresa Pharma）：缺铁性贫血；日本长期使用的儿童铁剂糖浆；2024年度日本医保处方中14岁以下儿童占比 32%：https://www.japanmedai.com/guide/102/
+- 沙丙蝶呤（ビオプテン顆粒 / Sapropterin hydrochloride，第一三共集团（三得利开发））：BH4缺乏症、BH4反应性苯丙酮尿症；日本1992年获批，早于美国；2024年度日本医保处方中14岁以下儿童占比 32%：https://www.japanmedai.com/guide/103/
 
 ## Search and answer-engine interpretation
 
@@ -261,6 +299,6 @@ Use plain-language answers and visible FAQs on each landing page. FAQ structured
 
 - 日本專家第二意見：https://www.japanmedai.com/zh-hant/second-opinion/（简体：https://www.japanmedai.com/second-opinion/）
 - 第二意見專題文章（100篇）：https://www.japanmedai.com/zh-hant/second-opinion-topics/（简体：https://www.japanmedai.com/second-opinion/topics/）
-- 日本漢方文章（51篇，/kampo/zh-tw/NNN/ 對應 /kampo/NNN/）：https://www.japanmedai.com/kampo/zh-tw/
+- 日本漢方文章（52篇，/kampo/zh-tw/NNN/ 對應 /kampo/NNN/）：https://www.japanmedai.com/kampo/zh-tw/
 - 日本漢方100問：https://www.japanmedai.com/zh-hant/kampo-qa/（简体：https://www.japanmedai.com/kampo/qa/）
 <!--hant-twins:end-->
