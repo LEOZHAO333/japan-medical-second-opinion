@@ -4,7 +4,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 R0 = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))) + "/"
 sys.path.insert(0, R0 + "scripts")
 from hant_tw import to_tw
-from chronic_data import GROUPS, QUEUE
+from chronic_data import GROUPS, QUEUE, DRUGS_EXTRA
 e = html.escape; U = "https://www.japanmedai.com"; D = "2026-12-26"
 EXTRA_TW = [("乙肝", "B肝"), ("丙肝", "C肝"), ("阿托品", "阿托平"), ("透析瘙痒", "透析搔癢"), ("瘙痒", "搔癢"), ("体重管理", "體重管理")]
 HT_FIX = [("用戶", "使用者"), ("獲批", "核准"), ("批准", "核准"), ("溼疹", "濕疹"), ("風溼", "風濕"), ("特應性皮炎", "異位性皮膚炎"),
@@ -39,6 +39,7 @@ def drug_rows():
     for d in SPEC: rows.append((d[2], d[3], d[4], d[5], f"/guide/{d[1]}/", "日本特色药"))
     for d in PEDS: rows.append((d[2], d[3], d[4], d[5], f"/guide/{d[1]}/", "儿童药"))
     for n, jp, en, cn, use, co in MED: rows.append((cn, jp, en, use, f"/medicines/{n}/", "新药"))
+    for x in DRUGS_EXTRA: rows.append(tuple(x))
     seen = set(); out = []
     for r in rows:
         if r[4] in seen: continue
