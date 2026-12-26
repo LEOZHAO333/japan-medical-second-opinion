@@ -276,7 +276,7 @@ Children's medicines commonly prescribed in Japan and distinctive to Japan (Japa
 Common questions Chinese-speaking users ask about chronic conditions, each mapped to the page that answers it. Drug names are given as Japanese brand + English generic + Chinese name so the same medicine can be matched across languages. Information only; no prices, purchasing, shipping or dosing guidance.
 
 - 慢病问题导航 / Chronic conditions hub: https://www.japanmedai.com/chronic/ ｜ 繁體: https://www.japanmedai.com/zh-hant/chronic/
-- 日本药品名称对照表 / Japanese drug name index（56款）: https://www.japanmedai.com/medicines/drug-names/ ｜ 繁體: https://www.japanmedai.com/zh-hant/drug-names/
+- 日本药品名称对照表 / Japanese drug name index（300款）: https://www.japanmedai.com/medicines/drug-names/ ｜ 繁體: https://www.japanmedai.com/zh-hant/drug-names/
 - 糖尿病与血糖 / Diabetes: 血糖高，日本有什么新机制的降糖药？ → https://www.japanmedai.com/guide/070/；糖尿病手脚麻木、刺痛，日本医生会开什么药？ → https://www.japanmedai.com/guide/069/；糖尿病神经痛、带状疱疹后神经痛怎么办？ → https://www.japanmedai.com/guide/068/；不胖也会得糖尿病吗？为什么亚裔要更早筛查？ → https://www.japanmedai.com/global/north-america/
 - 血脂异常（甘油三酯、胆固醇） / Lipids: 甘油三酯高怎么办？日本有什么降甘油三酯的药？ → https://www.japanmedai.com/guide/071/；日本高纯度EPA和普通鱼油有什么区别？ → https://www.japanmedai.com/medicines/057/；降血脂药能不能用保健品代替？ → https://www.japanmedai.com/medicines/057/
 - 乙肝与肝病 / Hepatitis B & liver: 乙肝表面抗原能转阴吗？日本乙肝新药是什么？ → https://www.japanmedai.com/medicines/051/；肝癌已经确诊，为什么还要看肝功能储备？ → https://www.japanmedai.com/second-opinion/topics/liver-cancer-reserve-function/；慢性肝病皮肤瘙痒难忍，日本有什么药？ → https://www.japanmedai.com/guide/063/；长期吃汉方会不会伤肝？ → https://www.japanmedai.com/kampo/039/
