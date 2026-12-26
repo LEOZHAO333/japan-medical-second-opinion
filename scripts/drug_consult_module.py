@@ -2,7 +2,8 @@
 """药品页「用药咨询」模块（2026-12-26 定位调整：药品信息引流 → 私域咨询）。
 
 网站只提供药品信息，不做线上交易、不标价格；个别用药问题统一转到微信 / 邮件咨询。
-由 build_guides.py（药品类指南）、build_kampo_articles.py（新药、汉方长文）调用。
+由 build_guides.py（药品类指南）、build_kampo_articles.py（新药、汉方长文）调用；
+直接运行 python3 scripts/drug_consult_module.py [--check] 给新药、汉方 001–050 静态页补模块。
 文案不得出现购买、价格、邮寄、剂量等字样。
 """
 import html
@@ -26,3 +27,50 @@ def consult_html(kind="drug", pid=""):
     return (f'<section class="evidencePanel drugConsult"><h2>{h}</h2><p>{html.escape(t + TAIL)}</p>'
             f'<p><a href="mailto:{EMAIL}" data-jmai-track="consult" data-jmai-id="{tag}_email" data-jmai-position="article_footer">发邮件咨询 →</a> '
             f'<a href="/#contact" data-jmai-track="consult" data-jmai-id="{tag}_wechat" data-jmai-position="article_footer">查看微信咨询方式 →</a></p></section>')
+
+
+# ---- 给早期静态页补模块（2026-12-26 Leo 确认：新药 001–050、汉方 001–050 也要加） ----
+MARK = 'class="evidencePanel drugConsult"'
+
+
+def static_targets(root):
+    for sec, kind in (("medicines", "drug"), ("kampo", "kampo")):
+        for p in sorted((root / sec).glob("[0-9][0-9][0-9]/index.html")):
+            if int(p.parent.name) <= 50:  # 051 起由 build_kampo_articles.py 生成
+                yield kind, p
+
+
+def insert(html_, kind, pid):
+    if MARK in html_:
+        return html_
+    mod = consult_html(kind, pid)
+    for anchor in ('<section class="decisionPath">', '</article>', '</main>'):
+        if anchor in html_:
+            return html_.replace(anchor, mod + anchor, 1)
+    return html_
+
+
+def main():
+    import pathlib, sys
+    root = pathlib.Path(__file__).resolve().parents[1]
+    check = "--check" in sys.argv
+    missing, n = [], 0
+    for kind, p in static_targets(root):
+        old = p.read_text(encoding="utf-8")
+        new = insert(old, kind, p.parent.name)
+        if MARK not in new:
+            sys.exit("no anchor: " + str(p.relative_to(root)))
+        if new != old:
+            if check:
+                missing.append(str(p.relative_to(root)))
+            else:
+                p.write_text(new, encoding="utf-8"); n += 1
+    if check:
+        if missing:
+            sys.exit("drug consult module missing: " + ", ".join(missing[:10]))
+        print("PASS: drug consult module present on early medicines/kampo pages"); return
+    print("drug consult module inserted into", n, "pages")
+
+
+if __name__ == "__main__":
+    main()
