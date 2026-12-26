@@ -17,7 +17,7 @@ SRC = ROOT / "content/guide"
 BAD = ("草稿", "待审核", "待医学", "复审", "归档说明", "编辑版", "未发布", "GEO", "SEO", "Claude", "GPT",
        "主仓", "私库", "BLOCKED", "DRAFT", "知乎专栏系列草稿", "发布前须")
 SERIES = "日本医疗决策指南"
-DRUG_HUBS = ("/medicines/japan-specific/", "/medicines/japan-pediatric/")  # 药品类指南：用药咨询模块 + 药品导航
+DRUG_HUBS = ("/medicines/japan-specific/", "/medicines/japan-pediatric/", "/medicines/drug-names/", "/chronic/")  # 药品类指南：用药咨询模块 + 药品导航
 NAV_GUIDE = '<a href="/">首页</a><a href="/guide/">决策指南</a><a href="/second-opinion/">二次会诊</a><a href="/checkup/qa/">二次会诊问答</a>'
 NAV_DRUG = '<a href="/">首页</a><a href="/medicines/drug-names/">日本药品</a><a href="/chronic/">慢病导航</a><a href="/second-opinion/">二次会诊</a>'
 e = lambda x: html.escape(str(x), quote=True)
