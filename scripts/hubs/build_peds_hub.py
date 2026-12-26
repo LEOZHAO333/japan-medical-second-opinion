@@ -122,7 +122,7 @@ L_CN = dict(htmllang="zh-CN", inlang="zh-CN", locale="zh_CN", pub="JapanMed AI�
  h_list="药品一览", cols=["药品（日文商品名／中文名／通用名）","用于","日本企业","日本特色","儿童处方占比","详细页"], det="详细解读 →",
  note="儿童处方占比为按成分合计的处方额比例，反映的是“日本医保处方中有多少用在了儿童身上”，不代表疗效或推荐程度。维生素K2糖浆的新生儿预防多在分娩住院期间给予，NDB比例不具参考意义，以“—”表示。",
  h_warn="阅读前请注意", warn=["这些页面只介绍日本的批准状态、日本说明书和公开的临床资料，不代表这些药品在其他国家可以购买、使用或携带入境。","儿童用药的剂量必须按年龄和体重由医生决定，本站不提供任何剂量建议。","抗菌药、抗流感药只在医生判断确有必要时使用；地西泮栓剂属于管制精神药品。","本站不提供药品价格、代购或邮寄服务。"],
- h_next="下一步", next="如果孩子有慢性病或罕见病，正在考虑听取日本专科医生的意见，可以先整理病历、检查结果和用药记录。",
+ h_next="下一步", next="如果孩子有慢性病或罕见病，正在考虑听取日本专科医生的意见，可以先整理病历、检查结果和用药记录。 对日本用药还有疑问，可以添加微信 Japanyao111 或发邮件至 wenteng33333@gmail.com 咨询。本站只提供药品信息，不在线销售药品，也不标示价格。",
  nextlinks='<a href="/second-opinion/">了解日本专家第二意见 →</a><a href="/medicines/japan-specific/">日本特色药：日本首批或日本独有适应症的药品 →</a>',
  foot="JapanMed AI · 文腾株式会社 Bunto Co., Ltd.", footnote="医疗信息用于教育与资料整理，不替代医生诊断和治疗。", kicker="JAPANESE PEDIATRIC MEDICINES")
 L_HANT = dict(htmllang="zh-Hant-TW", inlang="zh-Hant", locale="zh_TW", pub="JapanMed AI｜文騰株式會社", home="/zh-hant/", tag="日本醫療知識與預約協調服務平台",
@@ -137,7 +137,7 @@ L_HANT = dict(htmllang="zh-Hant-TW", inlang="zh-Hant", locale="zh_TW", pub="Japa
  h_list="藥品一覽", cols=["藥品（日文商品名／中文／學名）","適用於","日本廠商","日本特色","兒童處方占比","詳細說明"], det="詳細解讀（簡體中文）→",
  note="兒童處方占比為依成分合計的處方金額比例，代表「日本健保處方中有多少用在兒童身上」，不代表療效或推薦程度。維生素K2糖漿的新生兒預防多在生產住院期間給予，NDB比例不具參考意義，以「—」表示。",
  h_warn="閱讀前請注意", warn=["本頁僅介紹日本的核准狀態、日本仿單與公開臨床資料，不代表這些藥品在其他國家或地區可以購買、使用或攜帶入境。","兒童用藥劑量必須依年齡與體重由醫師決定，本站不提供任何劑量建議。","抗生素、抗流感藥只在醫師判斷確有必要時使用；Diazepam栓劑屬於管制藥品。","本站不提供藥品價格、代購或寄送服務。"],
- h_next="下一步", next="如果孩子有慢性病或罕見疾病，正在考慮聽取日本專科醫師的意見，可以先整理病歷、檢查報告與用藥紀錄。",
+ h_next="下一步", next="如果孩子有慢性病或罕見疾病，正在考慮聽取日本專科醫師的意見，可以先整理病歷、檢查報告與用藥紀錄。 對日本用藥還有疑問，可以加微信 Japanyao111 或寄電子郵件至 wenteng33333@gmail.com 詢問。本站只提供藥品資訊，不在線上販售藥品，也不標示價格。",
  nextlinks='<a href="/zh-hant/second-opinion-guide/">日本專家第二意見指南 →</a><a href="/zh-hant/japan-specific-medicines/">日本特色藥一覽 →</a>',
  foot="JapanMed AI · 文騰株式會社 Bunto Co., Ltd.", footnote="網站內容用於醫療資訊整理與健康教育，不替代醫師的診斷與治療。", kicker="JAPANESE PEDIATRIC MEDICINES")
 L_EN = dict(htmllang="en", inlang="en", locale="en_US", pub="JapanMed AI | Bunto Co., Ltd.", home="/en/", tag="Japanese specialist decision support",
@@ -152,7 +152,7 @@ L_EN = dict(htmllang="en", inlang="en", locale="en_US", pub="JapanMed AI | Bunto
  h_list="The list", cols=["Medicine (Japanese brand / common name / generic)","Used for","Company in Japan","What is distinctive","Pediatric share","Details"], det="Read more (Chinese) →",
  note="Pediatric share describes how much of the drug's Japanese insurance prescribing goes to children. It is not a measure of effectiveness or a recommendation. Newborn vitamin K2 prophylaxis is usually given during the birth stay, so its NDB share is not meaningful and is shown as “—”.",
  h_warn="Before you read on", warn=["These pages describe Japanese approval status, Japanese package inserts and published clinical data. They do not mean a medicine can be bought, used or carried into another country.","Children's doses depend on age and weight and must be set by a doctor. We do not give dosing advice.","Antibiotics and influenza drugs should be used only when a doctor decides they are needed; diazepam suppositories are a controlled substance.","We do not sell, quote prices for or ship any medicine."],
- h_next="Next steps", next="If your child has a chronic or rare condition and you are considering an opinion from a Japanese specialist, start by gathering medical records, test results and a medication history.",
+ h_next="Next steps", next="If your child has a chronic or rare condition and you are considering an opinion from a Japanese specialist, start by gathering medical records, test results and a medication history. For questions about a medicine used in Japan, contact us on WeChat (Japanyao111) or by email at wenteng33333@gmail.com. This site provides information only; we do not sell medicines online or list prices.",
  nextlinks='<a href="/en/second-opinion-guide/">Japanese specialist second opinion guide →</a><a href="/en/japan-specific-medicines/">Japan-specific medicines →</a>',
  foot="JapanMed AI · Bunto Co., Ltd. (文腾株式会社)", footnote="Medical information for education and record preparation only. It does not replace diagnosis or treatment by your doctor.", kicker="JAPANESE PEDIATRIC MEDICINES")
 

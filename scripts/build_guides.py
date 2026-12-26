@@ -9,6 +9,7 @@ verified date present, no internal/workflow words, related links resolve to repo
 import html, json, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from expert_opinion_module import module_html
+from drug_consult_module import consult_html
 import pillar_links  # keeps pillar back-links
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 SITE = "https://www.japanmedai.com"
@@ -16,6 +17,9 @@ SRC = ROOT / "content/guide"
 BAD = ("草稿", "待审核", "待医学", "复审", "归档说明", "编辑版", "未发布", "GEO", "SEO", "Claude", "GPT",
        "主仓", "私库", "BLOCKED", "DRAFT", "知乎专栏系列草稿", "发布前须")
 SERIES = "日本医疗决策指南"
+DRUG_HUBS = ("/medicines/japan-specific/", "/medicines/japan-pediatric/", "/medicines/drug-names/", "/chronic/")  # 药品类指南：用药咨询模块 + 药品导航
+NAV_GUIDE = '<a href="/">首页</a><a href="/guide/">决策指南</a><a href="/second-opinion/">二次会诊</a><a href="/checkup/qa/">二次会诊问答</a>'
+NAV_DRUG = '<a href="/">首页</a><a href="/medicines/drug-names/">日本药品</a><a href="/chronic/">慢病导航</a><a href="/second-opinion/">二次会诊</a>'
 e = lambda x: html.escape(str(x), quote=True)
 
 
@@ -99,18 +103,20 @@ def render(meta, body):
         {"@type": "ListItem", "position": 3, "name": title, "item": url}]}
     fq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in meta["faqs"]]}
+    is_drug = any(r["url"] in DRUG_HUBS for r in meta["related"])
     h = ['<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">',
          f'<title>{T}</title><meta name="description" content="{e(desc)}"><meta name="robots" content="{"index,follow,max-snippet:-1,max-image-preview:large" if meta.get("indexable", True) else "noindex,nofollow"}"><link rel="canonical" href="{url}">',
          f'<meta property="og:type" content="article"><meta property="og:site_name" content="JapanMedAI"><meta property="og:title" content="{T}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta name="twitter:card" content="summary">',
          '<link rel="stylesheet" href="/assets/jmai.css">',
          '<style>.article{max-width:900px;margin:0 auto;padding:36px 20px 70px;overflow-wrap:break-word}.guide p{line-height:1.9}.guide h2{margin-top:2em}.guide .meta{color:#5b6b7a;font-size:14px}.guide .faq h3{margin-top:1.2em}.guide .tableWrap{overflow-x:auto}.guide table{border-collapse:collapse;width:100%;font-size:15px}.guide th,.guide td{border:1px solid #d6e2ea;padding:8px;text-align:left}</style>',
          ld(art), ld(bc), ld(fq), '</head><body>',
-         '<div class="top"><div class="wrap nav navHome"><a class="brand" href="/">JapanMed AI<small>日本医疗知识与预约协调服务平台</small></a><nav class="navMenu"><a href="/">首页</a><a href="/guide/">决策指南</a><a href="/second-opinion/">二次会诊</a><a href="/checkup/qa/">二次会诊问答</a></nav></div></div>',
+         '<div class="top"><div class="wrap nav navHome"><a class="brand" href="/">JapanMed AI<small>日本医疗知识与预约协调服务平台</small></a><nav class="navMenu">' + (NAV_DRUG if is_drug else NAV_GUIDE) + '</nav></div></div>',
          f'<main class="article guide"><div class="crumb"><a href="/">首页</a> › <a href="/guide/">{SERIES}</a> › 第{int(gid)}篇</div><article><header><span class="kicker">{SERIES}</span><h1>{e(title)}</h1>',
          f'<p class="meta">德川在東京｜JapanMedAI｜官网发布：{meta["published"]}｜资料核对：{meta["verified"]}</p></header>',
          body_html(body),
          '<section class="faq"><h2>常见问题</h2>' + "".join("<h3>" + e(f["q"]) + "</h3><p>" + e(f["a"]) + "</p>" for f in meta["faqs"]) + "</section>",
          '<section class="evidencePanel"><h2>参考资料</h2><ul>' + "".join(f'<li><a href="{e(s["url"])}" target="_blank" rel="noopener">{e(s["label"])}</a></li>' for s in meta["sources"]) + f'</ul><p>资料核对日期：{meta["verified"]}。医院流程与费用可能调整，申请前请以各机构最新公开信息为准。</p></section>',
+         (consult_html("drug", gid) if is_drug else ""),
          module_html(),
          '<section class="decisionPath"><h2>延伸阅读</h2><div class="relatedGrid">' + "".join(f'<a href="{e(r["url"])}">{e(r["text"])} →</a>' for r in meta["related"]) + '<a href="/second-opinion/">了解日本癌症第二意见服务 →</a></div></section>',
          ('<p class="small">本文首发于“德川在東京”知乎专栏，官网版补充了来源核对与常见问题。本页为医学信息教育，不替代医生诊断、处方或治疗决定；不承诺任何医疗机构接诊。</p>' if meta.get("zhihu_url") else '<p class="small">本文为JapanMedAI原创医学科普。内容基于公开医学与监管资料，不替代医生诊断、处方或治疗决定，也不承诺任何医疗机构接诊。</p>'),

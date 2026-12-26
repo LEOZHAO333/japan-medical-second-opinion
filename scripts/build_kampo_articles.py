@@ -12,6 +12,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); import pillar_
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from expert_opinion_module import module_html  # noqa: E402
+from drug_consult_module import consult_html  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 SITE = "https://www.japanmedai.com"
@@ -20,7 +21,7 @@ NOTE_MED = "药品批准与适应证以 PMDA 电子说明书、厚生劳动省�
 NOTE_BNCT = "BNCT 监管信息以 PMDA、厚生劳动省及企业公告原文为准；获批范围不等于个体适用，具体病例须由实施机构依据完整资料正式评估。"
 SECTIONS = {
     "kampo": {"src": "content/kampo-articles", "label": "日本汉方", "kicker": "JAPANESE KAMPO",
-              "nav": '<a href="/">首页</a><a href="/kampo/">日本汉方</a><a href="/kampo/qa/">汉方100问</a><a href="/second-opinion/">二次会诊</a>',
+              "nav": '<a href="/">首页</a><a href="/medicines/drug-names/">日本药品</a><a href="/kampo/">日本汉方</a><a href="/kampo/qa/">汉方100问</a><a href="/second-opinion/">二次会诊</a>', "consult": "kampo",
               "anchor": 'data-jmai-id="hub_kampo_050" data-jmai-position="hub"><h3>怎么看一篇“日本汉方神方”文章是否可信？</h3></a>',
               "extra": ('<a href="/kampo/qa/">日本汉方100问 →</a><a href="/kampo/">查看日本汉方专题 →</a>'),
               "llms_head": "## 日本汉方长文（/kampo/051/ 起）", "a2": False,
@@ -28,7 +29,7 @@ SECTIONS = {
               "foot": "本页为医学信息教育，不替代医生诊断、处方或用药建议；不推荐购买任何具体产品。", "note": NOTE_KAMPO,
               "zhihu_link": "《日本汉方研究室》", "zhihu_pre": "本文同步发布于“德川在東京”知乎专栏"},
     "bnct": {"src": "content/bnct-articles", "label": "日本BNCT", "kicker": "JAPAN BNCT",
-             "nav": '<a href="/">首页</a><a href="/bnct/">日本BNCT</a><a href="/bnct/qa/">BNCT问答</a><a href="/second-opinion/">二次会诊</a>',
+             "consult": None, "nav": '<a href="/">首页</a><a href="/bnct/">日本BNCT</a><a href="/bnct/qa/">BNCT问答</a><a href="/second-opinion/">二次会诊</a>',
              "anchor": 'data-jmai-id="hub_bnct_050" data-jmai-position="hub"><h3>准备BNCT二次意见时，最值得先问专家哪5个问题？</h3></a>',
              "extra": ('<a href="/bnct/qa/">BNCT问答 →</a><a href="/bnct/">查看日本BNCT专题 →</a>'),
              "llms_head": "## BNCT评估长文（/bnct/051/ 起）", "a2": "bnct",
@@ -36,7 +37,7 @@ SECTIONS = {
              "foot": "本页为医学信息教育，不替代医生诊断或治疗决定；BNCT是否适用须由实施机构依据完整资料正式评估，不构成接诊或疗效承诺。", "note": NOTE_BNCT,
              "zhihu_link": "知乎", "zhihu_pre": "本文同步发布于“德川在東京”"},
     "medicines": {"src": "content/medicine-articles", "label": "日本新药", "kicker": "JAPAN NEW MEDICINES",
-                  "nav": '<a href="/">首页</a><a href="/medicines/">日本新药</a><a href="/second-opinion/guide/">第二意见指南</a>',
+                  "nav": '<a href="/">首页</a><a href="/medicines/drug-names/">日本药品</a><a href="/medicines/">日本新药</a><a href="/chronic/">慢病导航</a><a href="/second-opinion/guide/">第二意见指南</a>', "consult": "drug",
                   "anchor": 'data-jmai-id="hub_medicines_050" data-jmai-position="hub"><h3>判断一个“日本特效药”宣传是否靠谱，最少查哪4项？</h3></a>',
                   "extra": '<a href="/medicines/">查看日本新药专题 →</a>',
                   "llms_head": "## 日本新药长文（/medicines/051/ 起）", "a2": "default",
@@ -155,6 +156,7 @@ def render(meta, body, sec):
          '<section class="faq"><h2>常见问题</h2>' + "".join("<h3>" + e(f["q"]) + "</h3><p>" + e(f["a"]) + "</p>" for f in meta["faqs"]) + "</section>",
          '<section class="evidencePanel"><h2>可以去哪里核对</h2><ul>' + "".join(f'<li><a href="{e(s["url"])}" target="_blank" rel="noopener">{e(s["label"])}</a></li>' for s in meta["sources"])
          + f'</ul><p>资料核对日期：{meta["verified"]}。{C["note"]}</p></section>',
+         (consult_html(C["consult"], gid) if C["consult"] else ""),
          (module_html(C["a2"]) if C["a2"] else ""),
          '<section class="decisionPath"><h2>延伸阅读</h2><div class="relatedGrid">' + "".join(f'<a href="{e(r["url"])}">{e(r["text"])} →</a>' for r in meta["related"])
          + C["extra"] + '</div></section>',
@@ -228,13 +230,15 @@ def sync_llms(text, items, sec):
 
 
 HOME_START, HOME_END = "<!--home-focus:start-->", "<!--home-focus:end-->"
-HOME_FIXED = [
-    ("/second-opinion/guide/", "日本专家第二意见指南", "适用情况、资料准备、流程与常见误区，并汇总全部第二意见相关文章。"),
-    ("/hospitals/international-patient/", "海外患者申请日本医院：6步", "从资料预审、介绍状到接诊确认，先搞清流程再联系医院。"),
-    ("/bnct/guide/", "日本BNCT评估指南", "获批范围、评估资料与决策流程，并汇总全部BNCT文章。"),
+HOME_FIXED = [  # 2026-12-26 定位调整：药品与慢病信息在前，二次会诊与BNCT在后
+    ("/medicines/drug-names/", "日本药品名称对照表", "日文商品名、英文通用名和中文名一表对照，点击即可查看每款药的日本说明。"),
+    ("/chronic/", "慢病问题导航", "糖尿病、血脂、乙肝、肾病、胃病、过敏、眼病、神经痛等常见问题，对应日本药品说明。"),
+    ("/medicines/japan-specific/", "日本特色药一览", "日本首批或日本独有适应证的药品，附批准时间和适用范围。"),
+    ("/medicines/japan-pediatric/", "日本儿童常用药30款", "日本儿科常开、具有日本特色的儿童药，按过敏、咳喘、抗感染等分类。"),
     ("/kampo/guide/", "日本汉方用药指南", "说明书怎么看、哪些成分要注意、什么时候先就医，并汇总全部汉方文章。"),
-    ("/ips/guide/", "日本iPS再生医疗指南", "两款获批产品的适用范围、临床试验与防骗要点，并汇总全部iPS文章。"),
-    ("/checkup/qa/", "癌症第二意见100问", "第二意见的准备、流程与常见误区。"),
+    ("/second-opinion/guide/", "日本专家第二意见指南", "适用情况、资料准备、流程与常见误区，并汇总全部第二意见相关文章。"),
+    ("/bnct/guide/", "日本BNCT评估指南", "获批范围、评估资料与决策流程，并汇总全部BNCT文章。"),
+    ("/hospitals/international-patient/", "海外患者申请日本医院：6步", "从资料预审、介绍状到接诊确认，先搞清流程再联系医院。"),
 ]
 
 
