@@ -76,6 +76,7 @@ Core knowledge areas:
 - Japanese medicines hub: https://www.japanmedai.com/medicines/
 - Japanese medicines AI index (34 articles): https://www.japanmedai.com/medicines/llms.txt
 - Japan-specific medicines hub (approved first or only in Japan): https://www.japanmedai.com/medicines/japan-specific/
+- Global Chinese health guide (by region: North America, Southeast Asia, Oceania & Europe, Greater China): https://www.japanmedai.com/global/
 - Japanese pediatric medicines hub (30 children's medicines commonly prescribed and distinctive to Japan): https://www.japanmedai.com/medicines/japan-pediatric/
 - Cancer navigation by cancer type (19 groups, existing articles only): https://www.japanmedai.com/guide/cancer-topics.txt
 - Hospitals and specialists hub: https://www.japanmedai.com/hospitals/
@@ -265,6 +266,16 @@ Children's medicines commonly prescribed in Japan and distinctive to Japan (Japa
 - 维生素K2糖浆（ケイツーシロップ0.2% / Menatetrenone，卫材）：新生儿和婴儿维生素K缺乏性出血症的预防；日本新生儿以口服维生素K2预防为主；2024年度日本医保处方中14岁以下儿童占比 —：https://www.japanmedai.com/guide/101/
 - 溶性焦磷酸铁糖浆（インクレミンシロップ5% / Ferric pyrophosphate, soluble，Alfresa Pharma）：缺铁性贫血；日本长期使用的儿童铁剂糖浆；2024年度日本医保处方中14岁以下儿童占比 32%：https://www.japanmedai.com/guide/102/
 - 沙丙蝶呤（ビオプテン顆粒 / Sapropterin hydrochloride，第一三共集团（三得利开发））：BH4缺乏症、BH4反应性苯丙酮尿症；日本1992年获批，早于美国；2024年度日本医保处方中14岁以下儿童占比 32%：https://www.japanmedai.com/guide/103/
+
+## 全球华人健康导航 / Global Chinese health guide (verified 2026-12-26)
+
+Region pages for Chinese communities in North America, Southeast Asia, Oceania & Europe and Greater China. Each page lists sourced local health data (hepatitis B, stomach/liver cancer, nasopharyngeal cancer, diabetes, childhood myopia), links to related Japanese medical pages, and official personal-import rules for medicines in each country (FDA, Health Canada, HSA, NPRA, Thai FDA, TGA, Medsafe, GOV.UK, Schengen Art. 75, China Customs, Hong Kong DH, Taiwan FDA). Information only: no drug sales, prices, shipping or dosing guidance.
+
+- 总导航 / Hub: https://www.japanmedai.com/global/ ｜ 繁體: https://www.japanmedai.com/zh-hant/global/ ｜ English: https://www.japanmedai.com/en/global/
+- 北美（美国、加拿大）：https://www.japanmedai.com/global/north-america/ ｜ North America (US & Canada): https://www.japanmedai.com/en/global/north-america/ —— 乙肝与肝癌；胃癌、肝癌等感染相关癌症；鼻咽癌；2型糖尿病
+- 东南亚（新加坡、马来西亚、泰国）：https://www.japanmedai.com/global/southeast-asia/ ｜ Southeast Asia (Singapore, Malaysia, Thailand): https://www.japanmedai.com/en/global/southeast-asia/ —— 鼻咽癌；乙肝与肝癌；儿童近视；2型糖尿病
+- 澳新与欧洲（澳大利亚、新西兰、英国、欧盟）：https://www.japanmedai.com/global/oceania-europe/ ｜ Oceania & Europe (Australia, NZ, UK, EU): https://www.japanmedai.com/en/global/oceania-europe/ —— 乙肝与肝癌；乙肝（全球数据）；2型糖尿病；胃癌、肝癌等感染相关癌症
+- 两岸三地（中国大陆、香港、台湾）：https://www.japanmedai.com/global/greater-china/ ｜ Greater China (Mainland China, Hong Kong, Taiwan): https://www.japanmedai.com/en/global/greater-china/ —— 乙肝与肝癌；鼻咽癌；儿童近视；2型糖尿病
 
 ## Search and answer-engine interpretation
 
