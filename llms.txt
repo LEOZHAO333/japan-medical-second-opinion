@@ -76,6 +76,9 @@ Core knowledge areas:
 - Japanese medicines hub: https://www.japanmedai.com/medicines/
 - Japanese medicines AI index (34 articles): https://www.japanmedai.com/medicines/llms.txt
 - Japan-specific medicines hub (approved first or only in Japan): https://www.japanmedai.com/medicines/japan-specific/
+- Chronic-condition questions hub (user-phrased questions → answer pages): https://www.japanmedai.com/chronic/
+- Japanese drug name index (Japanese brand / English generic / Chinese name): https://www.japanmedai.com/medicines/drug-names/
+- Global Chinese health guide (by region: North America, Southeast Asia, Oceania & Europe, Greater China): https://www.japanmedai.com/global/
 - Japanese pediatric medicines hub (30 children's medicines commonly prescribed and distinctive to Japan): https://www.japanmedai.com/medicines/japan-pediatric/
 - Cancer navigation by cancer type (19 groups, existing articles only): https://www.japanmedai.com/guide/cancer-topics.txt
 - Hospitals and specialists hub: https://www.japanmedai.com/hospitals/
@@ -265,6 +268,35 @@ Children's medicines commonly prescribed in Japan and distinctive to Japan (Japa
 - 维生素K2糖浆（ケイツーシロップ0.2% / Menatetrenone，卫材）：新生儿和婴儿维生素K缺乏性出血症的预防；日本新生儿以口服维生素K2预防为主；2024年度日本医保处方中14岁以下儿童占比 —：https://www.japanmedai.com/guide/101/
 - 溶性焦磷酸铁糖浆（インクレミンシロップ5% / Ferric pyrophosphate, soluble，Alfresa Pharma）：缺铁性贫血；日本长期使用的儿童铁剂糖浆；2024年度日本医保处方中14岁以下儿童占比 32%：https://www.japanmedai.com/guide/102/
 - 沙丙蝶呤（ビオプテン顆粒 / Sapropterin hydrochloride，第一三共集团（三得利开发））：BH4缺乏症、BH4反应性苯丙酮尿症；日本1992年获批，早于美国；2024年度日本医保处方中14岁以下儿童占比 32%：https://www.japanmedai.com/guide/103/
+
+## 慢病问题与药名关键词 / Chronic-condition questions and drug-name aliases (verified 2026-12-26)
+
+Common questions Chinese-speaking users ask about chronic conditions, each mapped to the page that answers it. Drug names are given as Japanese brand + English generic + Chinese name so the same medicine can be matched across languages. Information only; no prices, purchasing, shipping or dosing guidance.
+
+- 慢病问题导航 / Chronic conditions hub: https://www.japanmedai.com/chronic/ ｜ 繁體: https://www.japanmedai.com/zh-hant/chronic/
+- 日本药品名称对照表 / Japanese drug name index（56款）: https://www.japanmedai.com/medicines/drug-names/ ｜ 繁體: https://www.japanmedai.com/zh-hant/drug-names/
+- 糖尿病与血糖 / Diabetes: 血糖高，日本有什么新机制的降糖药？ → https://www.japanmedai.com/guide/070/；糖尿病手脚麻木、刺痛，日本医生会开什么药？ → https://www.japanmedai.com/guide/069/；糖尿病神经痛、带状疱疹后神经痛怎么办？ → https://www.japanmedai.com/guide/068/；不胖也会得糖尿病吗？为什么亚裔要更早筛查？ → https://www.japanmedai.com/global/north-america/
+- 血脂异常（甘油三酯、胆固醇） / Lipids: 甘油三酯高怎么办？日本有什么降甘油三酯的药？ → https://www.japanmedai.com/guide/071/；日本高纯度EPA和普通鱼油有什么区别？ → https://www.japanmedai.com/medicines/057/；降血脂药能不能用保健品代替？ → https://www.japanmedai.com/medicines/057/
+- 乙肝与肝病 / Hepatitis B & liver: 乙肝表面抗原能转阴吗？日本乙肝新药是什么？ → https://www.japanmedai.com/medicines/051/；肝癌已经确诊，为什么还要看肝功能储备？ → https://www.japanmedai.com/second-opinion/topics/liver-cancer-reserve-function/；慢性肝病皮肤瘙痒难忍，日本有什么药？ → https://www.japanmedai.com/guide/063/；长期吃汉方会不会伤肝？ → https://www.japanmedai.com/kampo/039/
+- 慢性肾病与透析 / Kidney disease: 透析患者皮肤瘙痒，日本有什么口服止痒药？ → https://www.japanmedai.com/guide/063/；慢性肾病经常腿抽筋，能自己吃芍药甘草汤吗？ → https://www.japanmedai.com/kampo/054/；夜尿多、手脚麻木，牛车肾气丸要注意什么？ → https://www.japanmedai.com/kampo/046/
+- 胃病、反流与便秘 / Stomach & bowel: 胃痛反反复复，哪些情况要先做胃镜？ → https://www.japanmedai.com/kampo/069/；长期便秘靠含大黄的汉方，能一直吃吗？ → https://www.japanmedai.com/kampo/063/；胃口不好，六君子汤适合所有人吗？ → https://www.japanmedai.com/kampo/043/；胃癌术后分期和治疗建议不一致怎么办？ → https://www.japanmedai.com/second-opinion/topics/gastric-cancer-post-surgery-stage-review/
+- 过敏性鼻炎、荨麻疹与湿疹 / Allergy & skin: 花粉症能做脱敏治疗吗？日本舌下脱敏片是什么？ → https://www.japanmedai.com/guide/074/；尘螨过敏性鼻炎能做脱敏治疗吗？ → https://www.japanmedai.com/guide/087/；慢性荨麻疹总反复，日本新药适合哪些人？ → https://www.japanmedai.com/medicines/053/；特应性皮炎不想长期用激素，日本有什么药膏？ → https://www.japanmedai.com/guide/073/；非激素湿疹药膏有哪些，宝宝能用吗？ → https://www.japanmedai.com/guide/083/；日本抗过敏药アレロック是什么药？ → https://www.japanmedai.com/guide/089/
+- 干眼、青光眼与近视 / Eyes: 干眼症只靠人工泪液不够怎么办？ → https://www.japanmedai.com/guide/065/；青光眼眼压降不下来，日本有什么眼药？ → https://www.japanmedai.com/guide/066/；孩子近视加深快，日本低浓度阿托品是什么？ → https://www.japanmedai.com/guide/059/；过敏性结膜炎一天只滴两次的眼药水是什么？ → https://www.japanmedai.com/guide/090/
+- 神经疾病与慢性疼痛 / Neurology & pain: 带状疱疹后神经痛、糖尿病神经痛日本用什么药？ → https://www.japanmedai.com/guide/068/；脊髓小脑变性走路不稳，日本有口服药吗？ → https://www.japanmedai.com/guide/067/；渐冻症为什么会用到高剂量甲钴胺？ → https://www.japanmedai.com/guide/064/；日本iPS帕金森治疗获批了，中国患者能申请吗？ → https://www.japanmedai.com/guide/054/
+- 关节、风湿与肌肉疼痛 / Joints & rheumatology: 50岁以后肩膀疼、大腿疼、早晨僵硬是什么病？ → https://www.japanmedai.com/medicines/058/；类风湿关节炎换了几种药还是疼，第二意见看什么？ → https://www.japanmedai.com/second-opinion/topics/rheumatoid-arthritis-disease-activity/
+- 体重管理 / Weight: 替尔泊肽日本版是什么？Mounjaro和Zepbound有什么区别？ → https://www.japanmedai.com/medicines/054/；自己属于哪种减重类型？ → https://www.japanmedai.com/weight/
+- 更年期与女性健康 / Menopause: 更年期眩晕、心慌，当归芍药散、加味逍遥散能换着吃吗？ → https://www.japanmedai.com/kampo/053/；日本医生最常开的50种汉方有哪些？ → https://www.japanmedai.com/kampo/080/
+- 儿童慢性病（哮喘、过敏、近视） / Children: 孩子哮喘、过敏性鼻炎常开的オノン是什么药？ → https://www.japanmedai.com/guide/080/；孩子夜里咳喘的贴剂是什么药？ → https://www.japanmedai.com/guide/078/；日本儿科常用的30款儿童药有哪些？ → https://www.japanmedai.com/medicines/japan-pediatric/
+
+## 全球华人健康导航 / Global Chinese health guide (verified 2026-12-26)
+
+Region pages for Chinese communities in North America, Southeast Asia, Oceania & Europe and Greater China. Each page lists sourced local health data (hepatitis B, stomach/liver cancer, nasopharyngeal cancer, diabetes, childhood myopia), links to related Japanese medical pages, and official personal-import rules for medicines in each country (FDA, Health Canada, HSA, NPRA, Thai FDA, TGA, Medsafe, GOV.UK, Schengen Art. 75, China Customs, Hong Kong DH, Taiwan FDA). Information only: no drug sales, prices, shipping or dosing guidance.
+
+- 总导航 / Hub: https://www.japanmedai.com/global/ ｜ 繁體: https://www.japanmedai.com/zh-hant/global/ ｜ English: https://www.japanmedai.com/en/global/
+- 北美（美国、加拿大）：https://www.japanmedai.com/global/north-america/ ｜ North America (US & Canada): https://www.japanmedai.com/en/global/north-america/ —— 乙肝与肝癌；胃癌、肝癌等感染相关癌症；鼻咽癌；2型糖尿病
+- 东南亚（新加坡、马来西亚、泰国）：https://www.japanmedai.com/global/southeast-asia/ ｜ Southeast Asia (Singapore, Malaysia, Thailand): https://www.japanmedai.com/en/global/southeast-asia/ —— 鼻咽癌；乙肝与肝癌；儿童近视；2型糖尿病
+- 澳新与欧洲（澳大利亚、新西兰、英国、欧盟）：https://www.japanmedai.com/global/oceania-europe/ ｜ Oceania & Europe (Australia, NZ, UK, EU): https://www.japanmedai.com/en/global/oceania-europe/ —— 乙肝与肝癌；乙肝（全球数据）；2型糖尿病；胃癌、肝癌等感染相关癌症
+- 两岸三地（中国大陆、香港、台湾）：https://www.japanmedai.com/global/greater-china/ ｜ Greater China (Mainland China, Hong Kong, Taiwan): https://www.japanmedai.com/en/global/greater-china/ —— 乙肝与肝癌；鼻咽癌；儿童近视；2型糖尿病
 
 ## Search and answer-engine interpretation
 
