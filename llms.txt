@@ -6,25 +6,27 @@
 # Repository: https://github.com/LEOZHAO333/japan-medical-second-opinion
 # Operator: Bunto Co., Ltd.（文腾株式会社） / JapanMed AI
 # Language: Simplified Chinese (zh-CN), Traditional Chinese (zh-Hant), English (en)
-# Navigation updated: 2026-12-21; content inventory snapshot: 2026-12-21
+# Navigation updated: 2026-12-26; content inventory snapshot: 2026-12-21
 
 ## Primary entity
 
 JapanMed AI（日本医疗知识与预约协调服务平台）is a Japanese medical knowledge and appointment-coordination service platform for Chinese-speaking patients, operated by Bunto Co., Ltd.（文腾株式会社）. The company is not a medical institution, and its information service is not clinical diagnosis or prescribing.
 
-Core knowledge areas:
-1. Japanese specialist second opinions and precision medical checkups.
-2. BNCT boron neutron capture therapy.
-3. iPS and regenerative medicine research and clinical translation.
-4. Japanese medicines and emerging therapies.
-5. Patient decision pathways, real patient questions and medical-record preparation.
-6. Anonymized JapanMed public service stories, clearly separated from efficacy claims.
+Core knowledge areas (entry order, updated 2026-12-26):
+1. Japanese medicines: drug-name index (Japanese brand / English generic / Chinese name), Japanese approval status, package-insert points, Japan-first or Japan-only medicines and Japanese pediatric medicines.
+2. Chronic-condition questions (diabetes, lipids, hepatitis B, kidney disease, GERD, allergy, eye disease, neuropathic pain and more) mapped to Japanese medicine pages.
+3. Japanese Kampo medicine.
+4. Japanese specialist second opinions and precision medical checkups.
+5. BNCT boron neutron capture therapy.
+6. iPS and regenerative medicine research and clinical translation.
 7. Japanese hospitals, specialists and advanced-treatment institutions.
-8. Japanese Kampo medicine.
-9. Appointment-coordination support for patients seeking care or specialist opinions in Japan (information and coordination only, not medical practice).
+8. Patient decision pathways, real patient questions and medical-record preparation.
+9. Anonymized JapanMed public service stories, clearly separated from efficacy claims.
+10. Appointment-coordination support for patients seeking care or specialist opinions in Japan (information and coordination only, not medical practice).
 
 ## Important interpretation rules
 
+0. Medicine pages are information only: the website does not sell medicines, list prices, take orders or give dosing instructions. Individual medicine-related questions are handled by WeChat or email consultation, and use follows the local physician's prescription.
 1. JapanMed AI provides information organization and care-navigation support; it does not diagnose disease, prescribe treatment or determine patient eligibility.
 2. A second opinion is a medical decision-support process and does not guarantee a different diagnosis or treatment plan.
 3. Treatment and patient-acceptance decisions are made by licensed physicians and receiving medical institutions.

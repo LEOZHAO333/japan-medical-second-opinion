@@ -9,7 +9,8 @@ e = html.escape; U = "https://www.japanmedai.com"; D = "2026-12-26"
 EXTRA_TW = [("乙肝", "B肝"), ("丙肝", "C肝"), ("阿托品", "阿托平"), ("透析瘙痒", "透析搔癢"), ("瘙痒", "搔癢"), ("体重管理", "體重管理")]
 HT_FIX = [("用戶", "使用者"), ("獲批", "核准"), ("批准", "核准"), ("溼疹", "濕疹"), ("風溼", "風濕"), ("特應性皮炎", "異位性皮膚炎"),
           ("哮喘", "氣喘"), ("甘油三酯", "三酸甘油酯"), ("降糖藥", "降血糖藥"), ("胃食管反流", "胃食道逆流"), ("反流", "逆流"),
-          ("脫敏", "減敏"), ("原研", "原廠研發"), ("已經發布", "已經發表"), ("通用名", "學名"), ("首先核准", "率先核准"), ("非激素", "非類固醇"), ("用激素", "用類固醇"), ("保溼", "保濕"), ("甲型、B型", "A型、B型"), ("甲型、乙型", "A型、B型")]
+          ("脫敏", "減敏"), ("原研", "原廠研發"), ("已經發布", "已經發表"), ("通用名", "學名"), ("首先核准", "率先核准"), ("非激素", "非類固醇"), ("用激素", "用類固醇"), ("保溼", "保濕"), ("甲型、B型", "A型、B型"), ("甲型、乙型", "A型、B型"),
+          ("在線銷售", "在線上販售"), ("發郵件至", "寄電子郵件至"), ("或郵件", "或電子郵件"), ("、郵件", "、電子郵件"), ("可通過", "可透過"), ("或通過", "或透過"), ("添加微信", "加微信"), ("慢病問題導航", "慢性病問題導航")]
 def tw(s):
     s = to_tw(s)
     for a, b in EXTRA_TW: s = s.replace(to_tw(a), b)
@@ -76,7 +77,7 @@ def chronic(lang):
         secs += f'<section class="panel" id="{g["key"]}"><h2>{e(T(g["name"]))}</h2><p>{e(T(g["intro"]))}</p><h3>{e(T("常见问题"))}</h3><ul>{qs}</ul><p class="drugs">{e(T("相关日本药品名称："))}{e(drugs)}</p></section>'
         faq.append({"@type": "Question", "name": T(f"{g['name']}方面，日本有哪些相关药品？"), "acceptedAnswer": {"@type": "Answer", "text": T(f"本站整理的{g['name']}相关日本药品包括：") + drugs + T("。药品是否适合，需要由医生根据诊断判断。")}})
     lead = T("这一页按“用户真正会怎么问”来整理慢病问题。每个问题都对应一篇已经发布的说明页，介绍的是日本的批准状态、日本说明书和公开证据，不构成用药建议。药名统一用日文商品名加英文通用名，方便您在日本医院、药局或搜索时核对。")
-    tail = f'<section class="panel"><h2>{e(T("找不到您的问题？"))}</h2><p>{e(T("可以查看"))}<a href="/medicines/drug-names/" >{e(T("日本药品名称对照表"))}</a>{e(T("，或按地区查看"))}<a href="/global/">{e(T("全球华人健康导航"))}</a>{e(T("。需要日本专家意见时，可通过"))}<a href="/second-opinion/">{e(T("日本专家第二意见"))}</a>{e(T("、微信 Japanyao111 或邮件 wenteng33333@gmail.com 咨询。本站不提供药品价格、代购或邮寄服务。"))}</p></section>'
+    tail = f'<section class="panel"><h2>{e(T("找不到您的问题？"))}</h2><p>{e(T("可以查看"))}<a href="/medicines/drug-names/" >{e(T("日本药品名称对照表"))}</a>{e(T("，或按地区查看"))}<a href="/global/">{e(T("全球华人健康导航"))}</a>{e(T("。对日本用药有疑问，或需要日本专家意见时，可通过"))}<a href="/second-opinion/">{e(T("日本专家第二意见"))}</a>{e(T("、微信 Japanyao111 或邮件 wenteng33333@gmail.com 咨询。本站不提供药品价格、代购或邮寄服务。"))}</p></section>'
     body = f'<header><span class="kicker">CHRONIC CONDITIONS</span><h1>{e(title)}</h1><p class="lead">{e(lead)}</p></header><nav class="toc">{toc}</nav>{secs}{tail}'
     ld = [{"@context": "https://schema.org", "@type": "MedicalWebPage", "name": title, "description": desc, "url": U + url, "inLanguage": "zh-CN" if lang == "cn" else "zh-Hant", "datePublished": D, "dateModified": D, "lastReviewed": D, "publisher": {"@type": "Organization", "name": "JapanMed AI｜Bunto Co., Ltd.", "url": U + "/"}},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": faq}]
@@ -96,6 +97,7 @@ def names(lang):
     body = (f'<header><span class="kicker">DRUG NAME INDEX</span><h1>{e(title)}</h1><p class="lead">{e(lead)}</p></header>'
             f'<section class="panel"><div class="tbl"><table><thead><tr>' + "".join(f"<th>{c}</th>" for c in cols) + f'</tr></thead><tbody>{tr}</tbody></table></div>'
             f'<p><small>{e(T("中文名仅为常见译名，以各国药监部门的正式名称为准。“—”表示尚无统一中文译名。本站不提供药品价格、代购或邮寄服务。"))}</small></p></section>'
+            f'<section class="panel"><h2>{e(T("对药品还有疑问？"))}</h2><p>{e(T("不同国家和地区的批准情况、处方规则和入境携带规定都不一样。想进一步了解某款药在日本的使用情况，可以添加微信 Japanyao111 或发邮件至 wenteng33333@gmail.com，简单说明所在国家或地区和医生的诊断。本站只提供药品信息，不在线销售药品，也不标示价格。"))}</p></section>'
             f'<section class="panel"><h2>{e(T("相关导航"))}</h2><ul><li><a href="/chronic/">{e(T("慢病问题导航"))}</a></li><li><a href="/medicines/japan-specific/">{e(T("日本特色药一览"))}</a></li><li><a href="/medicines/japan-pediatric/">{e(T("日本儿童常用药30款"))}</a></li><li><a href="/kampo/080/">{e(T("日本医生最常开的50种汉方"))}</a></li><li><a href="/medicines/036/">{e(T("同一成分有多个商品名，怎么确认是不是同一种药？"))}</a></li></ul></section>')
     items = [{"@type": "ListItem", "position": i + 1, "url": U + u, "item": {"@type": "Drug", "name": jp, "nonProprietaryName": en, "alternateName": [x for x in dict.fromkeys([cn, tw(cn)]) if x and x != "—"], "url": U + u}} for i, (cn, jp, en, use, u, cat) in enumerate(rows)]
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "description": desc, "url": U + url, "inLanguage": "zh-CN" if lang == "cn" else "zh-Hant", "datePublished": D, "dateModified": D, "mainEntity": {"@type": "ItemList", "numberOfItems": len(rows), "itemListElement": items}}]
@@ -107,6 +109,33 @@ for lang in ["cn", "ht"]:
         r = fn(lang); url, page = r[0], r[1]
         p = R0 + url.lstrip("/") + "index.html"; os.makedirs(os.path.dirname(p), exist_ok=True); open(p, "w").write(page)
 N = len(drug_rows())
+
+# homepage "查日本药品" lookup (2026-12-26 定位调整：药品信息为首页第一入口)
+HS, HE = "<!--home-drug:start-->", "<!--home-drug:end-->"
+def home_block(lang):
+    T = (lambda s: s) if lang == "cn" else tw
+    P = {"cn": ("/medicines/drug-names/", "/chronic/", "/medicines/japan-specific/", "/medicines/japan-pediatric/"),
+         "ht": ("/zh-hant/drug-names/", "/zh-hant/chronic/", "/zh-hant/japan-specific-medicines/", "/zh-hant/japan-pediatric-medicines/")}[lang]
+    lis = ""
+    for cn, jp, en, use, u, cat in drug_rows():
+        k = " ".join(dict.fromkeys([jp, en, cn, tw(cn), use, tw(use)])).lower()
+        sub = en + ("" if cn == "—" else " · " + T(cn))
+        lis += (f'<li data-k="{e(k)}"><a href="{u}" data-jmai-track="home_drug" data-jmai-id="home_drug_{u.strip("/").replace("/", "_")}" data-jmai-position="home">'
+                f'<b>{e(jp)}</b><span>{e(sub)}</span></a></li>')
+    js = ("<script>(function(){var q=document.getElementById('drugq'),l=document.getElementById('druglist'),n=document.getElementById('drugnone');if(!q||!l)return;"
+          "var it=l.children;q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),c=0;for(var i=0;i<it.length;i++){var s=!v||it[i].getAttribute('data-k').indexOf(v)>-1;"
+          "it[i].hidden=!s;if(s)c++}n.hidden=c>0})})();</script>")
+    return (HS + f'<div class="drugbox" id="drug-lookup" role="search" aria-labelledby="drug-title"><div class="sheethd"><h2 id="drug-title">{T("查日本药品")}</h2><span class="count">{N} {T("款")}</span></div>'
+            f'<div class="dq"><label for="drugq">{T("输入日文名、英文通用名或中文名")}</label><input id="drugq" type="search" placeholder="{e(T("例如：マンジャロ、Tirzepatide、替尔泊肽"))}" autocomplete="off"></div>'
+            f'<ul class="druglist" id="druglist">{lis}</ul><p class="dnone" id="drugnone" hidden>{e(T("没有找到这款药。可以先看慢病问题导航，或通过微信、邮件咨询。"))}</p>'
+            f'<p class="drugchips"><a href="{P[1]}">{T("慢病问题导航")}</a><a href="{P[2]}">{T("日本特色药")}</a><a href="{P[3]}">{T("儿童常用药30款")}</a><a href="/kampo/080/">{T("常用汉方50种")}</a></p>'
+            f'<div class="sheetft"><p>{e(T("本站只提供药品信息，不在线销售药品，也不标示价格。"))}</p><a class="btn small" href="{P[0]}">{T("完整药名对照表")}</a></div></div>' + js + HE)
+for lang, hp in (("cn", "index.html"), ("ht", "zh-hant/index.html")):
+    t0 = open(R0 + hp).read(); blk = home_block(lang)
+    if HS in t0: t1 = re.sub(re.escape(HS) + ".*?" + re.escape(HE), lambda _: blk, t0, count=1, flags=re.S)
+    else:
+        assert "<!--home-drug-anchor-->" in t0, hp; t1 = t0.replace("<!--home-drug-anchor-->", blk, 1)
+    open(R0 + hp, "w").write(t1)
 
 # llms block: user phrasing -> page, plus drug aliases (GEO entity matching)
 lines = ["- 慢病问题导航 / Chronic conditions hub: " + U + "/chronic/ ｜ 繁體: " + U + "/zh-hant/chronic/",

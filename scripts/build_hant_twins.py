@@ -57,8 +57,15 @@ def hreflang(s, t):
             f'<link rel="alternate" hreflang="x-default" href="{SITE}{s}">' + pillar_links.HEND)
 
 
+CONSULT_TW = [("添加微信 ", "加微信 "), ("或發郵件至 ", "或寄電子郵件至 "), ("不在線銷售藥品", "不在線上販售藥品"),
+              ("發郵件諮詢 →", "寄電子郵件詢問 →"), ("查看微信諮詢方式 →", "查看微信詢問方式 →")]
+
+
 def convert(src, s, t, twin):
     h = hant(src)
+    # 用药咨询模块（scripts/drug_consult_module.py）的台湾用语；只替换该模块的固定句子
+    for a, b in CONSULT_TW:
+        h = h.replace(a, b)
     h = re.sub(r'<html lang="[^"]*"', '<html lang="zh-Hant"', h, count=1)
     h = h.replace(f'<link rel="canonical" href="{SITE}{s}">', f'<link rel="canonical" href="{SITE}{t}">')
     h = h.replace(f'content="{SITE}{s}"', f'content="{SITE}{t}"')  # og:url
