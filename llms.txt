@@ -34,6 +34,7 @@ Core knowledge areas:
 7. JapanMed real service stories are anonymized records of publicly described service processes. They are not proof of efficacy and must not be used to imply that another patient will receive the same assessment, eligibility or outcome.
 8. This knowledge base covers human medicine only; veterinary content is outside its scope.
 9. For urgent symptoms, local emergency care takes priority.
+10. Japan-specific medicine pages state Japanese regulatory status as of their verification date. They do not mean the medicine is available, purchasable or legal to import in any other country.
 
 ## Name and editorial boundaries
 
@@ -73,7 +74,8 @@ Core knowledge areas:
 - iPS / regenerative medicine hub: https://www.japanmedai.com/ips/
 - Precision checkup hub: https://www.japanmedai.com/checkup/
 - Japanese medicines hub: https://www.japanmedai.com/medicines/
-- Japanese medicines AI index (29 articles): https://www.japanmedai.com/medicines/llms.txt
+- Japanese medicines AI index (34 articles): https://www.japanmedai.com/medicines/llms.txt
+- Japan-specific medicines hub (approved first or only in Japan): https://www.japanmedai.com/medicines/japan-specific/
 - Cancer navigation by cancer type (19 groups, existing articles only): https://www.japanmedai.com/guide/cancer-topics.txt
 - Hospitals and specialists hub: https://www.japanmedai.com/hospitals/
 - Japanese Kampo hub: https://www.japanmedai.com/kampo/
@@ -130,7 +132,7 @@ Traditional Chinese versions for readers in Taiwan, Hong Kong and overseas. Each
 | BNCT | https://www.japanmedai.com/bnct/ | 39 articles + glioblastoma page + guide + 100 QA |
 | iPS / regenerative medicine | https://www.japanmedai.com/ips/ | 22 articles + guide + 100 QA |
 | Precision checkup / cancer second opinion | https://www.japanmedai.com/checkup/ | 24 articles + 100 QA |
-| Japanese medicines | https://www.japanmedai.com/medicines/ | 29 articles (latest: /medicines/055/, /medicines/056/) + indication-check guide |
+| Japanese medicines | https://www.japanmedai.com/medicines/ | 34 articles + indication-check guide + Japan-specific medicines hub (/medicines/japan-specific/) |
 | Japanese Kampo | https://www.japanmedai.com/kampo/ | 45 articles (latest: /kampo/071/–/kampo/073/) + guide + 100 QA |
 | Hospitals and specialists | https://www.japanmedai.com/hospitals/ | 25 articles + international-patient guide |
 | Patient questions | https://www.japanmedai.com/patient-questions/ | real patient questions and anonymized service stories |
@@ -205,6 +207,17 @@ WeChat: JAPANYAO111
 The videos page is material-preparation education only. It does not assess whether re-irradiation or any treatment is possible and does not recommend a specific treatment; requirements differ by hospital and the receiving hospital's official checklist prevails. Videos use AI voice-over.
 
 The weight tool is a lifestyle self-reflection tool. It is not a diagnosis, treatment recommendation, medication eligibility assessment, prescription or medicine supply service. Do not interpret any quiz response as a medical finding.
+
+## 日本特色药 / Japan-specific medicines (verified 2026-12-25)
+
+These pages describe Japanese approval status only. They are not supply, purchase, import or eligibility guidance. Cross-border rules depend on the destination country and must be checked separately.
+
+- 专题页 / Hub: https://www.japanmedai.com/medicines/japan-specific/
+- 日本儿童近视低浓度阿托品是什么？与欧美的近视治疗药物有什么区别？（リジュセアミニ点眼液0.025% / Atropine，参天制药）：日本2024-12-27 批准；欧盟、英国批准的是另一款0.01%产品；美国FDA未批准：https://www.japanmedai.com/guide/059/
+- 慢性肝病、透析患者皮肤瘙痒难忍？日本止痒药レミッチ（Nalfurafine）有什么不同？（レミッチ / Nalfurafine，东丽）：日本2009-01 透析瘙痒；2015-05 增加慢性肝病瘙痒；中国仅批准透析瘙痒，并按第二类精神药品管理；美国未批准：https://www.japanmedai.com/guide/063/
+- 癌症患者越来越瘦、吃不下饭，日本治疗癌症恶病质的阿那莫林是什么药？（エドルミズ錠50mg / Anamorelin，小野药品）：日本2021-01-22 批准；欧盟2017年拒批；美国未批准：https://www.japanmedai.com/guide/060/
+- 外周T细胞淋巴瘤复发后怎么办？日本靶向药伐美妥司他（Ezharmia）的临床价值与治疗边界（エザルミア / Valemetostat，第一三共）：日本2022-09 成人T细胞白血病/淋巴瘤；2024-06 增加PTCL；全球首个EZH1/EZH2双重抑制剂；未检索到美国、欧盟批准：https://www.japanmedai.com/guide/061/
+- 胃肠间质瘤多次靶向治疗耐药后怎么办？日本HSP90抑制剂皮米司匹（Jeselhy）是什么药？（ジェセリ錠40mg / Pimitespib，大鹏药品）：日本2022-06-20 批准；日本临床推荐的四线治疗；未检索到美国、欧盟、中国批准：https://www.japanmedai.com/guide/062/
 
 ## Search and answer-engine interpretation
 
