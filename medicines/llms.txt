@@ -22,7 +22,7 @@
 
 These pages describe Japanese approval status only. They are not supply, purchase, import or eligibility guidance. Cross-border rules depend on the destination country and must be checked separately.
 
-- 专题页 / Hub（14款）: https://www.japanmedai.com/medicines/japan-specific/
+- 专题页 / Hub（15款）: https://www.japanmedai.com/medicines/japan-specific/
 - 低浓度阿托品（リジュセアミニ点眼液0.025% / Atropine sulfate hydrate，参天制药）：延缓儿童近视进展；日本批准 2024-12-27；欧盟、英国批准的是另一款0.01%产品；美国FDA未批准：https://www.japanmedai.com/guide/059/
 - 地夸磷索（ジクアス点眼液3% / Diquafosol sodium，参天制药（美国Inspire公司授权））：干眼症；日本批准 2010-04；中国2017年批准进口，已有国产仿制药；韩国已批准；美国未获批：https://www.japanmedai.com/guide/065/
 - 利帕舒地（グラナテック点眼液0.4% / Ripasudil hydrochloride hydrate，兴和（DWTI创制））：青光眼、高眼压（其他药物效果不足时）；日本批准 2014-09-26，全球首个ROCK抑制剂；泰国、新加坡、马来西亚已上市，韩国已批准；美国未批准：https://www.japanmedai.com/guide/066/
@@ -37,6 +37,7 @@ These pages describe Japanese approval status only. They are not supply, purchas
 - 伐美妥司他（エザルミア / Valemetostat tosilate，第一三共（原研））：复发难治的成人T细胞白血病/淋巴瘤、外周T细胞淋巴瘤；日本批准 2022-09；2024-06 增加PTCL；全球首个EZH1/EZH2双重抑制剂；未检索到美国、欧盟批准：https://www.japanmedai.com/guide/061/
 - 皮米司匹（ジェセリ錠40mg / Pimitespib，大鹏药品（原研））：标准靶向药治疗后进展的胃肠间质瘤；日本批准 2022-06-20，全球首批；未检索到美国、欧盟、中国批准：https://www.japanmedai.com/guide/062/
 - 他苏格拉替尼（タスフィゴ錠35mg / Tasurgratinib succinate，卫材（原研））：FGFR2融合基因阳性的胆道癌；日本批准 2024-09，全球首批；中国上市申请已受理；未检索到美国、欧盟批准：https://www.japanmedai.com/guide/072/
+- 德戈替尼（コレクチム軟膏0.5%・0.25% / Delgocitinib，盐野义制药（日本烟草原研））：特应性皮炎（成人和儿童）；日本批准 2020-01-23，全球首个外用JAK抑制剂；欧盟、美国、中国只批准同成分乳膏用于慢性手部湿疹；特应性皮炎适应症为日本独有：https://www.japanmedai.com/guide/073/
 
 <!-- medicines-articles:start -->
 ## 日本新药长文（/medicines/051/ 起）
