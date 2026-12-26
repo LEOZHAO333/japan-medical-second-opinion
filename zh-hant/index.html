@@ -26,7 +26,8 @@ h1{font-family:var(--serif);font-weight:900;font-size:clamp(40px,5.4vw,66px);lin
 .btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:6px}
 .btn:hover{background:var(--greenD);color:#fff}.btn.small{padding:10px 16px;font-size:15px}
 .link{font-weight:600;text-underline-offset:4px}
-.nav a,.lang a{white-space:nowrap}@media(max-width:1280px) and (min-width:961px){.nav{gap:14px}.nav a{font-size:14px}.topin{gap:16px}}
+.nav a,.lang a{white-space:nowrap}@media(max-width:960px){.hero .heroin{display:flex;flex-direction:column;gap:22px}.hero .lead{display:contents}.hero h1{order:1;margin-bottom:0}.hero .drugbox{order:2}.hero .sub{order:3;margin:0}.hero .acts{order:4;margin-top:0}.hero .sub.subl,.hero .sub2{display:none}.druglist{max-height:240px}}.sub.subm{display:none}@media(max-width:960px){.hero .sub.subm{display:block}}
+@media(max-width:1280px) and (min-width:961px){.nav{gap:14px}.nav a{font-size:14px}.topin{gap:16px}}
 .drugbox{background:#fff;border:1px solid var(--rule);border-radius:4px;box-shadow:0 1px 0 var(--rule),0 18px 40px -28px rgba(23,38,58,.35)}.dq{padding:14px 24px 10px}.dq label{display:block;font-size:14px;color:var(--soft);margin-bottom:6px}.dq input{width:100%;box-sizing:border-box;padding:11px 12px;border:1px solid var(--rule);border-radius:6px;font-size:16px}.druglist{list-style:none;margin:0;padding:0 8px;max-height:300px;overflow-y:auto;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}.druglist a{display:flex;flex-direction:column;padding:9px 16px;text-decoration:none;color:var(--ink);border-bottom:1px dashed var(--rule)}.druglist a:hover b{color:var(--green)}.druglist span{font-size:13px;color:var(--soft)}.dnone{padding:12px 24px;margin:0;font-size:14px;color:var(--soft)}.drugchips{display:flex;flex-wrap:wrap;gap:8px;padding:14px 24px 0;margin:0}.drugchips a{font-size:14px;padding:4px 10px;border:1px solid var(--rule);border-radius:999px;text-decoration:none}
 .sheet{position:relative;overflow:hidden;background:#fff;border:1px solid var(--rule);border-radius:4px;padding:0;box-shadow:0 1px 0 var(--rule),0 18px 40px -28px rgba(23,38,58,.35)}
 .sheethd{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:20px 24px 14px;border-bottom:2px solid var(--ink)}
@@ -89,7 +90,8 @@ h1{font-family:var(--serif);font-weight:900;font-size:clamp(40px,5.4vw,66px);lin
 <section class="hero"><div class="wrap heroin">
 <div class="lead">
 <h1>日本醫療知識與<br>預約協調服務平台</h1>
-<p class="sub">為全球華人整理可核驗的日本藥品與疾病資訊：日文商品名、英文學名與中文名對照，日本核准狀態與仿單重點，慢性病常見問題一頁查清。需要更進一步時，協助準備病歷資料、申請日本專家第二意見書面評估，並協調 BNCT 與赴日就醫預約。</p>
+<p class="sub subm">日本藥品的日文名、英文名、中文名對照與日本仿單重點；需要時協助申請日本專家第二意見與赴日就醫。本站不在線上販售藥品。</p>
+<p class="sub subl">為全球華人整理可核驗的日本藥品與疾病資訊：日文商品名、英文學名與中文名對照，日本核准狀態與仿單重點，慢性病常見問題一頁查清。需要更進一步時，協助準備病歷資料、申請日本專家第二意見書面評估，並協調 BNCT 與赴日就醫預約。</p>
 <p class="sub sub2">診斷、處方和治療由患者與執業醫療團隊決定。本站只提供資訊，不在線上販售藥品、不標示價格；個別用藥問題請透過微信或電子郵件詢問。</p>
 <div class="acts"><a class="btn" href="/zh-hant/drug-names/" data-jmai-track="home_hero" data-jmai-id="hero_drug_names_hant" data-jmai-position="home">查日本藥品</a><a class="link" href="/zh-hant/chronic/" data-jmai-track="home_hero" data-jmai-id="hero_chronic_hant" data-jmai-position="home">慢性病問題導航</a><a class="link" href="/second-opinion/">第二意見預評估</a></div>
 </div>
