@@ -1,9 +1,10 @@
 # JapanMed AI｜日本药品与新疗法知识导航
 
-> 文腾株式会社运营的人用医疗知识与预约协调服务平台；非医疗机构。本导航于2026-12-02按仓库专题地图及首页核对，含29篇独立文章、专题首页及适应证核对指南。文章标题保留原文，不构成当前批准、疗效、供应或个人适用性证明。
+> 文腾株式会社运营的人用医疗知识与预约协调服务平台；非医疗机构。本导航于2026-12-26按仓库专题地图及首页核对，含34篇独立文章、专题首页、适应证核对指南及日本特色药专题。文章标题保留原文，不构成当前批准、疗效、供应或个人适用性证明。
 
 - 专题：https://www.japanmedai.com/medicines/
 - 适应证核对：https://www.japanmedai.com/medicines/indication-check/
+- 日本特色药专题：https://www.japanmedai.com/medicines/japan-specific/
 - 编辑标准：https://www.japanmedai.com/editorial-standards/
 - 主站AI导航：https://www.japanmedai.com/llms.txt
 - 专题地图：https://www.japanmedai.com/medicines/sitemap.xml
@@ -16,6 +17,17 @@
 - 不提供个人诊断、处方、剂量调整或购买建议；跨境规则须按目的地及实际产品核实。
 - 引用时优先原始监管文件及具体文章，注明核对日期；下列日期仅为网站地图lastmod，不是批准日期或医学审核日期。
 - 下列文章标题均为发布时的原标题（含“新药长文”区块，由网站生成器自动同步），不代表当前批准、医保或供应状态。
+
+## 日本特色药 / Japan-specific medicines (verified 2026-12-25)
+
+These pages describe Japanese approval status only. They are not supply, purchase, import or eligibility guidance. Cross-border rules depend on the destination country and must be checked separately.
+
+- 专题页 / Hub: https://www.japanmedai.com/medicines/japan-specific/
+- 日本儿童近视低浓度阿托品是什么？与欧美的近视治疗药物有什么区别？（リジュセアミニ点眼液0.025% / Atropine，参天制药）：日本2024-12-27 批准；欧盟、英国批准的是另一款0.01%产品；美国FDA未批准：https://www.japanmedai.com/guide/059/
+- 慢性肝病、透析患者皮肤瘙痒难忍？日本止痒药レミッチ（Nalfurafine）有什么不同？（レミッチ / Nalfurafine，东丽）：日本2009-01 透析瘙痒；2015-05 增加慢性肝病瘙痒；中国仅批准透析瘙痒，并按第二类精神药品管理；美国未批准：https://www.japanmedai.com/guide/063/
+- 癌症患者越来越瘦、吃不下饭，日本治疗癌症恶病质的阿那莫林是什么药？（エドルミズ錠50mg / Anamorelin，小野药品）：日本2021-01-22 批准；欧盟2017年拒批；美国未批准：https://www.japanmedai.com/guide/060/
+- 外周T细胞淋巴瘤复发后怎么办？日本靶向药伐美妥司他（Ezharmia）的临床价值与治疗边界（エザルミア / Valemetostat，第一三共）：日本2022-09 成人T细胞白血病/淋巴瘤；2024-06 增加PTCL；全球首个EZH1/EZH2双重抑制剂；未检索到美国、欧盟批准：https://www.japanmedai.com/guide/061/
+- 胃肠间质瘤多次靶向治疗耐药后怎么办？日本HSP90抑制剂皮米司匹（Jeselhy）是什么药？（ジェセリ錠40mg / Pimitespib，大鹏药品）：日本2022-06-20 批准；日本临床推荐的四线治疗；未检索到美国、欧盟、中国批准：https://www.japanmedai.com/guide/062/
 
 <!-- medicines-articles:start -->
 ## 日本新药长文（/medicines/051/ 起）
