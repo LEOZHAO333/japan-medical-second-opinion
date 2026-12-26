@@ -246,7 +246,7 @@ DRUGS = [
  ("呼吸与过敏", R, "オフェブ", "Nintedanib ethanesulfonate", "尼达尼布", "特发性肺纤维化、进行性肺纤维化", "勃林格殷格翰"),
  ("胃肠与肝胆", R, "ベムリディ", "Tenofovir alafenamide fumarate", "丙酚替诺福韦", "慢性乙型肝炎", "吉利德"),
  ("胃肠与肝胆", R, "ラエンネック", "Human placenta hydrolysate", "人胎盘素（莱乃康）", "慢性肝病的肝功能改善（注射剂）", "日本处方药、特定生物来源制品｜日本生物制剂"),
- ("妇科", R, "メルスモン", "Human placental chorionic villi hydrolysate", "人胎盘素（胎盘绒毛分解物）", "更年期障碍、乳汁分泌不足（皮下注射）", "日本处方药、特定生物来源制品｜Melsmon制药"),
+ ("妇科", R, "メルスモン", "Human placental chorionic villi hydrolysate", "人胎盘素（美思满）", "更年期障碍、乳汁分泌不足（皮下注射）", "日本处方药、特定生物来源制品｜Melsmon制药；中国未按药品批准"),
 
  ("抗癌与血液", R, "グリベック", "Imatinib mesilate", "伊马替尼", "慢性髓系白血病、胃肠间质瘤", "诺华"),
  ("抗癌与血液", R, "タシグナ", "Nilotinib hydrochloride hydrate", "尼洛替尼", "慢性髓系白血病", "诺华"),
