@@ -115,7 +115,7 @@ def names(lang):
     alt = {"cn": "/medicines/drug-names/", "ht": "/zh-hant/drug-names/"}
     rows = all_rows(); n_page = sum(r["page"] for r in rows)
     title = T(f"日本药品名称对照表：{len(rows)}款日本药品的日文商品名、英文通用名、中文名与用途")
-    desc = T(f"{len(rows)}款日本常用、具有日本特色的药品名称对照：慢病原研药、靶向药与新特药、日本药店药和儿童药，按疾病领域分组，列出日文商品名、英文通用名、中文名、用途和日本特色（日本原研、日本全球首批等）。其中{n_page}款附详细说明页。")
+    desc = T(f"{len(rows)}款日本常用、具有日本特色的药品名称对照：慢病原研药、靶向药与新特药、日本药店药与益生菌、儿童药，按疾病领域分组，列出日文商品名、英文通用名、中文名、用途和日本特色（日本原研、日本全球首批等）。其中{n_page}款附详细说明页。")
     cols = [T(x) for x in ["日文商品名", "英文通用名", "中文名", "用途", "日本特色", "说明页"]]
     areas = [a for a in AREAS if any(r["area"] == a for r in rows)] + sorted({r["area"] for r in rows} - set(AREAS))
     toc = "".join(f'<a href="#a{i}">{e(T(a))}（{sum(r["area"] == a for r in rows)}）</a>' for i, a in enumerate(areas))
