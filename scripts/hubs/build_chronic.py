@@ -64,8 +64,11 @@ def all_rows():
         s = slug(en); k = s; i = 2
         while k in ids: k = f"{s}-{i}"; i += 1
         ids.add(k); return k
+    idx = {r[2]: r for r in INDEX_EXTRA}  # 日文商品名 -> (领域, 类别, 日文, 英文, 中文, 用途, 日本特色)
     for cn, jp, en, use, u, cat in drug_rows():
-        rows.append(dict(cn=cn, jp=jp, en=en, use=use, url=u, page=True, area=("儿童" if cat == "儿童药" else AREA_OF.get(jp, "其他")), feat=cat, id=sid(en)))
+        ix = idx.get(jp)
+        area = ix[0] if ix else ("儿童" if cat == "儿童药" else AREA_OF.get(jp, "其他"))
+        rows.append(dict(cn=cn, jp=jp, en=en, use=use, url=u, page=True, area=area, feat=(ix[6] if ix else cat), id=sid(en)))
         seen.add(jp)
     for area, cat, jp, en, cn, use, feat in INDEX_EXTRA:
         if jp in seen: continue

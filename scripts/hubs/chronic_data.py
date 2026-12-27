@@ -254,4 +254,7 @@ DRUGS_EXTRA = [
  ("薁磺酸钠·L-谷氨酰胺", "マーズレンS", "Sodium gualenate hydrate / L-glutamine", "胃溃疡、十二指肠溃疡、胃炎的症状改善", "/guide/251/", "慢病原研药"),
  ("阿考替胺", "アコファイド", "Acotiamide hydrochloride hydrate", "功能性消化不良（餐后饱胀、早饱）", "/guide/252/", "慢病原研药"),
  ("莫沙必利", "ガスモチン", "Mosapride citrate", "慢性胃炎伴随的消化道症状", "/guide/253/", "慢病原研药"),
+ ("—", "ニキーボ", "Axatilimab", "造血干细胞移植后激素效果不充分的慢性GVHD", "/guide/400/", "靶向药与新特药"),
+ ("—", "スカイトロファ", "Lonapegsomatropin", "骨骺未闭合的生长激素缺乏性矮小症（每周一次）", "/guide/401/", "靶向药与新特药"),
+ ("—", "コニデイア", "Ianalumab", "干燥综合征", "/guide/402/", "靶向药与新特药"),
 ]
