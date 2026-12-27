@@ -1,0 +1,2172 @@
+{
+"/guide/059/": {
+"area": "眼科",
+"cn": "低浓度阿托品",
+"en": "Atropine sulfate hydrate",
+"jp": "リジュセアミニ点眼液0.025%",
+"use": "延缓儿童近视进展"
+},
+"/guide/060/": {
+"area": "抗癌与血液",
+"cn": "阿那莫林",
+"en": "Anamorelin hydrochloride",
+"jp": "エドルミズ錠50mg",
+"use": "四种癌症的恶病质（消瘦、食欲不振）"
+},
+"/guide/061/": {
+"area": "抗癌与血液",
+"cn": "伐美妥司他",
+"en": "Valemetostat tosilate",
+"jp": "エザルミア",
+"use": "复发难治的成人T细胞白血病/淋巴瘤、外周T细胞淋巴瘤"
+},
+"/guide/062/": {
+"area": "抗癌与血液",
+"cn": "皮米司匹",
+"en": "Pimitespib",
+"jp": "ジェセリ錠40mg",
+"use": "标准靶向药治疗后进展的胃肠间质瘤"
+},
+"/guide/063/": {
+"area": "皮肤",
+"cn": "纳呋拉啡",
+"en": "Nalfurafine hydrochloride",
+"jp": "レミッチ",
+"use": "透析患者、慢性肝病患者的难治性瘙痒"
+},
+"/guide/064/": {
+"area": "罕见病",
+"cn": "超大剂量甲钴胺",
+"en": "Mecobalamin",
+"jp": "ロゼバラミン筋注用25mg",
+"use": "延缓渐冻症（ALS）功能障碍进展"
+},
+"/guide/065/": {
+"area": "眼科",
+"cn": "地夸磷索",
+"en": "Diquafosol sodium",
+"jp": "ジクアス点眼液3%",
+"use": "干眼症"
+},
+"/guide/066/": {
+"area": "眼科",
+"cn": "利帕舒地",
+"en": "Ripasudil hydrochloride hydrate",
+"jp": "グラナテック点眼液0.4%",
+"use": "青光眼、高眼压（其他药物效果不足时）"
+},
+"/guide/067/": {
+"area": "罕见病",
+"cn": "他替瑞林",
+"en": "Taltirelin hydrate",
+"jp": "セレジスト",
+"use": "改善脊髓小脑变性的共济失调"
+},
+"/guide/068/": {
+"area": "神经与精神",
+"cn": "米罗巴林",
+"en": "Mirogabalin besilate",
+"jp": "タリージェ",
+"use": "神经障碍性疼痛"
+},
+"/guide/069/": {
+"area": "糖尿病",
+"cn": "依帕司他",
+"en": "Epalrestat",
+"jp": "キネダック",
+"use": "糖尿病周围神经病变"
+},
+"/guide/070/": {
+"area": "糖尿病",
+"cn": "伊美格列汀",
+"en": "Imeglimin hydrochloride",
+"jp": "ツイミーグ",
+"use": "2型糖尿病"
+},
+"/guide/071/": {
+"area": "血脂",
+"cn": "佩玛贝特",
+"en": "Pemafibrate",
+"jp": "パルモディア",
+"use": "高脂血症"
+},
+"/guide/072/": {
+"area": "抗癌与血液",
+"cn": "他苏格拉替尼",
+"en": "Tasurgratinib succinate",
+"jp": "タスフィゴ錠35mg",
+"use": "FGFR2融合基因阳性的胆道癌"
+},
+"/guide/073/": {
+"area": "皮肤",
+"cn": "德戈替尼",
+"en": "Delgocitinib",
+"jp": "コレクチム軟膏0.5%・0.25%",
+"use": "特应性皮炎（成人和儿童）"
+},
+"/guide/074/": {
+"area": "儿童",
+"cn": "日本杉花粉舌下片",
+"en": "Japanese cedar pollen extract",
+"jp": "シダキュアスギ花粉舌下錠",
+"use": "日本杉花粉症的舌下免疫治疗"
+},
+"/guide/075/": {
+"area": "儿童",
+"cn": "托氟沙星小儿用",
+"en": "Tosufloxacin tosilate hydrate",
+"jp": "オゼックス細粒小児用15%",
+"use": "其他药效果不佳的儿童肺炎、中耳炎"
+},
+"/guide/076/": {
+"area": "儿童",
+"cn": "替比培南匹伏酯",
+"en": "Tebipenem pivoxil",
+"jp": "オラペネム小児用細粒10%",
+"use": "其他药效果不佳的儿童肺炎、中耳炎、鼻窦炎"
+},
+"/guide/077/": {
+"area": "儿童",
+"cn": "丙卡特罗",
+"en": "Procaterol hydrochloride hydrate",
+"jp": "メプチン",
+"use": "哮喘、支气管炎的气道阻塞症状"
+},
+"/guide/078/": {
+"area": "儿童",
+"cn": "妥洛特罗贴剂",
+"en": "Tulobuterol",
+"jp": "ホクナリンテープ",
+"use": "哮喘、支气管炎的气道阻塞症状"
+},
+"/guide/079/": {
+"area": "儿童",
+"cn": "替培啶",
+"en": "Tipepidine hibenzate",
+"jp": "アスベリン",
+"use": "感冒、支气管炎引起的咳嗽"
+},
+"/guide/080/": {
+"area": "儿童",
+"cn": "普仑司特",
+"en": "Pranlukast hydrate",
+"jp": "オノンドライシロップ",
+"use": "儿童哮喘、过敏性鼻炎"
+},
+"/guide/081/": {
+"area": "儿童",
+"cn": "拉尼米韦",
+"en": "Laninamivir octanoate hydrate",
+"jp": "イナビル",
+"use": "甲型、乙型流感的治疗和预防"
+},
+"/guide/082/": {
+"area": "儿童",
+"cn": "玛巴洛沙韦颗粒",
+"en": "Baloxavir marboxil",
+"jp": "ゾフルーザ顆粒2%分包",
+"use": "甲型、乙型流感的治疗和预防"
+},
+"/guide/083/": {
+"area": "儿童",
+"cn": "二氟米拉斯特",
+"en": "Difamilast",
+"jp": "モイゼルト軟膏",
+"use": "特应性皮炎"
+},
+"/guide/084/": {
+"area": "儿童",
+"cn": "头孢妥仑匹酯",
+"en": "Cefditoren pivoxil",
+"jp": "メイアクトMS小児用細粒10%",
+"use": "中耳炎、鼻窦炎、肺炎等"
+},
+"/guide/085/": {
+"area": "儿童",
+"cn": "克拉霉素小儿用",
+"en": "Clarithromycin",
+"jp": "クラリス錠50小児用・ドライシロップ",
+"use": "支原体、百日咳等感染"
+},
+"/guide/086/": {
+"area": "儿童",
+"cn": "法罗培南",
+"en": "Faropenem sodium hydrate",
+"jp": "ファロムドライシロップ小児用10%",
+"use": "皮肤、呼吸道、尿路、耳鼻感染等"
+},
+"/guide/087/": {
+"area": "儿童",
+"cn": "屋尘螨舌下片",
+"en": "House dust mite extract",
+"jp": "ミティキュアダニ舌下錠",
+"use": "尘螨过敏性鼻炎的舌下免疫治疗"
+},
+"/guide/088/": {
+"area": "儿童",
+"cn": "羧甲司坦",
+"en": "L-Carbocisteine",
+"jp": "ムコダインシロップ",
+"use": "化痰；鼻窦炎排脓；渗出性中耳炎排液"
+},
+"/guide/089/": {
+"area": "儿童",
+"cn": "奥洛他定",
+"en": "Olopatadine hydrochloride",
+"jp": "アレロック顆粒・錠",
+"use": "过敏性鼻炎、荨麻疹、皮肤瘙痒"
+},
+"/guide/090/": {
+"area": "儿童",
+"cn": "依匹斯汀眼药水",
+"en": "Epinastine hydrochloride",
+"jp": "アレジオンLX点眼液0.1%",
+"use": "过敏性结膜炎"
+},
+"/guide/091/": {
+"area": "儿童",
+"cn": "宫入菌",
+"en": "Clostridium butyricum MIYAIRI",
+"jp": "ミヤBM",
+"use": "肠道菌群异常引起的症状"
+},
+"/guide/092/": {
+"area": "儿童",
+"cn": "耐性乳酸菌",
+"en": "Antibiotics-resistant lactic acid bacteria",
+"jp": "ビオフェルミンR",
+"use": "服用抗生素时的肠道菌群紊乱"
+},
+"/guide/093/": {
+"area": "儿童",
+"cn": "多潘立酮栓",
+"en": "Domperidone",
+"jp": "ナウゼリン坐剤",
+"use": "儿童呕吐、恶心、食欲不振"
+},
+"/guide/094/": {
+"area": "儿童",
+"cn": "婴幼儿成分营养剂",
+"en": "Elemental diet for infants",
+"jp": "エレンタールP乳幼児用配合内用剤",
+"use": "消化吸收障碍等的营养管理"
+},
+"/guide/095/": {
+"area": "儿童",
+"cn": "地西泮栓",
+"en": "Diazepam",
+"jp": "ダイアップ坐剤",
+"use": "热性惊厥的复发预防"
+},
+"/guide/096/": {
+"area": "儿童",
+"cn": "对乙酰氨基酚栓",
+"en": "Acetaminophen",
+"jp": "アンヒバ坐剤小児用",
+"use": "儿童退热和止痛"
+},
+"/guide/097/": {
+"area": "儿童",
+"cn": "褪黑素颗粒",
+"en": "Melatonin",
+"jp": "メラトベル顆粒小児用0.2%",
+"use": "神经发育障碍伴随的入睡困难"
+},
+"/guide/098/": {
+"area": "儿童",
+"cn": "肝素类似物质",
+"en": "Heparinoid",
+"jp": "ヒルドイド",
+"use": "皮脂缺乏症等的保湿治疗"
+},
+"/guide/099/": {
+"area": "儿童",
+"cn": "他克莫司软膏小儿用",
+"en": "Tacrolimus hydrate",
+"jp": "プロトピック軟膏0.03%小児用",
+"use": "2岁以上儿童特应性皮炎"
+},
+"/guide/100/": {
+"area": "儿童",
+"cn": "去氨加压素口腔崩解片",
+"en": "Desmopressin acetate hydrate",
+"jp": "ミニリンメルトOD錠",
+"use": "夜尿症"
+},
+"/guide/101/": {
+"area": "儿童",
+"cn": "维生素K2糖浆",
+"en": "Menatetrenone",
+"jp": "ケイツーシロップ0.2%",
+"use": "新生儿和婴儿维生素K缺乏性出血症的预防"
+},
+"/guide/102/": {
+"area": "儿童",
+"cn": "溶性焦磷酸铁糖浆",
+"en": "Ferric pyrophosphate, soluble",
+"jp": "インクレミンシロップ5%",
+"use": "缺铁性贫血"
+},
+"/guide/103/": {
+"area": "儿童",
+"cn": "沙丙蝶呤",
+"en": "Sapropterin hydrochloride",
+"jp": "ビオプテン顆粒",
+"use": "BH4缺乏症、BH4反应性苯丙酮尿症"
+},
+"/guide/104/": {
+"area": "胃肠与肝胆",
+"cn": "人胎盘素（莱乃康）",
+"en": "Human placenta hydrolysate",
+"jp": "ラエンネック",
+"use": "慢性肝病的肝功能改善（注射剂）"
+},
+"/guide/105/": {
+"area": "妇科",
+"cn": "人胎盘素（美思满）",
+"en": "Human placental chorionic villi hydrolysate",
+"jp": "メルスモン",
+"use": "更年期障碍、乳汁分泌不足（皮下注射）"
+},
+"/guide/106/": {
+"area": "抗癌与血液",
+"cn": "仑伐替尼",
+"en": "Lenvatinib mesilate",
+"jp": "レンビマ",
+"use": "肝癌、甲状腺癌、肾癌、胸腺癌、子宫体癌等"
+},
+"/guide/107/": {
+"area": "抗癌与血液",
+"cn": "曲氟尿苷替匹嘧啶",
+"en": "Trifluridine / tipiracil",
+"jp": "ロンサーフ",
+"use": "结直肠癌、胃癌"
+},
+"/guide/108/": {
+"area": "抗癌与血液",
+"cn": "替吉奥",
+"en": "Tegafur / gimeracil / oteracil (S-1)",
+"jp": "ティーエスワン",
+"use": "胃癌、结直肠癌、胰腺癌等"
+},
+"/guide/109/": {
+"area": "抗癌与血液",
+"cn": "优福定",
+"en": "Tegafur / uracil (UFT)",
+"jp": "ユーエフティ",
+"use": "胃癌、结直肠癌、肺癌等"
+},
+"/guide/110/": {
+"area": "抗癌与血液",
+"cn": "阿来替尼",
+"en": "Alectinib hydrochloride",
+"jp": "アレセンサ",
+"use": "ALK阳性非小细胞肺癌、ALK融合实体瘤、ALK阳性间变性大细胞淋巴瘤"
+},
+"/guide/111/": {
+"area": "抗癌与血液",
+"cn": "吉瑞替尼",
+"en": "Gilteritinib fumarate",
+"jp": "ゾスパタ",
+"use": "FLT3突变复发难治急性髓系白血病"
+},
+"/guide/112/": {
+"area": "抗癌与血液",
+"cn": "奎扎替尼",
+"en": "Quizartinib hydrochloride",
+"jp": "ヴァンフリタ",
+"use": "FLT3-ITD阳性急性髓系白血病（初治及复发难治）"
+},
+"/guide/113/": {
+"area": "抗癌与血液",
+"cn": "—",
+"en": "Tirabrutinib hydrochloride",
+"jp": "ベレキシブル",
+"use": "复发难治原发性中枢神经系统淋巴瘤、原发性巨球蛋白血症"
+},
+"/guide/114/": {
+"area": "抗癌与血液",
+"cn": "—",
+"en": "Futibatinib",
+"jp": "リトゴビ",
+"use": "FGFR2融合基因阳性的胆道癌"
+},
+"/guide/115/": {
+"area": "抗癌与血液",
+"cn": "伊沙佐米",
+"en": "Ixazomib citrate",
+"jp": "ニンラーロ",
+"use": "多发性骨髓瘤（口服）"
+},
+"/guide/116/": {
+"area": "抗癌与血液",
+"cn": "他米巴罗汀",
+"en": "Tamibarotene",
+"jp": "アムノレイク",
+"use": "复发难治急性早幼粒细胞白血病"
+},
+"/guide/117/": {
+"area": "抗癌与血液",
+"cn": "乌苯美司",
+"en": "Ubenimex",
+"jp": "ベスタチン",
+"use": "成人急性非淋巴细胞白血病的维持治疗"
+},
+"/guide/118/": {
+"area": "抗癌与血液",
+"cn": "云芝多糖K",
+"en": "Polysaccharide-K (PSK)",
+"jp": "クレスチン",
+"use": "胃癌、结直肠癌术后与化疗联用（2017年已停止制造销售）"
+},
+"/guide/119/": {
+"area": "抗癌与血液",
+"cn": "芦曲泊帕",
+"en": "Lusutrombopag",
+"jp": "ムルプレタ",
+"use": "慢性肝病患者手术前的血小板减少"
+},
+"/guide/120/": {
+"area": "罕见病",
+"cn": "西罗莫司",
+"en": "Sirolimus",
+"jp": "ラパリムス錠",
+"use": "淋巴管平滑肌瘤病（LAM）、难治性脉管肿瘤和脉管畸形"
+},
+"/guide/121/": {
+"area": "罕见病",
+"cn": "西罗莫司凝胶",
+"en": "Sirolimus gel",
+"jp": "ラパリムスゲル",
+"use": "结节性硬化症伴随的皮肤病变（面部血管纤维瘤等）"
+},
+"/guide/122/": {
+"area": "罕见病",
+"cn": "醋酸锌",
+"en": "Zinc acetate hydrate",
+"jp": "ノベルジン",
+"use": "威尔逊病、低锌血症"
+},
+"/guide/123/": {
+"area": "抗癌与血液",
+"cn": "纳武利尤单抗",
+"en": "Nivolumab",
+"jp": "オプジーボ",
+"use": "肺癌、胃癌、食管癌等多种癌症"
+},
+"/guide/124/": {
+"area": "抗癌与血液",
+"cn": "帕博利珠单抗",
+"en": "Pembrolizumab",
+"jp": "キイトルーダ",
+"use": "肺癌、乳腺癌等多种癌症"
+},
+"/guide/125/": {
+"area": "抗癌与血液",
+"cn": "阿替利珠单抗",
+"en": "Atezolizumab",
+"jp": "テセントリク",
+"use": "肺癌、肝癌等"
+},
+"/guide/126/": {
+"area": "抗癌与血液",
+"cn": "度伐利尤单抗",
+"en": "Durvalumab",
+"jp": "イミフィンジ",
+"use": "肺癌、胆道癌、肝癌等"
+},
+"/guide/127/": {
+"area": "抗癌与血液",
+"cn": "德曲妥珠单抗",
+"en": "Trastuzumab deruxtecan",
+"jp": "エンハーツ",
+"use": "HER2阳性及低表达乳腺癌、胃癌、肺癌"
+},
+"/guide/128/": {
+"area": "抗癌与血液",
+"cn": "德达博妥单抗",
+"en": "Datopotamab deruxtecan",
+"jp": "ダトロウェイ",
+"use": "HR阳性HER2阴性乳腺癌、三阴性乳腺癌"
+},
+"/guide/129/": {
+"area": "抗癌与血液",
+"cn": "维恩妥尤单抗",
+"en": "Enfortumab vedotin",
+"jp": "パドセブ",
+"use": "尿路上皮癌"
+},
+"/guide/130/": {
+"area": "抗癌与血液",
+"cn": "佐妥昔单抗",
+"en": "Zolbetuximab",
+"jp": "ビロイ",
+"use": "CLDN18.2阳性胃癌"
+},
+"/guide/131/": {
+"area": "抗癌与血液",
+"cn": "奥希替尼",
+"en": "Osimertinib mesilate",
+"jp": "タグリッソ",
+"use": "EGFR突变非小细胞肺癌"
+},
+"/guide/132/": {
+"area": "抗癌与血液",
+"cn": "洛拉替尼",
+"en": "Lorlatinib",
+"jp": "ローブレナ",
+"use": "ALK阳性非小细胞肺癌"
+},
+"/guide/133/": {
+"area": "抗癌与血液",
+"cn": "布格替尼",
+"en": "Brigatinib",
+"jp": "アルンブリグ",
+"use": "ALK阳性非小细胞肺癌"
+},
+"/guide/134/": {
+"area": "抗癌与血液",
+"cn": "特泊替尼",
+"en": "Tepotinib hydrochloride hydrate",
+"jp": "テプミトコ",
+"use": "MET外显子14跳跃突变肺癌"
+},
+"/guide/135/": {
+"area": "抗癌与血液",
+"cn": "卡马替尼",
+"en": "Capmatinib hydrochloride hydrate",
+"jp": "タブレクタ",
+"use": "MET外显子14跳跃突变肺癌"
+},
+"/guide/136/": {
+"area": "抗癌与血液",
+"cn": "索托拉西布",
+"en": "Sotorasib",
+"jp": "ルマケラス",
+"use": "KRAS G12C突变肺癌、结直肠癌"
+},
+"/guide/137/": {
+"area": "抗癌与血液",
+"cn": "恩曲替尼",
+"en": "Entrectinib",
+"jp": "ロズリートレク",
+"use": "NTRK融合实体瘤、ROS1阳性肺癌"
+},
+"/guide/138/": {
+"area": "抗癌与血液",
+"cn": "拉罗替尼",
+"en": "Larotrectinib sulfate",
+"jp": "ヴィトラクビ",
+"use": "NTRK融合实体瘤"
+},
+"/guide/139/": {
+"area": "抗癌与血液",
+"cn": "奥拉帕利",
+"en": "Olaparib",
+"jp": "リムパーザ",
+"use": "卵巢癌、乳腺癌、前列腺癌、胰腺癌、子宫体癌"
+},
+"/guide/140/": {
+"area": "抗癌与血液",
+"cn": "尼拉帕利",
+"en": "Niraparib tosilate hydrate",
+"jp": "ゼジューラ",
+"use": "卵巢癌"
+},
+"/guide/141/": {
+"area": "抗癌与血液",
+"cn": "阿贝西利",
+"en": "Abemaciclib",
+"jp": "ベージニオ",
+"use": "HR阳性HER2阴性乳腺癌"
+},
+"/guide/142/": {
+"area": "抗癌与血液",
+"cn": "哌柏西利",
+"en": "Palbociclib",
+"jp": "イブランス",
+"use": "HR阳性HER2阴性乳腺癌"
+},
+"/guide/143/": {
+"area": "抗癌与血液",
+"cn": "曲妥珠单抗",
+"en": "Trastuzumab",
+"jp": "ハーセプチン",
+"use": "HER2阳性乳腺癌、胃癌"
+},
+"/guide/144/": {
+"area": "抗癌与血液",
+"cn": "帕妥珠单抗",
+"en": "Pertuzumab",
+"jp": "パージェタ",
+"use": "HER2阳性乳腺癌、结直肠癌"
+},
+"/guide/145/": {
+"area": "抗癌与血液",
+"cn": "恩美曲妥珠单抗",
+"en": "Trastuzumab emtansine",
+"jp": "カドサイラ",
+"use": "HER2阳性乳腺癌"
+},
+"/guide/146/": {
+"area": "抗癌与血液",
+"cn": "贝伐珠单抗",
+"en": "Bevacizumab",
+"jp": "アバスチン",
+"use": "结直肠癌、肺癌、乳腺癌、卵巢癌、肝癌等"
+},
+"/guide/147/": {
+"area": "抗癌与血液",
+"cn": "瑞戈非尼",
+"en": "Regorafenib hydrate",
+"jp": "スチバーガ",
+"use": "结直肠癌、肝癌、胃肠间质瘤"
+},
+"/guide/148/": {
+"area": "抗癌与血液",
+"cn": "卡博替尼",
+"en": "Cabozantinib malate",
+"jp": "カボメティクス",
+"use": "肾细胞癌、肝癌"
+},
+"/guide/149/": {
+"area": "抗癌与血液",
+"cn": "阿昔替尼",
+"en": "Axitinib",
+"jp": "インライタ",
+"use": "肾细胞癌"
+},
+"/guide/150/": {
+"area": "抗癌与血液",
+"cn": "白蛋白结合型紫杉醇",
+"en": "Paclitaxel (albumin-bound)",
+"jp": "アブラキサン",
+"use": "乳腺癌、胃癌、胰腺癌、肺癌"
+},
+"/guide/151/": {
+"area": "抗癌与血液",
+"cn": "恩扎卢胺",
+"en": "Enzalutamide",
+"jp": "イクスタンジ",
+"use": "前列腺癌"
+},
+"/guide/152/": {
+"area": "抗癌与血液",
+"cn": "阿帕他胺",
+"en": "Apalutamide",
+"jp": "アーリーダ",
+"use": "前列腺癌"
+},
+"/guide/153/": {
+"area": "抗癌与血液",
+"cn": "达罗他胺",
+"en": "Darolutamide",
+"jp": "ニュベクオ",
+"use": "前列腺癌、唾液腺癌"
+},
+"/guide/154/": {
+"area": "抗癌与血液",
+"cn": "镥[177Lu]氧奥曲肽",
+"en": "Lutetium (177Lu) oxodotreotide",
+"jp": "ルタテラ",
+"use": "神经内分泌肿瘤"
+},
+"/guide/155/": {
+"area": "抗癌与血液",
+"cn": "—",
+"en": "Cetuximab sarotalocan sodium",
+"jp": "アキャルックス",
+"use": "不能切除的局部晚期或复发头颈癌（光免疫疗法）"
+},
+"/guide/156/": {
+"area": "抗癌与血液",
+"cn": "—",
+"en": "Teserpaturev",
+"jp": "デリタクト",
+"use": "恶性胶质瘤（溶瘤病毒疗法）"
+},
+"/guide/157/": {
+"area": "抗癌与血液",
+"cn": "—",
+"en": "Borofalan (10B)",
+"jp": "ステボロニン",
+"use": "不能切除的局部晚期或复发头颈癌（BNCT用药）"
+},
+"/guide/158/": {
+"area": "抗癌与血液",
+"cn": "伊布替尼",
+"en": "Ibrutinib",
+"jp": "イムブルビカ",
+"use": "慢性淋巴细胞白血病、淋巴瘤、慢性移植物抗宿主病"
+},
+"/guide/159/": {
+"area": "抗癌与血液",
+"cn": "阿可替尼",
+"en": "Acalabrutinib",
+"jp": "カルケンス",
+"use": "慢性淋巴细胞白血病、套细胞淋巴瘤"
+},
+"/guide/160/": {
+"area": "抗癌与血液",
+"cn": "维奈克拉",
+"en": "Venetoclax",
+"jp": "ベネクレクスタ",
+"use": "慢性淋巴细胞白血病、急性髓系白血病、套细胞淋巴瘤"
+},
+"/guide/161/": {
+"area": "抗癌与血液",
+"cn": "来那度胺",
+"en": "Lenalidomide hydrate",
+"jp": "レブラミド",
+"use": "多发性骨髓瘤等"
+},
+"/guide/162/": {
+"area": "抗癌与血液",
+"cn": "达雷妥尤单抗",
+"en": "Daratumumab",
+"jp": "ダラザレックス",
+"use": "多发性骨髓瘤"
+},
+"/guide/163/": {
+"area": "抗癌与血液",
+"cn": "利妥昔单抗",
+"en": "Rituximab",
+"jp": "リツキサン",
+"use": "B细胞淋巴瘤等"
+},
+"/guide/164/": {
+"area": "抗癌与血液",
+"cn": "维布妥昔单抗",
+"en": "Brentuximab vedotin",
+"jp": "アドセトリス",
+"use": "霍奇金淋巴瘤、外周T细胞淋巴瘤、皮肤T细胞淋巴瘤"
+},
+"/guide/165/": {
+"area": "抗癌与血液",
+"cn": "莫格利珠单抗",
+"en": "Mogamulizumab",
+"jp": "ポテリジオ",
+"use": "成人T细胞白血病淋巴瘤、外周T细胞淋巴瘤、皮肤T细胞淋巴瘤"
+},
+"/guide/166/": {
+"area": "抗癌与血液",
+"cn": "替沙仑赛",
+"en": "Tisagenlecleucel",
+"jp": "キムリア",
+"use": "复发难治B细胞急性淋巴细胞白血病、大B细胞淋巴瘤、滤泡性淋巴瘤（CAR-T）"
+},
+"/guide/167/": {
+"area": "抗癌与血液",
+"cn": "阿基仑赛",
+"en": "Axicabtagene ciloleucel",
+"jp": "イエスカルタ",
+"use": "复发难治大B细胞淋巴瘤（CAR-T）"
+},
+"/guide/168/": {
+"area": "罕见病",
+"cn": "艾美赛珠单抗",
+"en": "Emicizumab",
+"jp": "ヘムライブラ",
+"use": "血友病A"
+},
+"/guide/169/": {
+"area": "罕见病",
+"cn": "萨特利珠单抗",
+"en": "Satralizumab",
+"jp": "エンスプリング",
+"use": "视神经脊髓炎谱系疾病"
+},
+"/guide/170/": {
+"area": "罕见病",
+"cn": "氯苯唑酸",
+"en": "Tafamidis meglumine",
+"jp": "ビンダケル",
+"use": "转甲状腺素蛋白型心脏淀粉样变性、家族性淀粉样多发性神经病"
+},
+"/guide/171/": {
+"area": "疼痛与风湿",
+"cn": "托珠单抗",
+"en": "Tocilizumab",
+"jp": "アクテムラ",
+"use": "类风湿关节炎、卡斯尔曼病、巨细胞动脉炎等"
+},
+"/guide/172/": {
+"area": "神经与精神",
+"cn": "仑卡奈单抗",
+"en": "Lecanemab",
+"jp": "レケンビ",
+"use": "阿尔茨海默病引起的轻度认知障碍和轻度痴呆"
+},
+"/guide/173/": {
+"area": "神经与精神",
+"cn": "多奈单抗",
+"en": "Donanemab",
+"jp": "ケサンラ",
+"use": "阿尔茨海默病引起的轻度认知障碍和轻度痴呆"
+},
+"/guide/174/": {
+"area": "皮肤",
+"cn": "度普利尤单抗",
+"en": "Dupilumab",
+"jp": "デュピクセント",
+"use": "特应性皮炎、哮喘、结节性痒疹、慢性荨麻疹、COPD等"
+},
+"/guide/175/": {
+"area": "皮肤",
+"cn": "奈莫利珠单抗",
+"en": "Nemolizumab",
+"jp": "ミチーガ",
+"use": "特应性皮炎的瘙痒、结节性痒疹"
+},
+"/guide/176/": {
+"area": "呼吸与过敏",
+"cn": "尼达尼布",
+"en": "Nintedanib ethanesulfonate",
+"jp": "オフェブ",
+"use": "特发性肺纤维化、系统性硬化症相关间质性肺疾病、进行性肺纤维化"
+},
+"/guide/177/": {
+"area": "胃肠与肝胆",
+"cn": "丙酚替诺福韦",
+"en": "Tenofovir alafenamide fumarate",
+"jp": "ベムリディ",
+"use": "慢性乙型肝炎"
+},
+"/guide/178/": {
+"area": "抗癌与血液",
+"cn": "伊马替尼",
+"en": "Imatinib mesilate",
+"jp": "グリベック",
+"use": "慢性髓系白血病、胃肠间质瘤、Ph阳性急性淋巴细胞白血病等"
+},
+"/guide/179/": {
+"area": "抗癌与血液",
+"cn": "尼洛替尼",
+"en": "Nilotinib hydrochloride hydrate",
+"jp": "タシグナ",
+"use": "慢性髓系白血病"
+},
+"/guide/180/": {
+"area": "抗癌与血液",
+"cn": "达沙替尼",
+"en": "Dasatinib hydrate",
+"jp": "スプリセル",
+"use": "慢性髓系白血病、复发难治Ph阳性急性淋巴细胞白血病"
+},
+"/guide/181/": {
+"area": "抗癌与血液",
+"cn": "帕纳替尼",
+"en": "Ponatinib hydrochloride",
+"jp": "アイクルシグ",
+"use": "慢性髓系白血病（耐药或不耐受）、复发难治Ph阳性急性淋巴细胞白血病"
+},
+"/guide/182/": {
+"area": "抗癌与血液",
+"cn": "芦可替尼",
+"en": "Ruxolitinib phosphate",
+"jp": "ジャカビ",
+"use": "骨髓纤维化、真性红细胞增多症、移植后移植物抗宿主病"
+},
+"/guide/183/": {
+"area": "抗癌与血液",
+"cn": "曲美替尼",
+"en": "Trametinib dimethyl sulfoxide",
+"jp": "メキニスト",
+"use": "BRAF突变黑色素瘤、肺癌、实体瘤、毛细胞白血病、低级别胶质瘤等"
+},
+"/guide/184/": {
+"area": "抗癌与血液",
+"cn": "达拉非尼",
+"en": "Dabrafenib mesilate",
+"jp": "タフィンラー",
+"use": "BRAF突变黑色素瘤、肺癌、实体瘤、毛细胞白血病、低级别胶质瘤"
+},
+"/guide/185/": {
+"area": "抗癌与血液",
+"cn": "康奈非尼",
+"en": "Encorafenib",
+"jp": "ビラフトビ",
+"use": "BRAF突变结直肠癌、黑色素瘤、甲状腺癌"
+},
+"/guide/186/": {
+"area": "抗癌与血液",
+"cn": "比美替尼",
+"en": "Binimetinib",
+"jp": "メクトビ",
+"use": "BRAF突变结直肠癌、黑色素瘤、甲状腺癌"
+},
+"/guide/187/": {
+"area": "抗癌与血液",
+"cn": "索拉非尼",
+"en": "Sorafenib tosilate",
+"jp": "ネクサバール",
+"use": "肝癌、肾细胞癌、甲状腺癌"
+},
+"/guide/188/": {
+"area": "抗癌与血液",
+"cn": "舒尼替尼",
+"en": "Sunitinib malate",
+"jp": "スーテント",
+"use": "肾细胞癌、胃肠间质瘤、胰腺神经内分泌肿瘤"
+},
+"/guide/189/": {
+"area": "抗癌与血液",
+"cn": "培唑帕尼",
+"en": "Pazopanib hydrochloride",
+"jp": "ヴォトリエント",
+"use": "软组织肉瘤、肾细胞癌"
+},
+"/guide/190/": {
+"area": "抗癌与血液",
+"cn": "依维莫司",
+"en": "Everolimus",
+"jp": "アフィニトール",
+"use": "乳腺癌、肾细胞癌、神经内分泌肿瘤、结节性硬化症"
+},
+"/guide/191/": {
+"area": "抗癌与血液",
+"cn": "阿比特龙",
+"en": "Abiraterone acetate",
+"jp": "ザイティガ",
+"use": "前列腺癌"
+},
+"/guide/192/": {
+"area": "抗癌与血液",
+"cn": "吉非替尼",
+"en": "Gefitinib",
+"jp": "イレッサ",
+"use": "EGFR突变非小细胞肺癌"
+},
+"/guide/193/": {
+"area": "抗癌与血液",
+"cn": "厄洛替尼",
+"en": "Erlotinib hydrochloride",
+"jp": "タルセバ",
+"use": "EGFR突变非小细胞肺癌、胰腺癌"
+},
+"/guide/194/": {
+"area": "抗癌与血液",
+"cn": "阿法替尼",
+"en": "Afatinib maleate",
+"jp": "ジオトリフ",
+"use": "EGFR突变非小细胞肺癌"
+},
+"/guide/195/": {
+"area": "抗癌与血液",
+"cn": "克唑替尼",
+"en": "Crizotinib",
+"jp": "ザーコリ",
+"use": "ALK或ROS1阳性非小细胞肺癌"
+},
+"/guide/196/": {
+"area": "抗癌与血液",
+"cn": "伊匹木单抗",
+"en": "Ipilimumab",
+"jp": "ヤーボイ",
+"use": "黑色素瘤、肾细胞癌、肺癌、肝癌等（多与纳武利尤单抗联用）"
+},
+"/guide/197/": {
+"area": "抗癌与血液",
+"cn": "西米普利单抗",
+"en": "Cemiplimab",
+"jp": "リブタヨ",
+"use": "宫颈癌、非小细胞肺癌、有棘细胞癌"
+},
+"/guide/198/": {
+"area": "抗癌与血液",
+"cn": "阿维鲁单抗",
+"en": "Avelumab",
+"jp": "バベンチオ",
+"use": "尿路上皮癌维持治疗、默克尔细胞癌、肾细胞癌"
+},
+"/guide/199/": {
+"area": "抗癌与血液",
+"cn": "西妥昔单抗",
+"en": "Cetuximab",
+"jp": "アービタックス",
+"use": "结直肠癌、头颈癌"
+},
+"/guide/200/": {
+"area": "抗癌与血液",
+"cn": "帕尼单抗",
+"en": "Panitumumab",
+"jp": "ベクティビックス",
+"use": "KRAS野生型结直肠癌、KRAS G12C突变结直肠癌"
+},
+"/guide/201/": {
+"area": "抗癌与血液",
+"cn": "雷莫西尤单抗",
+"en": "Ramucirumab",
+"jp": "サイラムザ",
+"use": "胃癌、结直肠癌、肺癌、肝癌"
+},
+"/guide/202/": {
+"area": "抗癌与血液",
+"cn": "硼替佐米",
+"en": "Bortezomib",
+"jp": "ベルケイド",
+"use": "多发性骨髓瘤、套细胞淋巴瘤、原发性巨球蛋白血症、AL淀粉样变性"
+},
+"/guide/203/": {
+"area": "抗癌与血液",
+"cn": "卡非佐米",
+"en": "Carfilzomib",
+"jp": "カイプロリス",
+"use": "复发难治多发性骨髓瘤"
+},
+"/guide/204/": {
+"area": "抗癌与血液",
+"cn": "泊马度胺",
+"en": "Pomalidomide",
+"jp": "ポマリスト",
+"use": "复发或难治性多发性骨髓瘤"
+},
+"/guide/205/": {
+"area": "罕见病",
+"cn": "利司扑兰",
+"en": "Risdiplam",
+"jp": "エブリスディ",
+"use": "脊髓性肌萎缩症（口服）"
+},
+"/guide/206/": {
+"area": "高血压与心脑血管",
+"cn": "坎地沙坦酯",
+"en": "Candesartan cilexetil",
+"jp": "ブロプレス",
+"use": "高血压、肾实质性高血压、慢性心力衰竭"
+},
+"/guide/207/": {
+"area": "高血压与心脑血管",
+"cn": "阿齐沙坦",
+"en": "Azilsartan",
+"jp": "アジルバ",
+"use": "高血压（含2岁以上儿童）"
+},
+"/guide/208/": {
+"area": "高血压与心脑血管",
+"cn": "奥美沙坦酯",
+"en": "Olmesartan medoxomil",
+"jp": "オルメテック",
+"use": "高血压"
+},
+"/guide/209/": {
+"area": "高血压与心脑血管",
+"cn": "艾沙利酮",
+"en": "Esaxerenone",
+"jp": "ミネブロ",
+"use": "高血压"
+},
+"/guide/210/": {
+"area": "高血压与心脑血管",
+"cn": "阿折地平",
+"en": "Azelnidipine",
+"jp": "カルブロック",
+"use": "高血压"
+},
+"/guide/211/": {
+"area": "高血压与心脑血管",
+"cn": "西尼地平",
+"en": "Cilnidipine",
+"jp": "アテレック",
+"use": "高血压"
+},
+"/guide/212/": {
+"area": "高血压与心脑血管",
+"cn": "贝尼地平",
+"en": "Benidipine hydrochloride",
+"jp": "コニール",
+"use": "高血压、肾实质性高血压、心绞痛"
+},
+"/guide/213/": {
+"area": "高血压与心脑血管",
+"cn": "尼可地尔",
+"en": "Nicorandil",
+"jp": "シグマート",
+"use": "心绞痛（注射剂：不安定心绞痛、急性心力衰竭）"
+},
+"/guide/214/": {
+"area": "高血压与心脑血管",
+"cn": "吡西卡尼",
+"en": "Pilsicainide hydrochloride",
+"jp": "サンリズム",
+"use": "其他抗心律失常药无效时的快速性心律失常"
+},
+"/guide/215/": {
+"area": "高血压与心脑血管",
+"cn": "依度沙班",
+"en": "Edoxaban",
+"jp": "リクシアナ",
+"use": "房颤卒中预防、静脉血栓栓塞治疗与预防、慢性血栓栓塞性肺动脉高压"
+},
+"/guide/216/": {
+"area": "高血压与心脑血管",
+"cn": "普拉格雷",
+"en": "Prasugrel",
+"jp": "エフィエント",
+"use": "PCI相关缺血性心脏病、脑梗死复发预防"
+},
+"/guide/217/": {
+"area": "高血压与心脑血管",
+"cn": "托伐普坦",
+"en": "Tolvaptan",
+"jp": "サムスカ",
+"use": "心衰与肝硬化体液潴留、多囊肾、SIADH低钠血症"
+},
+"/guide/218/": {
+"area": "高血压与心脑血管",
+"cn": "西洛他唑",
+"en": "Cilostazol",
+"jp": "プレタール",
+"use": "慢性动脉闭塞症缺血症状、非心源性脑梗死复发预防"
+},
+"/guide/219/": {
+"area": "高血压与心脑血管",
+"cn": "利马前列素",
+"en": "Limaprost alfadex",
+"jp": "オパルモン",
+"use": "血栓闭塞性脉管炎、腰椎管狭窄症"
+},
+"/guide/220/": {
+"area": "高血压与心脑血管",
+"cn": "贝前列素钠",
+"en": "Beraprost sodium",
+"jp": "ドルナー",
+"use": "慢性动脉闭塞症、原发性肺动脉高压"
+},
+"/guide/221/": {
+"area": "高血压与心脑血管",
+"cn": "沙格雷酯",
+"en": "Sarpogrelate hydrochloride",
+"jp": "アンプラーグ",
+"use": "慢性动脉闭塞症引起的溃疡、疼痛和冷感"
+},
+"/guide/222/": {
+"area": "糖尿病",
+"cn": "曲格列汀",
+"en": "Trelagliptin succinate",
+"jp": "ザファテック",
+"use": "2型糖尿病（每周一次）"
+},
+"/guide/223/": {
+"area": "糖尿病",
+"cn": "阿格列汀",
+"en": "Alogliptin benzoate",
+"jp": "ネシーナ",
+"use": "2型糖尿病"
+},
+"/guide/224/": {
+"area": "糖尿病",
+"cn": "替格列汀",
+"en": "Teneligliptin",
+"jp": "テネリア",
+"use": "2型糖尿病"
+},
+"/guide/225/": {
+"area": "糖尿病",
+"cn": "阿那格列汀",
+"en": "Anagliptin",
+"jp": "スイニー",
+"use": "2型糖尿病"
+},
+"/guide/226/": {
+"area": "糖尿病",
+"cn": "鲁格列净",
+"en": "Luseogliflozin",
+"jp": "ルセフィ",
+"use": "2型糖尿病（成人及10岁以上儿童）"
+},
+"/guide/227/": {
+"area": "糖尿病",
+"cn": "伊格列净",
+"en": "Ipragliflozin",
+"jp": "スーグラ",
+"use": "2型糖尿病、1型糖尿病（与胰岛素联用）"
+},
+"/guide/228/": {
+"area": "糖尿病",
+"cn": "卡格列净",
+"en": "Canagliflozin",
+"jp": "カナグル",
+"use": "2型糖尿病、合并2型糖尿病的慢性肾病"
+},
+"/guide/229/": {
+"area": "糖尿病",
+"cn": "托格列净",
+"en": "Tofogliflozin",
+"jp": "デベルザ",
+"use": "2型糖尿病"
+},
+"/guide/230/": {
+"area": "糖尿病",
+"cn": "吡格列酮",
+"en": "Pioglitazone",
+"jp": "アクトス",
+"use": "2型糖尿病（推测存在胰岛素抵抗者）"
+},
+"/guide/231/": {
+"area": "糖尿病",
+"cn": "伏格列波糖",
+"en": "Voglibose",
+"jp": "ベイスン",
+"use": "餐后高血糖、糖耐量异常者2型糖尿病发病抑制"
+},
+"/guide/232/": {
+"area": "糖尿病",
+"cn": "米格列奈",
+"en": "Mitiglinide",
+"jp": "グルファスト",
+"use": "2型糖尿病"
+},
+"/guide/233/": {
+"area": "糖尿病",
+"cn": "那格列奈",
+"en": "Nateglinide",
+"jp": "ファスティック",
+"use": "餐后高血糖"
+},
+"/guide/234/": {
+"area": "血脂",
+"cn": "匹伐他汀",
+"en": "Pitavastatin calcium",
+"jp": "リバロ",
+"use": "高胆固醇血症、家族性高胆固醇血症"
+},
+"/guide/235/": {
+"area": "血脂",
+"cn": "瑞舒伐他汀",
+"en": "Rosuvastatin calcium",
+"jp": "クレストール",
+"use": "高胆固醇血症、家族性高胆固醇血症"
+},
+"/guide/236/": {
+"area": "血脂",
+"cn": "普伐他汀",
+"en": "Pravastatin sodium",
+"jp": "メバロチン",
+"use": "高脂血症、家族性高胆固醇血症"
+},
+"/guide/237/": {
+"area": "痛风与高尿酸",
+"cn": "多替诺雷",
+"en": "Dotinurad",
+"jp": "ユリス",
+"use": "痛风、高尿酸血症"
+},
+"/guide/238/": {
+"area": "痛风与高尿酸",
+"cn": "非布司他",
+"en": "Febuxostat",
+"jp": "フェブリク",
+"use": "痛风、高尿酸血症、癌症化疗相关高尿酸血症"
+},
+"/guide/239/": {
+"area": "痛风与高尿酸",
+"cn": "托匹司他",
+"en": "Topiroxostat",
+"jp": "トピロリック",
+"use": "痛风、高尿酸血症"
+},
+"/guide/240/": {
+"area": "胃肠与肝胆",
+"cn": "伏诺拉生",
+"en": "Vonoprazan fumarate",
+"jp": "タケキャブ",
+"use": "反流性食管炎、胃十二指肠溃疡、幽门螺杆菌除菌辅助"
+},
+"/guide/241/": {
+"area": "胃肠与肝胆",
+"cn": "伏诺拉生三联包装",
+"en": "Vonoprazan / amoxicillin / clarithromycin",
+"jp": "ボノサップパック",
+"use": "幽门螺杆菌一次除菌"
+},
+"/guide/242/": {
+"area": "胃肠与肝胆",
+"cn": "兰索拉唑",
+"en": "Lansoprazole",
+"jp": "タケプロン",
+"use": "胃十二指肠溃疡、反流性食管炎、幽门螺杆菌除菌辅助"
+},
+"/guide/243/": {
+"area": "胃肠与肝胆",
+"cn": "雷贝拉唑",
+"en": "Rabeprazole sodium",
+"jp": "パリエット",
+"use": "胃十二指肠溃疡、反流性食管炎、幽门螺杆菌除菌辅助"
+},
+"/guide/244/": {
+"area": "胃肠与肝胆",
+"cn": "法莫替丁",
+"en": "Famotidine",
+"jp": "ガスター",
+"use": "胃溃疡、十二指肠溃疡、反流性食管炎、胃炎"
+},
+"/guide/245/": {
+"area": "胃肠与肝胆",
+"cn": "拉呋替丁",
+"en": "Lafutidine",
+"jp": "プロテカジン",
+"use": "胃溃疡、十二指肠溃疡、反流性食管炎、胃炎"
+},
+"/guide/246/": {
+"area": "胃肠与肝胆",
+"cn": "瑞巴派特",
+"en": "Rebamipide",
+"jp": "ムコスタ",
+"use": "胃溃疡、急慢性胃炎"
+},
+"/guide/247/": {
+"area": "胃肠与肝胆",
+"cn": "替普瑞酮",
+"en": "Teprenone",
+"jp": "セルベックス",
+"use": "胃溃疡、胃炎"
+},
+"/guide/248/": {
+"area": "胃肠与肝胆",
+"cn": "硫糖铝",
+"en": "Sucralfate",
+"jp": "アルサルミン",
+"use": "胃溃疡、十二指肠溃疡、胃炎"
+},
+"/guide/249/": {
+"area": "胃肠与肝胆",
+"cn": "依卡倍特钠",
+"en": "Ecabet sodium",
+"jp": "ガストローム",
+"use": "胃溃疡、胃炎"
+},
+"/guide/250/": {
+"area": "胃肠与肝胆",
+"cn": "聚普瑞锌",
+"en": "Polaprezinc",
+"jp": "プロマック",
+"use": "胃溃疡"
+},
+"/guide/251/": {
+"area": "胃肠与肝胆",
+"cn": "薁磺酸钠·L-谷氨酰胺",
+"en": "Sodium gualenate hydrate / L-glutamine",
+"jp": "マーズレンS",
+"use": "胃溃疡、十二指肠溃疡、胃炎的症状改善"
+},
+"/guide/252/": {
+"area": "胃肠与肝胆",
+"cn": "阿考替胺",
+"en": "Acotiamide hydrochloride hydrate",
+"jp": "アコファイド",
+"use": "功能性消化不良（餐后饱胀、早饱）"
+},
+"/guide/253/": {
+"area": "胃肠与肝胆",
+"cn": "莫沙必利",
+"en": "Mosapride citrate",
+"jp": "ガスモチン",
+"use": "慢性胃炎伴随的消化道症状"
+},
+"/guide/254/": {
+"area": "胃肠与肝胆",
+"cn": "雷莫司琼",
+"en": "Ramosetron hydrochloride",
+"jp": "イリボー",
+"use": "腹泻型肠易激综合征"
+},
+"/guide/255/": {
+"area": "胃肠与肝胆",
+"cn": "依洛西巴特",
+"en": "Elobixibat hydrate",
+"jp": "グーフィス",
+"use": "慢性便秘症（器质性疾病所致便秘除外）"
+},
+"/guide/256/": {
+"area": "胃肠与肝胆",
+"cn": "纳地美定",
+"en": "Naldemedine tosilate",
+"jp": "スインプロイク",
+"use": "阿片类药物引起的便秘"
+},
+"/guide/257/": {
+"area": "胃肠与肝胆",
+"cn": "熊去氧胆酸",
+"en": "Ursodeoxycholic acid",
+"jp": "ウルソ",
+"use": "利胆、慢性肝病肝功能改善、胆固醇结石溶解、原发性胆汁性胆管炎、C型慢性肝病"
+},
+"/guide/258/": {
+"area": "胃肠与肝胆",
+"cn": "复方甘草酸苷",
+"en": "Glycyrrhizin / glycine / DL-methionine",
+"jp": "グリチロン配合錠",
+"use": "慢性肝病肝功能异常改善、湿疹皮炎、斑秃、口腔炎"
+},
+"/guide/259/": {
+"area": "胃肠与肝胆",
+"cn": "支链氨基酸颗粒",
+"en": "Branched-chain amino acids",
+"jp": "リーバクト配合顆粒",
+"use": "失代偿期肝硬化低白蛋白血症改善"
+},
+"/guide/260/": {
+"area": "胃肠与肝胆",
+"cn": "成分营养剂",
+"en": "Elemental diet",
+"jp": "エレンタール配合内用剤",
+"use": "术前术后、消化道异常及克罗恩病等的营养管理"
+},
+"/guide/261/": {
+"area": "胃肠与肝胆",
+"cn": "卡莫司他",
+"en": "Camostat mesilate",
+"jp": "フオイパン",
+"use": "慢性胰腺炎急性症状缓解、术后反流性食管炎"
+},
+"/guide/262/": {
+"area": "肾病与透析",
+"cn": "恩那司他",
+"en": "Enarodustat",
+"jp": "エナロイ",
+"use": "肾性贫血"
+},
+"/guide/263/": {
+"area": "肾病与透析",
+"cn": "球形吸附炭",
+"en": "Spherical adsorptive carbon (AST-120)",
+"jp": "クレメジン",
+"use": "慢性肾衰竭尿毒症症状改善与延缓透析导入"
+},
+"/guide/264/": {
+"area": "肾病与透析",
+"cn": "依伏卡塞",
+"en": "Evocalcet",
+"jp": "オルケディア",
+"use": "透析患者继发性甲状旁腺功能亢进、甲状旁腺癌等所致高钙血症"
+},
+"/guide/265/": {
+"area": "肾病与透析",
+"cn": "比沙洛姆",
+"en": "Bixalomer",
+"jp": "キックリン",
+"use": "慢性肾病患者高磷血症（含未透析）"
+},
+"/guide/266/": {
+"area": "肾病与透析",
+"cn": "枸橼酸钾钠",
+"en": "Potassium citrate / sodium citrate",
+"jp": "ウラリット",
+"use": "痛风及高尿酸血症的酸性尿改善、酸中毒改善"
+},
+"/guide/267/": {
+"area": "骨质疏松",
+"cn": "艾地骨化醇",
+"en": "Eldecalcitol",
+"jp": "エディロール",
+"use": "骨质疏松"
+},
+"/guide/268/": {
+"area": "眼科",
+"cn": "他克莫司滴眼液",
+"en": "Tacrolimus ophthalmic",
+"jp": "タリムス点眼液",
+"use": "春季角结膜炎（抗过敏药效果不足时）"
+},
+"/guide/269/": {
+"area": "骨质疏松",
+"cn": "阿法骨化醇",
+"en": "Alfacalcidol",
+"jp": "アルファロール",
+"use": "骨质疏松、慢性肾衰等所致维生素D代谢异常"
+},
+"/guide/270/": {
+"area": "骨质疏松",
+"cn": "四烯甲萘醌（维生素K2）",
+"en": "Menatetrenone",
+"jp": "グラケー",
+"use": "骨质疏松的骨量和疼痛改善"
+},
+"/guide/271/": {
+"area": "泌尿与前列腺",
+"cn": "维贝格龙",
+"en": "Vibegron",
+"jp": "ベオーバ",
+"use": "膀胱过度活动症"
+},
+"/guide/272/": {
+"area": "泌尿与前列腺",
+"cn": "米拉贝隆",
+"en": "Mirabegron",
+"jp": "ベタニス",
+"use": "膀胱过度活动症"
+},
+"/guide/273/": {
+"area": "泌尿与前列腺",
+"cn": "索利那新",
+"en": "Solifenacin succinate",
+"jp": "ベシケア",
+"use": "膀胱过度活动症"
+},
+"/guide/274/": {
+"area": "泌尿与前列腺",
+"cn": "咪达那新",
+"en": "Imidafenacin",
+"jp": "ウリトス",
+"use": "膀胱过度活动症的尿意急迫、尿频、急迫性尿失禁"
+},
+"/guide/275/": {
+"area": "泌尿与前列腺",
+"cn": "坦索罗辛",
+"en": "Tamsulosin hydrochloride",
+"jp": "ハルナール",
+"use": "前列腺增生引起的排尿障碍"
+},
+"/guide/276/": {
+"area": "泌尿与前列腺",
+"cn": "西洛多辛",
+"en": "Silodosin",
+"jp": "ユリーフ",
+"use": "前列腺增生引起的排尿障碍"
+},
+"/guide/277/": {
+"area": "呼吸与过敏",
+"cn": "贝他斯汀",
+"en": "Bepotastine besilate",
+"jp": "タリオン",
+"use": "过敏性鼻炎、荨麻疹、皮肤病瘙痒（含7岁以上儿童）"
+},
+"/guide/278/": {
+"area": "呼吸与过敏",
+"cn": "甲磺司特",
+"en": "Suplatast tosilate",
+"jp": "アイピーディ",
+"use": "支气管哮喘、特应性皮炎、过敏性鼻炎"
+},
+"/guide/279/": {
+"area": "呼吸与过敏",
+"cn": "曲尼司特",
+"en": "Tranilast",
+"jp": "リザベン",
+"use": "支气管哮喘、过敏性鼻炎、特应性皮炎、瘢痕疙瘩和增生性瘢痕"
+},
+"/guide/280/": {
+"area": "呼吸与过敏",
+"cn": "奥扎格雷",
+"en": "Ozagrel hydrochloride hydrate",
+"jp": "ドメナン",
+"use": "支气管哮喘（小儿禁用）"
+},
+"/guide/281/": {
+"area": "呼吸与过敏",
+"cn": "塞曲司特",
+"en": "Seratrodast",
+"jp": "ブロニカ",
+"use": "支气管哮喘"
+},
+"/guide/282/": {
+"area": "呼吸与过敏",
+"cn": "福多司坦",
+"en": "Fudosteine",
+"jp": "クリアナール",
+"use": "慢性呼吸系统疾病（慢性支气管炎、支气管扩张症等）的祛痰"
+},
+"/guide/283/": {
+"area": "呼吸与过敏",
+"cn": "吡非尼酮",
+"en": "Pirfenidone",
+"jp": "ピレスパ",
+"use": "特发性肺纤维化"
+},
+"/guide/284/": {
+"area": "皮肤",
+"cn": "本维莫德",
+"en": "Tapinarof",
+"jp": "ブイタマークリーム",
+"use": "特应性皮炎、寻常性银屑病"
+},
+"/guide/285/": {
+"area": "皮肤",
+"cn": "卢立康唑",
+"en": "Luliconazole",
+"jp": "ルリコン",
+"use": "白癣（足癣、体癣、股癣）、念珠菌病、花斑癣"
+},
+"/guide/286/": {
+"area": "皮肤",
+"cn": "拉诺康唑",
+"en": "Lanoconazole",
+"jp": "アスタット",
+"use": "白癣、念珠菌病（含甲沟炎）、花斑癣"
+},
+"/guide/287/": {
+"area": "皮肤",
+"cn": "布替萘芬",
+"en": "Butenafine hydrochloride",
+"jp": "メンタックス",
+"use": "足癣、股癣、体癣、花斑癣"
+},
+"/guide/288/": {
+"area": "皮肤",
+"cn": "艾氟康唑",
+"en": "Efinaconazole",
+"jp": "クレナフィン",
+"use": "甲癣（外用）"
+},
+"/guide/289/": {
+"area": "皮肤",
+"cn": "福司拉夫康唑",
+"en": "Fosravuconazole L-lysine ethanolate",
+"jp": "ネイリン",
+"use": "甲癣（口服）"
+},
+"/guide/290/": {
+"area": "皮肤",
+"cn": "马沙骨化醇",
+"en": "Maxacalcitol",
+"jp": "オキサロール軟膏",
+"use": "寻常性银屑病、鱼鳞病类、掌跖角化症、掌跖脓疱病"
+},
+"/guide/291/": {
+"area": "皮肤",
+"cn": "那氟沙星",
+"en": "Nadifloxacin",
+"jp": "アクアチム",
+"use": "皮肤细菌感染、伴化脓性炎症的痤疮"
+},
+"/guide/292/": {
+"area": "皮肤",
+"cn": "氨甲环酸",
+"en": "Tranexamic acid",
+"jp": "トランサミン",
+"use": "纤溶亢进相关出血；湿疹、荨麻疹等的红斑瘙痒；咽喉炎、口腔炎"
+},
+"/guide/293/": {
+"area": "皮肤",
+"cn": "曲弗明",
+"en": "Trafermin",
+"jp": "フィブラストスプレー",
+"use": "压疮、皮肤溃疡（烧伤溃疡、小腿溃疡）"
+},
+"/guide/294/": {
+"area": "皮肤",
+"cn": "—",
+"en": "Sofpironium bromide",
+"jp": "エクロックゲル",
+"use": "原发性腋窝多汗症"
+},
+"/guide/295/": {
+"area": "眼科",
+"cn": "瑞巴派特滴眼液",
+"en": "Rebamipide ophthalmic",
+"jp": "ムコスタ点眼液UD2%",
+"use": "干眼"
+},
+"/guide/296/": {
+"area": "眼科",
+"cn": "玻璃酸钠滴眼液",
+"en": "Sodium hyaluronate ophthalmic",
+"jp": "ヒアレイン点眼液",
+"use": "干眼等内外因引起的角结膜上皮障碍"
+},
+"/guide/297/": {
+"area": "眼科",
+"cn": "—",
+"en": "Omidenepag isopropyl",
+"jp": "エイベリス点眼液",
+"use": "青光眼、高眼压症"
+},
+"/guide/298/": {
+"area": "眼科",
+"cn": "他氟前列素",
+"en": "Tafluprost",
+"jp": "タプロス点眼液",
+"use": "青光眼、高眼压症"
+},
+"/guide/299/": {
+"area": "眼科",
+"cn": "卡替洛尔滴眼液",
+"en": "Carteolol hydrochloride",
+"jp": "ミケラン点眼液",
+"use": "青光眼、高眼压症"
+},
+"/guide/300/": {
+"area": "眼科",
+"cn": "布那唑嗪滴眼液",
+"en": "Bunazosin hydrochloride",
+"jp": "デタントール点眼液",
+"use": "其他青光眼药效果不足时的青光眼、高眼压症"
+},
+"/guide/301/": {
+"area": "眼科",
+"cn": "尼普地洛滴眼液",
+"en": "Nipradilol",
+"jp": "ハイパジールコーワ点眼液",
+"use": "青光眼、高眼压症"
+},
+"/guide/302/": {
+"area": "眼科",
+"cn": "左氧氟沙星滴眼液",
+"en": "Levofloxacin ophthalmic",
+"jp": "クラビット点眼液",
+"use": "睑缘炎、结膜炎、角膜炎等眼部细菌感染及眼科围手术期无菌化"
+},
+"/guide/303/": {
+"area": "眼科",
+"cn": "环孢素滴眼液",
+"en": "Ciclosporin ophthalmic",
+"jp": "パピロックミニ点眼液",
+"use": "抗过敏药效果不足的春季卡他（春季角结膜炎）"
+},
+"/guide/304/": {
+"area": "眼科",
+"cn": "依匹斯汀眼睑乳膏",
+"en": "Epinastine hydrochloride eyelid cream",
+"jp": "アレジオン眼瞼クリーム",
+"use": "过敏性结膜炎"
+},
+"/guide/305/": {
+"area": "眼科",
+"cn": "吡诺克辛滴眼液",
+"en": "Pirenoxine",
+"jp": "カリーユニ点眼液",
+"use": "初期老年性白内障"
+},
+"/guide/306/": {
+"area": "眼科",
+"cn": "普拉洛芬滴眼液",
+"en": "Pranoprofen",
+"jp": "ニフラン点眼液",
+"use": "外眼部与前眼部炎症（结膜炎、角膜炎、葡萄膜炎、术后炎症等）"
+},
+"/guide/307/": {
+"area": "眼科",
+"cn": "氰钴胺滴眼液",
+"en": "Cyanocobalamin ophthalmic",
+"jp": "サンコバ点眼液",
+"use": "调节性眼疲劳"
+},
+"/guide/308/": {
+"area": "神经与精神",
+"cn": "多奈哌齐",
+"en": "Donepezil hydrochloride",
+"jp": "アリセプト",
+"use": "阿尔茨海默型认知症、路易体痴呆"
+},
+"/guide/309/": {
+"area": "神经与精神",
+"cn": "伊曲茶碱",
+"en": "Istradefylline",
+"jp": "ノウリアスト",
+"use": "帕金森病剂末现象（与左旋多巴合用）"
+},
+"/guide/310/": {
+"area": "神经与精神",
+"cn": "唑尼沙胺",
+"en": "Zonisamide",
+"jp": "トレリーフ",
+"use": "帕金森病、路易体痴呆伴帕金森综合征"
+},
+"/guide/311/": {
+"area": "神经与精神",
+"cn": "罗匹尼罗贴剂",
+"en": "Ropinirole hydrochloride patch",
+"jp": "ハルロピテープ",
+"use": "帕金森病"
+},
+"/guide/312/": {
+"area": "神经与精神",
+"cn": "依达拉奉口服混悬液",
+"en": "Edaravone oral suspension",
+"jp": "ラジカット内用懸濁液",
+"use": "肌萎缩侧索硬化（渐冻症）"
+},
+"/guide/314/": {
+"area": "神经与精神",
+"cn": "牛痘疫苗接种家兔炎症皮肤提取物",
+"en": "Extract from inflamed cutaneous tissue of rabbits inoculated with vaccinia virus",
+"jp": "ノイロトロピン錠",
+"use": "腰痛症、颈肩腕综合征、肩周炎、变形性关节症、带状疱疹后神经痛"
+},
+"/guide/315/": {
+"area": "神经与精神",
+"cn": "乙哌立松",
+"en": "Eperisone hydrochloride",
+"jp": "ミオナール",
+"use": "颈肩腕综合征、肩周炎、腰痛症的肌紧张；脑脊髓疾病所致痉挛性麻痹"
+},
+"/guide/316/": {
+"area": "神经与精神",
+"cn": "异丁司特",
+"en": "Ibudilast",
+"jp": "ケタス",
+"use": "支气管哮喘、脑梗死后遗症所致头晕"
+},
+"/guide/317/": {
+"area": "神经与精神",
+"cn": "雷美替胺",
+"en": "Ramelteon",
+"jp": "ロゼレム",
+"use": "不眠症中入睡困难的改善"
+},
+"/guide/318/": {
+"area": "神经与精神",
+"cn": "阿立哌唑",
+"en": "Aripiprazole",
+"jp": "エビリファイ",
+"use": "精神分裂症、双相躁狂症状、难治性抑郁（合用）、儿童自闭症谱系障碍伴易激惹"
+},
+"/guide/319/": {
+"area": "神经与精神",
+"cn": "依匹哌唑",
+"en": "Brexpiprazole",
+"jp": "レキサルティ",
+"use": "精神分裂症、难治性抑郁（合用）、阿尔茨海默型痴呆伴激越"
+},
+"/guide/320/": {
+"area": "神经与精神",
+"cn": "鲁拉西酮",
+"en": "Lurasidone hydrochloride",
+"jp": "ラツーダ",
+"use": "精神分裂症、双相障碍抑郁症状"
+},
+"/guide/321/": {
+"area": "神经与精神",
+"cn": "布南色林",
+"en": "Blonanserin",
+"jp": "ロナセン",
+"use": "精神分裂症"
+},
+"/guide/322/": {
+"area": "神经与精神",
+"cn": "哌罗匹隆",
+"en": "Perospirone hydrochloride hydrate",
+"jp": "ルーラン",
+"use": "精神分裂症"
+},
+"/guide/323/": {
+"area": "疼痛与风湿",
+"cn": "洛索洛芬钠",
+"en": "Loxoprofen sodium",
+"jp": "ロキソニン錠",
+"use": "疼痛、发热（关节炎、腰痛、牙痛、术后痛、急性上呼吸道炎退热）"
+},
+"/guide/324/": {
+"area": "疼痛与风湿",
+"cn": "洛索洛芬钠贴剂",
+"en": "Loxoprofen sodium patch",
+"jp": "ロキソニンテープ",
+"use": "变形性关节症、肌肉痛、外伤后肿痛"
+},
+"/guide/325/": {
+"area": "疼痛与风湿",
+"cn": "酮洛芬贴剂",
+"en": "Ketoprofen patch",
+"jp": "モーラステープ",
+"use": "腰痛、关节痛、肌肉痛、类风湿关节炎关节局部痛"
+},
+"/guide/326/": {
+"area": "疼痛与风湿",
+"cn": "艾司氟比洛芬·薄荷油贴剂",
+"en": "Esflurbiprofen / mentha oil patch",
+"jp": "ロコアテープ",
+"use": "变形性关节症的疼痛"
+},
+"/guide/327/": {
+"area": "疼痛与风湿",
+"cn": "双氯芬酸钠全身作用贴剂",
+"en": "Diclofenac sodium systemic patch",
+"jp": "ジクトルテープ",
+"use": "癌痛、腰痛等"
+},
+"/guide/328/": {
+"area": "疼痛与风湿",
+"cn": "培非替尼",
+"en": "Peficitinib hydrobromide",
+"jp": "スマイラフ",
+"use": "类风湿关节炎"
+},
+"/guide/329/": {
+"area": "疼痛与风湿",
+"cn": "艾拉莫德",
+"en": "Iguratimod",
+"jp": "ケアラム",
+"use": "类风湿关节炎"
+},
+"/guide/330/": {
+"area": "疼痛与风湿",
+"cn": "布西拉明",
+"en": "Bucillamine",
+"jp": "リマチル",
+"use": "类风湿关节炎"
+},
+"/guide/331/": {
+"area": "妇科",
+"cn": "瑞卢戈利",
+"en": "Relugolix",
+"jp": "レルミナ",
+"use": "子宫肌瘤症状、子宫内膜症疼痛"
+},
+"/guide/332/": {
+"area": "妇科",
+"cn": "雌二醇贴剂",
+"en": "Estradiol patch",
+"jp": "エストラーナテープ",
+"use": "更年期症状、绝经后骨质疏松、低雌激素症"
+},
+"/guide/333/": {
+"area": "妇科",
+"cn": "枸橼酸亚铁钠",
+"en": "Sodium ferrous citrate",
+"jp": "フェロミア",
+"use": "缺铁性贫血"
+},
+"/guide/334/": {
+"area": "感染",
+"cn": "左氧氟沙星",
+"en": "Levofloxacin hydrate",
+"jp": "クラビット錠",
+"use": "细菌感染（含结核病）"
+},
+"/guide/335/": {
+"area": "感染",
+"cn": "加雷沙星",
+"en": "Garenoxacin mesilate hydrate",
+"jp": "ジェニナック",
+"use": "呼吸道、耳鼻感染"
+},
+"/guide/336/": {
+"area": "感染",
+"cn": "西他沙星",
+"en": "Sitafloxacin hydrate",
+"jp": "グレースビット",
+"use": "细菌感染"
+},
+"/guide/337/": {
+"area": "感染",
+"cn": "拉司氟沙星（暂译）",
+"en": "Lascufloxacin hydrochloride",
+"jp": "ラスビック",
+"use": "呼吸道、耳鼻感染"
+},
+"/guide/338/": {
+"area": "感染",
+"cn": "头孢卡品酯",
+"en": "Cefcapene pivoxil hydrochloride hydrate",
+"jp": "フロモックス",
+"use": "细菌感染"
+},
+"/guide/339/": {
+"area": "感染",
+"cn": "头孢地尼",
+"en": "Cefdinir",
+"jp": "セフゾン",
+"use": "细菌感染（皮肤、呼吸道、泌尿道、耳鼻、口腔等）"
+},
+"/guide/340/": {
+"area": "感染",
+"cn": "头孢泊肟酯",
+"en": "Cefpodoxime proxetil",
+"jp": "バナン",
+"use": "细菌感染（皮肤、呼吸道、泌尿生殖、耳鼻、口腔等）"
+},
+"/guide/341/": {
+"area": "感染",
+"cn": "头孢特仑匹酯",
+"en": "Cefteram pivoxil",
+"jp": "トミロン",
+"use": "细菌感染（呼吸道、泌尿生殖、妇科、耳鼻、口腔等）"
+},
+"/guide/342/": {
+"area": "感染",
+"cn": "恩赛特韦",
+"en": "Ensitrelvir fumaric acid",
+"jp": "ゾコーバ",
+"use": "新冠病毒感染的治疗及暴露后预防"
+},
+"/guide/343/": {
+"area": "感染",
+"cn": "阿莫奈韦",
+"en": "Amenamevir",
+"jp": "アメナリーフ",
+"use": "带状疱疹、复发性单纯疱疹"
+},
+"/guide/344/": {
+"area": "感染",
+"cn": "他克莫司",
+"en": "Tacrolimus hydrate",
+"jp": "プログラフ",
+"use": "器官和骨髓移植排斥抑制、重症肌无力、类风湿关节炎、狼疮肾炎、溃疡性结肠炎等"
+},
+"/guide/345/": {
+"area": "日本药店药与益生菌",
+"cn": "救心丸",
+"en": "Senso (toad venom), bezoar, deer antler velvet and other crude drugs",
+"jp": "救心",
+"use": "心悸、气短、提神（気つけ）"
+},
+"/guide/346/": {
+"area": "日本药店药与益生菌",
+"cn": "森下仁丹双歧杆菌（益生菌）",
+"en": "Bifidobacterium longum BB536 (seamless capsule)",
+"jp": "ビフィーナS",
+"use": "机能性表示食品：改善肠道菌群、改善排便（非药品）"
+},
+"/guide/400/": {
+"area": "抗癌与血液",
+"cn": "—",
+"en": "Axatilimab",
+"jp": "ニキーボ",
+"use": "造血干细胞移植后激素效果不充分的慢性GVHD"
+},
+"/guide/401/": {
+"area": "儿童",
+"cn": "—",
+"en": "Lonapegsomatropin",
+"jp": "スカイトロファ",
+"use": "骨骺未闭合的生长激素缺乏性矮小症（每周一次）"
+},
+"/guide/402/": {
+"area": "疼痛与风湿",
+"cn": "—",
+"en": "Ianalumab",
+"jp": "コニデイア",
+"use": "干燥综合征"
+},
+"/guide/405/": {
+"area": "骨质疏松",
+"cn": "米诺膦酸",
+"en": "Minodronic acid hydrate",
+"jp": "ボノテオ",
+"use": "骨质疏松症（每日一次或每4周一次口服）"
+},
+"/guide/407/": {
+"area": "维生素与营养注射剂",
+"cn": "复合维生素B+C注射液",
+"en": "Thiamine/riboflavin/pyridoxine/nicotinamide/ascorbic acid/panthenol",
+"jp": "シーパラ注",
+"use": "维生素需要增加而饮食摄取不足时的补充"
+},
+"/guide/408/": {
+"area": "胃肠与肝胆",
+"cn": "谷胱甘肽",
+"en": "Glutathione",
+"jp": "タチオン",
+"use": "慢性肝病肝功能改善、药物中毒、肝斑等色素沉着、妊娠剧吐等（注射剂）"
+},
+"/guide/409/": {
+"area": "维生素与营养注射剂",
+"cn": "硫辛酸注射液",
+"en": "Thioctic acid",
+"jp": "チオクト酸注",
+"use": "硫辛酸需要增加时补充、Leigh综合征、药物性与噪声性内耳听力损失"
+},
+"/guide/410/": {
+"area": "维生素与营养注射剂",
+"cn": "呋喃硫胺注射液（俗称大蒜针）",
+"en": "Fursultiamine",
+"jp": "アリナミンF注",
+"use": "维生素B1缺乏症、韦尼克脑病、B1缺乏相关的神经痛等"
+},
+"/guide/411/": {
+"area": "神经与精神",
+"cn": "甲钴胺（弥可保）",
+"en": "Mecobalamin",
+"jp": "メチコバール",
+"use": "周围神经障碍；注射液另用于维生素B12缺乏性巨幼细胞性贫血"
+},
+"/guide/413/": {
+"area": "维生素与营养注射剂",
+"cn": "复合维生素B注射剂（俗称粉末VB）",
+"en": "Thiamine disulfide phosphate/pyridoxine/cyanocobalamin",
+"jp": "ビタメジン静注用",
+"use": "维生素需要增加时的补充、维生素缺乏相关的神经痛与周围神经障碍"
+},
+"/guide/414/": {
+"area": "维生素与营养注射剂",
+"cn": "硫酸镁补正液",
+"en": "Magnesium sulfate",
+"jp": "硫酸Mg補正液",
+"use": "电解质补液的电解质补正（必须稀释）"
+},
+"/guide/415/": {
+"area": "维生素与营养注射剂",
+"cn": "维生素C注射液",
+"en": "Ascorbic acid",
+"jp": "ビタC注",
+"use": "维生素C缺乏症、肝斑等色素沉着、毛细血管出血等"
+},
+"/medicines/051/": {
+"area": "胃肠与肝胆",
+"cn": "—",
+"en": "Bepirovirsen",
+"jp": "Hibsago",
+"use": "慢性乙型肝炎"
+},
+"/medicines/052/": {
+"area": "抗癌与血液",
+"cn": "—",
+"en": "Imlunestrant",
+"jp": "イムルリオ（Inluriyo）",
+"use": "ESR1突变的HR阳性HER2阴性乳腺癌"
+},
+"/medicines/053/": {
+"area": "皮肤",
+"cn": "—",
+"en": "Remibrutinib",
+"jp": "Rhapsido",
+"use": "慢性自发性荨麻疹"
+},
+"/medicines/054/": {
+"area": "糖尿病",
+"cn": "替尔泊肽",
+"en": "Tirzepatide",
+"jp": "マンジャロ／ゼップバウンド",
+"use": "2型糖尿病／肥胖症"
+},
+"/medicines/055/": {
+"area": "抗癌与血液",
+"cn": "纳米脂质体伊立替康",
+"en": "Irinotecan liposome",
+"jp": "オニバイド（Onivyde）",
+"use": "无法切除胰腺癌（一线）"
+},
+"/medicines/056/": {
+"area": "抗癌与血液",
+"cn": "图卡替尼",
+"en": "Tucatinib",
+"jp": "ツカイザ（Tukysa）",
+"use": "HER2阳性胆道癌"
+},
+"/medicines/057/": {
+"area": "血脂",
+"cn": "高纯度EPA（易帕德）",
+"en": "Ethyl icosapentate",
+"jp": "エパデールS900",
+"use": "高甘油三酯血症"
+},
+"/medicines/058/": {
+"area": "疼痛与风湿",
+"cn": "萨利鲁单抗",
+"en": "Sarilumab",
+"jp": "ケブザラ",
+"use": "风湿性多肌痛（日本申请中）"
+},
+"/medicines/059/": {
+"area": "抗癌与血液",
+"cn": "伊萨妥昔单抗",
+"en": "Isatuximab",
+"jp": "サークリサ（Sarclisa）",
+"use": "多发性骨髓瘤（皮下给药设备）"
+},
+"/medicines/060/": {
+"area": "抗癌与血液",
+"cn": "他雷替尼",
+"en": "Taletrectinib",
+"jp": "イブトロジー",
+"use": "ROS1阳性非小细胞肺癌"
+},
+"/medicines/061/": {
+"area": "抗癌与血液",
+"cn": "替莫唑胺",
+"en": "Temozolomide",
+"jp": "テモゾロミド錠「NK」",
+"use": "垂体癌、难治性垂体腺瘤"
+}
+}

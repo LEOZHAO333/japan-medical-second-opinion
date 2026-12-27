@@ -3,11 +3,11 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "full = 一次性通知名单内全部已上线网址（需 Founder 同意）"
+        description: "full = 一次性通知名单内全部已上线网址；batch = 只通知 .github/indexnow-batch-urls.txt 里的网址（均需 Founder 同意）"
         required: true
         default: "full"
         type: choice
-        options: [full]
+        options: [full, batch]
   push:
     branches: [main]
     paths:

@@ -182,6 +182,25 @@ lines = ["- 慢病问题导航 / Chronic conditions hub: " + U + "/chronic/ ｜ 
          f"- 日本药品名称对照表 / Japanese drug name index（{N}款）: " + U + "/medicines/drug-names/ ｜ 繁體: " + U + "/zh-hant/drug-names/"]
 for g in GROUPS:
     lines.append(f"- {g['name']} / {g['en']}: " + "；".join(f"{q} → {U}{u}" for q, u in g["qs"]))
+CONTROLLED = {"Nalfurafine hydrochloride": "（中国按第二类精神药品管理）", "Diazepam": "（管制精神药品）"}
+# llms block 2: every drug page as one entity line (JP brand / English generic / Chinese name -> page)
+PR = [r for r in all_rows() if r["page"]]
+AR = [a for a in AREAS if any(r["area"] == a for r in PR)] + sorted({r["area"] for r in PR} - set(AREAS))
+pl = []
+for a in AR:
+    pl.append(f"### {a}")
+    for r in sorted((r for r in PR if r["area"] == a), key=lambda r: r["en"].lower()):
+        cn = "" if r["cn"] in ("—", "") else r["cn"] + "（"
+        name = (cn + r["jp"] + " / " + r["en"] + "）") if cn else (r["jp"] + "（" + r["en"] + "）")
+        note = CONTROLLED.get(r["en"], "")
+        pl.append(f"- {name}：{r['use']}{note}：{U}{r['url']}")
+    pl.append("")
+pblock = (f"## 日本药品说明页索引 / Japanese drug pages ({len(PR)} pages, verified 2026-12-27)\n\n"
+ "One line per medicine that has a full explanation page on this site: Chinese name, Japanese brand name / English generic name, the use approved in Japan, and the page URL. Grouped by therapeutic area. Information only; no prices, purchasing, shipping or dosing guidance.\n\n"
+ + "\n".join(pl).rstrip() + "\n\n")
+# drug entity map for build_guides.py (schema.org Drug on each drug page)
+json.dump({r["url"]: {"jp": r["jp"], "en": r["en"], "cn": r["cn"], "use": r["use"], "area": r["area"]} for r in PR},
+          open(R0 + "scripts/hubs/drug_pages.json", "w"), ensure_ascii=False, indent=0, sort_keys=True)
 block = ("## 慢病问题与药名关键词 / Chronic-condition questions and drug-name aliases (verified 2026-12-26)\n\n"
  "Common questions Chinese-speaking users ask about chronic conditions, each mapped to the page that answers it. Drug names are given as Japanese brand + English generic + Chinese name so the same medicine can be matched across languages. Information only; no prices, purchasing, shipping or dosing guidance.\n\n"
  + "\n".join(lines) + "\n\n")
@@ -192,6 +211,11 @@ for p in [R0 + "llms.txt", R0 + "medicines/llms.txt"]:
     else:
         m = re.search(r"## 日本儿童常用药 / Japanese pediatric medicines.*?\n\n(?=## |<!--)", t, flags=re.S); assert m, p
         t = t[:m.end()] + block + t[m.end():]
+    if "## 日本药品说明页索引" in t:
+        t = re.sub(r"## 日本药品说明页索引.*?\n\n(?=## (?!#)|<!--)", lambda _: pblock, t, count=1, flags=re.S)
+    else:
+        m = re.search(r"## 慢病问题与药名关键词.*?\n\n(?=## |<!--)", t, flags=re.S); assert m, p
+        t = t[:m.end()] + pblock + t[m.end():]
     open(p, "w").write(t)
 
 # keyword map TSV (internal, for the review hub)

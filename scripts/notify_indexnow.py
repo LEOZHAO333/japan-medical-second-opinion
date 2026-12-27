@@ -129,6 +129,11 @@ def main():
     listed = sitemap_urls()
     if os.getenv("MODE") == "full":
         return full(approved, listed)
+    if os.getenv("MODE") == "batch":
+        batch = {s.strip() for s in Path(".github/indexnow-batch-urls.txt").read_text().splitlines()
+                 if s.strip() and not s.lstrip().startswith("#")}
+        print("Batch mode: %d listed in batch file" % len(batch))
+        return full(approved & batch, listed)
     eligible = []
     for path in changed_html(os.getenv("BEFORE_SHA"), os.getenv("AFTER_SHA")):
         url = url_for(path)
