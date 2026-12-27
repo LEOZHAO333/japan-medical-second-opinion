@@ -112,6 +112,10 @@ def chronic(lang):
     crumb = [("/" if lang == "cn" else "/zh-hant/", T("首页")), (url, T("慢病问题导航"))]
     return url, shell(lang, url, alt, title, desc, crumb, body, ld)
 
+def L(lang, u):
+    """Traditional pages link to the /zh-hant/guide/NNN/ twin of a drug page (built by scripts/build_hant_twins.py)."""
+    return "/zh-hant" + u if lang == "ht" and re.fullmatch(r"/guide/\d{3}/", u or "") else u
+
 def names(lang):
     T = (lambda s: s) if lang == "cn" else tw
     url = "/medicines/drug-names/" if lang == "cn" else "/zh-hant/drug-names/"
@@ -126,9 +130,9 @@ def names(lang):
     for i, a in enumerate(areas):
         tr = ""
         for r in sorted((r for r in rows if r["area"] == a), key=lambda r: (not r["page"], r["en"].lower())):
-            name = f'<a href="{r["url"]}"><b>{e(r["jp"])}</b></a>' if r["page"] else f'<b>{e(r["jp"])}</b>'
+            name = f'<a href="{L(lang, r["url"])}"><b>{e(r["jp"])}</b></a>' if r["page"] else f'<b>{e(r["jp"])}</b>'
             cnh = e(T(r["cn"])) + ("" if lang == "ht" or r["cn"] == "—" else "<br><small>" + e(tw(r["cn"])) + "</small>")
-            det = f'<a href="{r["url"]}">{e(T("查看"))} →</a>' if r["page"] else f'<span class="soon">{e(T("整理中"))}</span>'
+            det = f'<a href="{L(lang, r["url"])}">{e(T("查看"))} →</a>' if r["page"] else f'<span class="soon">{e(T("整理中"))}</span>'
             tr += f'<tr id="{r["id"]}"><td>{name}</td><td>{e(r["en"])}</td><td>{cnh}</td><td>{e(T(r["use"]))}</td><td>{e(T(r["feat"]))}</td><td>{det}</td></tr>'
         secs += f'<h2 id="a{i}">{e(T(a))}</h2><div class="tbl"><table><thead><tr>' + "".join(f"<th>{c}</th>" for c in cols) + f'</tr></thead><tbody>{tr}</tbody></table></div>'
     lead = T("同一种药在日本、中国和欧美往往名字不同，中文译名也常常不统一。这张表按疾病领域整理日本常用、具有日本特色的药品，以及在日本已经批准的跨国药企热销药：日文商品名、英文通用名和中文名一一对照，并注明日本原研或日本全球首批等特点。带链接的药品已有详细说明页，其余正在陆续整理。汉方药的名称与津村编号见“日本医生最常开的50种汉方”。")
@@ -137,7 +141,7 @@ def names(lang):
             f'<p><small>{e(T("中文名仅为常见译名，以各国药监部门的正式名称为准。“—”表示尚无统一中文译名。“日本特色”一栏只写可以核实的原研企业或日本首批信息。注射剂、抗癌药和医院专用药须在医疗机构由医生使用。"))}</small></p></section>'
             f'<section class="panel"><h2>{e(T("对药品还有疑问？"))}</h2><p>{e(T("不同国家和地区的批准情况、处方规则和入境携带规定都不一样。想进一步了解某款药在日本的使用情况，可以添加微信 Japanyao111 或发邮件至 wenteng33333@gmail.com，简单说明所在国家或地区和医生的诊断。抗癌药和注射剂需要在医疗机构使用，如果正在考虑到日本治疗，可以先了解"))}<a href="/second-opinion/">{e(T("日本专家二次会诊"))}</a>{e(T("。本站只提供药品信息，不在线销售药品，也不标示价格。"))}</p></section>'
             f'<section class="panel"><h2>{e(T("相关导航"))}</h2><ul><li><a href="/chronic/">{e(T("慢病问题导航"))}</a></li><li><a href="/medicines/japan-specific/">{e(T("日本特色药一览"))}</a></li><li><a href="/medicines/japan-pediatric/">{e(T("日本儿童常用药30款"))}</a></li><li><a href="/kampo/080/">{e(T("日本医生最常开的50种汉方"))}</a></li><li><a href="/medicines/036/">{e(T("同一成分有多个商品名，怎么确认是不是同一种药？"))}</a></li></ul></section>')
-    items = [{"@type": "ListItem", "position": i + 1, "url": (U + r["url"]) if r["page"] else f'{U}{url}#{r["id"]}', "item": {"@type": "Drug", "name": r["jp"], "nonProprietaryName": r["en"], "alternateName": [x for x in dict.fromkeys([r["cn"], tw(r["cn"])]) if x and x != "—"], "url": (U + r["url"]) if r["page"] else f'{U}{url}#{r["id"]}'}} for i, r in enumerate(rows)]
+    items = [{"@type": "ListItem", "position": i + 1, "url": (U + L(lang, r["url"])) if r["page"] else f'{U}{url}#{r["id"]}', "item": {"@type": "Drug", "name": r["jp"], "nonProprietaryName": r["en"], "alternateName": [x for x in dict.fromkeys([r["cn"], tw(r["cn"])]) if x and x != "—"], "url": (U + L(lang, r["url"])) if r["page"] else f'{U}{url}#{r["id"]}'}} for i, r in enumerate(rows)]
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "description": desc, "url": U + url, "inLanguage": "zh-CN" if lang == "cn" else "zh-Hant", "datePublished": D, "dateModified": D, "mainEntity": {"@type": "ItemList", "numberOfItems": len(rows), "itemListElement": items}}]
     crumb = [("/" if lang == "cn" else "/zh-hant/", T("首页")), ("/medicines/" if lang == "cn" else "/zh-hant/japan-specific-medicines/", T("日本新药与新疗法") if lang == "cn" else "日本特色藥"), (url, T("日本药品名称对照表"))]
     return url, shell(lang, url, alt, title, desc, crumb, body, ld), len(rows)
@@ -157,7 +161,7 @@ def home_block(lang):
     lis = ""
     for r in all_rows():
         cn, jp, en, use = r["cn"], r["jp"], r["en"], r["use"]
-        u = r["url"] if r["page"] else P[0] + "#" + r["id"]
+        u = L(lang, r["url"]) if r["page"] else P[0] + "#" + r["id"]
         k = " ".join(dict.fromkeys([jp, en, cn, tw(cn), use, tw(use)])).lower()
         sub = en + ("" if cn == "—" else " · " + T(cn))
         lis += (f'<li data-k="{e(k)}"><a href="{u}" data-jmai-track="home_drug" data-jmai-id="home_drug_{re.sub(r"[^A-Za-z0-9]+", "_", u).strip("_")}" data-jmai-position="home">'
