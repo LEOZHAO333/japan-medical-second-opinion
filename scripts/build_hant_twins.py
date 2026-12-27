@@ -18,6 +18,7 @@ Pages marked noindex are not twinned.
 import pathlib, re, sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import json  # noqa: E402
 import pillar_links  # noqa: E402
 from build_pillars import hant, sync_sitemap, marker_sync, SITE  # noqa: E402  (hant = scripts/hant_tw.py)
 
@@ -42,11 +43,20 @@ def pages():
     for d in sorted((ROOT / "second-opinion" / "topics").iterdir()):
         if d.is_dir() and indexable(f"second-opinion/topics/{d.name}/index.html"):
             out.append((f"/second-opinion/topics/{d.name}/", f"/zh-hant/second-opinion-topics/{d.name}/", "sitemap.xml"))
+    # 药品说明页（Leo 2026-12-27：繁体版药品页）。名单来自 scripts/hubs/build_chronic.py 生成的 drug_pages.json
+    dp = ROOT / "scripts/hubs/drug_pages.json"
+    if dp.exists():
+        for u in sorted(json.loads(dp.read_text(encoding="utf-8"))):
+            if re.fullmatch(r"/guide/\d{3}/", u) and indexable(u.strip("/") + "/index.html"):
+                out.append((u, "/zh-hant" + u, "sitemap.xml"))
     return out
 
 
 # twins made by other generators
-BASE_TWIN = {"/": "/zh-hant/", "/bnct/guide/": "/zh-hant/bnct-guide/", "/second-opinion/guide/": "/zh-hant/second-opinion-guide/",
+BASE_TWIN = {"/medicines/drug-names/": "/zh-hant/drug-names/", "/chronic/": "/zh-hant/chronic/",
+             "/medicines/japan-specific/": "/zh-hant/japan-specific-medicines/", "/medicines/japan-pediatric/": "/zh-hant/japan-pediatric-medicines/",
+             "/global/": "/zh-hant/global/",
+             "/": "/zh-hant/", "/bnct/guide/": "/zh-hant/bnct-guide/", "/second-opinion/guide/": "/zh-hant/second-opinion-guide/",
              "/kampo/guide/": "/zh-hant/kampo-guide/", "/ips/guide/": "/zh-hant/ips-guide/", "/bnct/qa/": "/zh-hant/bnct-qa/",
              "/checkup/qa/": "/zh-hant/checkup-qa/", "/ips/qa/": "/zh-hant/ips-qa/", "/kampo/": "/kampo/zh-tw/"}
 
@@ -61,11 +71,21 @@ CONSULT_TW = [("添加微信 ", "加微信 "), ("或發郵件至 ", "或寄電�
               ("發郵件諮詢 →", "寄電子郵件詢問 →"), ("查看微信諮詢方式 →", "查看微信詢問方式 →")]
 
 
+DRUG_TW = [("獲批", "核准"), ("批准", "核准"), ("原研藥", "原廠藥"), ("原研", "原廠研發"), ("通用名", "學名"),
+           ("特應性皮炎", "異位性皮膚炎"), ("哮喘", "氣喘"), ("甘油三酯", "三酸甘油酯"), ("胃食管反流", "胃食道逆流"),
+           ("溼疹", "濕疹"), ("風溼", "風濕"), ("保溼", "保濕"), ("降糖藥", "降血糖藥"), ("非激素", "非類固醇"),
+           ("片劑", "錠劑"), ("滴眼液", "眼藥水"), ("質子泵抑制劑", "氫離子幫浦阻斷劑"), ("他汀類", "史他汀類"), ("血糖儀", "血糖機"), ("網上", "網路上"),
+           ("鈣通道阻滯劑", "鈣離子通道阻斷劑"), ("阻滯劑", "阻斷劑")]
+
+
 def convert(src, s, t, twin):
     h = hant(src)
     # 用药咨询模块（scripts/drug_consult_module.py）的台湾用语；只替换该模块的固定句子
     for a, b in CONSULT_TW:
         h = h.replace(a, b)
+    if t.startswith("/zh-hant/guide/"):  # 药品说明页：台湾药品用语（与药名对照表繁体版一致）
+        for a_, b_ in DRUG_TW:
+            h = h.replace(a_, b_)
     h = re.sub(r'<html lang="[^"]*"', '<html lang="zh-Hant"', h, count=1)
     h = h.replace(f'<link rel="canonical" href="{SITE}{s}">', f'<link rel="canonical" href="{SITE}{t}">')
     h = h.replace(f'content="{SITE}{s}"', f'content="{SITE}{t}"')  # og:url
@@ -108,12 +128,13 @@ def main():
         bad = [w for w in ("程式", "釋出", "區域性", "影象", "型別", "專案", "稽核") if w in out]
         assert not bad, (t, bad)
         edits[t.strip("/") + "/index.html"] = out
-        edit(sm, lambda x, t=t: sync_sitemap(x, t, LASTMOD))
+        edit(sm, lambda x, t=t: sync_sitemap(x, t, "2026-12-27" if t.startswith("/zh-hant/guide/") else LASTMOD))
         if t.startswith("/kampo/zh-tw/"):
             kampo_items.append((t, title_of(out)))
 
     n_kampo = len(kampo_items)
     n_so = sum(1 for _, t, _ in plist if t.startswith("/zh-hant/second-opinion-topics/") and t.count("/") == 4)
+    n_drug = sum(1 for _, t, _ in plist if t.startswith("/zh-hant/guide/"))
     # list on the hand-written /kampo/zh-tw/ hub
     klist = ('<section><h2>日本漢方文章（繁體版，共' + str(n_kampo) + '篇）</h2><ul>'
              + "".join(f'<li><a href="{t}">{n}</a></li>' for t, n in kampo_items) + "</ul></section>")
@@ -127,7 +148,8 @@ def main():
               f'<li><a href="/zh-hant/second-opinion/">日本專家第二意見</a></li>'
               f'<li><a href="/zh-hant/second-opinion-topics/">第二意見專題文章（{n_so}篇）</a></li>'
               f'<li><a href="/kampo/zh-tw/">日本漢方知識庫（{n_kampo}篇文章）</a></li>'
-              f'<li><a href="/zh-hant/kampo-qa/">日本漢方100問</a></li></ul></div></section>')
+              f'<li><a href="/zh-hant/kampo-qa/">日本漢方100問</a></li>'
+              f'<li><a href="/zh-hant/drug-names/">日本藥品說明（{n_drug}篇）</a></li></ul></div></section>')
 
     def zh_anchor(x, full):
         i = x.find("<footer")
@@ -137,7 +159,8 @@ def main():
             f"- 日本專家第二意見：{SITE}/zh-hant/second-opinion/（简体：{SITE}/second-opinion/）\n"
             f"- 第二意見專題文章（{n_so}篇）：{SITE}/zh-hant/second-opinion-topics/（简体：{SITE}/second-opinion/topics/）\n"
             f"- 日本漢方文章（{n_kampo}篇，/kampo/zh-tw/NNN/ 對應 /kampo/NNN/）：{SITE}/kampo/zh-tw/\n"
-            f"- 日本漢方100問：{SITE}/zh-hant/kampo-qa/（简体：{SITE}/kampo/qa/）\n")
+            f"- 日本漢方100問：{SITE}/zh-hant/kampo-qa/（简体：{SITE}/kampo/qa/）\n"
+            f"- 日本藥品說明頁（{n_drug}篇，/zh-hant/guide/NNN/ 對應 /guide/NNN/）：索引 {SITE}/zh-hant/drug-names/\n")
     edit("llms.txt", lambda x: marker_sync(x, "hant-twins", llms, lambda tt, full: tt.rstrip("\n") + "\n\n" + full + "\n"))
 
     for rel, new in edits.items():
@@ -151,9 +174,9 @@ def main():
     if check:
         if stale:
             sys.exit(f"Out of date ({len(stale)}): " + ", ".join(stale[:8]) + " … run python3 scripts/build_hant_twins.py")
-        print(f"PASS: Traditional twins up to date — Kampo {n_kampo}, second-opinion topics {n_so}, + 3 hubs")
+        print(f"PASS: Traditional twins up to date — Kampo {n_kampo}, second-opinion topics {n_so}, drug pages {n_drug}, + 3 hubs")
     else:
-        print(f"Built Traditional twins — Kampo {n_kampo}, second-opinion topics {n_so}, + 3 hubs; files written: "
+        print(f"Built Traditional twins — Kampo {n_kampo}, second-opinion topics {n_so}, drug pages {n_drug}, + 3 hubs; files written: "
               f"{sum(1 for r in edits)}")
 
 
