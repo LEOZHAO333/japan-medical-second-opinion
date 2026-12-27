@@ -381,9 +381,133 @@
     if (a) a.trackOnce("landing_view", {}, "numbered_article_view");
   }
 
+
+  /* 2026-12-27 Leo：全站微信号、邮箱加粗，点击弹出二维码／邮箱窗口。
+     二维码图片放在 /assets/wechat-qr.png；图片不存在时只显示微信号和复制按钮。 */
+  const EMAIL = "wenteng33333@gmail.com";
+  const QR = "/assets/wechat-qr.png";
+  const C = LANG.indexOf("en") === 0 ? {
+    wtitle: "Contact us on WeChat", wtip: "Scan the QR code with WeChat (on a phone, long-press it or save it), or search for the WeChat ID below.", wnoqr: "In WeChat, tap Add Contacts and search for this ID.", copyId: "Copy WeChat ID",
+    etitle: "Contact us by email", etip: "Briefly describe your country or region and your question. We usually reply within 1–2 working days.", copyMail: "Copy email address", openMail: "Open email app", copiedMail: "✓ Email copied", close: "Close"
+  } : LANG.indexOf("zh-hant") === 0 ? {
+    wtitle: "加微信詢問", wtip: "用微信掃描 QR Code（手機上可長按圖片辨識），或搜尋下方微信號加好友。", wnoqr: "打開微信 →「新增朋友」→ 搜尋下方微信號。", copyId: "複製微信號",
+    etitle: "寄電子郵件詢問", etip: "請簡單說明所在國家或地區，以及想了解的問題。", copyMail: "複製電子郵件", openMail: "開啟郵件 App", copiedMail: "✓ 已複製", close: "關閉"
+  } : {
+    wtitle: "添加微信咨询", wtip: "用微信扫描二维码（手机上可长按图片识别），或搜索下方微信号添加好友。", wnoqr: "打开微信 →“添加朋友” → 搜索下方微信号。", copyId: "复制微信号",
+    etitle: "发邮件咨询", etip: "请简单说明所在国家或地区，以及想了解的问题。", copyMail: "复制邮箱", openMail: "打开邮件应用", copiedMail: "✓ 已复制", close: "关闭"
+  };
+
+  function contactStyles() {
+    if (document.getElementById("jmaiChipCss")) return;
+    const s = document.createElement("style");
+    s.id = "jmaiChipCss";
+    s.textContent = ".jmaiChip{display:inline;font:inherit;font-weight:800;color:#0b5c4a;background:#e9f6f1;border:1px solid #b9e2d3;border-radius:6px;padding:0 6px;margin:0 2px;cursor:pointer;line-height:inherit;word-break:break-all;text-decoration:none}" +
+      ".jmaiChip:hover,.jmaiChip:focus{background:#d5efe5;outline:none}" +
+      "#jmaiContactModal{position:fixed;inset:0;z-index:10003;background:rgba(16,35,63,.48);display:flex;align-items:center;justify-content:center;padding:16px}" +
+      "#jmaiContactModal .box{width:min(92vw,360px);background:#fff;color:#10233f;border-radius:18px;padding:22px 20px 18px;box-shadow:0 18px 48px rgba(16,35,63,.3);text-align:center;font-size:15px;line-height:1.6}" +
+      "#jmaiContactModal h3{margin:0 0 6px;font-size:18px}#jmaiContactModal p{margin:0 0 12px;color:#4a5d74;font-size:14px}" +
+      "#jmaiContactModal img{width:220px;height:220px;max-width:100%;object-fit:contain;border:1px solid #e3ebf3;border-radius:12px;margin:4px auto 10px;display:block}" +
+      "#jmaiContactModal .val{font-size:20px;font-weight:800;letter-spacing:.5px;margin:4px 0 14px;word-break:break-all}" +
+      "#jmaiContactModal .row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}" +
+      "#jmaiContactModal .row a,#jmaiContactModal .row button{flex:1 1 140px;padding:10px 12px;border-radius:10px;border:1px solid #0b5c4a;background:#0b5c4a;color:#fff;font:inherit;font-weight:700;cursor:pointer;text-decoration:none}" +
+      "#jmaiContactModal .row .ghost{background:#fff;color:#0b5c4a}#jmaiContactModal .x{margin-top:10px;background:none;border:0;color:#6a7c90;font:inherit;cursor:pointer}";
+    document.head.appendChild(s);
+  }
+
+  function closeContactModal() { const m = document.getElementById("jmaiContactModal"); if (m) m.remove(); }
+
+  function openContactModal(kind) {
+    closeContactModal();
+    const m = document.createElement("div");
+    m.id = "jmaiContactModal";
+    m.setAttribute("role", "dialog"); m.setAttribute("aria-modal", "true");
+    const box = document.createElement("div"); box.className = "box";
+    const h = document.createElement("h3"); const tip = document.createElement("p");
+    const val = document.createElement("div"); val.className = "val";
+    const row = document.createElement("div"); row.className = "row";
+    if (kind === "wechat") {
+      h.textContent = C.wtitle; tip.textContent = C.wtip; val.textContent = "Japanyao111";
+      const img = document.createElement("img"); img.alt = "WeChat QR code Japanyao111"; img.src = QR;
+      img.onerror = function () { img.remove(); tip.textContent = C.wnoqr; };
+      const b = document.createElement("button"); b.type = "button"; b.textContent = C.copyId;
+      b.addEventListener("click", function () { copyWechat(b); });
+      row.appendChild(b);
+      box.append(h, tip, img, val, row);
+    } else {
+      h.textContent = C.etitle; tip.textContent = C.etip; val.textContent = EMAIL;
+      const b = document.createElement("button"); b.type = "button"; b.textContent = C.copyMail;
+      b.addEventListener("click", async function () {
+        let ok = false;
+        try { await navigator.clipboard.writeText(EMAIL); ok = true; } catch (_) {}
+        if (ok) { const o = b.textContent; b.textContent = C.copiedMail; setTimeout(function () { b.textContent = o; }, 1800); }
+      });
+      const a = document.createElement("a"); a.href = "mailto:" + EMAIL; a.className = "ghost"; a.textContent = C.openMail;
+      a.addEventListener("click", function () { const t = contactAnalytics(); if (t) t.track("email_click"); });
+      row.append(b, a);
+      box.append(h, tip, val, row);
+    }
+    const x = document.createElement("button"); x.type = "button"; x.className = "x"; x.textContent = C.close;
+    x.addEventListener("click", closeContactModal);
+    box.appendChild(x); m.appendChild(box);
+    m.addEventListener("click", function (ev) { if (ev.target === m) closeContactModal(); });
+    document.addEventListener("keydown", function esc(ev) { if (ev.key === "Escape") { closeContactModal(); document.removeEventListener("keydown", esc); } });
+    document.body.appendChild(m);
+  }
+
+  function makeChip(kind, text) {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "jmaiChip"; b.dataset.kind = kind; b.textContent = text;
+    b.setAttribute("aria-haspopup", "dialog");
+    return b;
+  }
+
+  function patchContactChips() {
+    contactStyles();
+    const RE = /(Japanyao111|wenteng33333@gmail\.com)/i;
+    const SKIP = /^(SCRIPT|STYLE|NOSCRIPT|TEXTAREA|INPUT|BUTTON|SELECT|OPTION|CODE|PRE|TITLE|HEAD)$/;
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+      acceptNode: function (n) {
+        if (!RE.test(n.nodeValue)) return NodeFilter.FILTER_REJECT;
+        for (let el = n.parentElement; el; el = el.parentElement) {
+          if (SKIP.test(el.tagName) || el.id === "jmaiContactModal" || el.id === "jmaiToast" || el.id === "jmaiCodeAsk") return NodeFilter.FILTER_REJECT;
+        }
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    const nodes = []; while (walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(function (n) {
+      const link = n.parentElement.closest("a");
+      if (link) { // 文字在链接里：加粗链接本身，点击改为弹窗
+        link.classList.add("jmaiChip");
+        link.dataset.kind = /@/.test(n.nodeValue.match(RE)[0]) ? "email" : "wechat";
+        return;
+      }
+      const frag = document.createDocumentFragment();
+      n.nodeValue.split(RE).forEach(function (part) {
+        if (!part) return;
+        if (/^japanyao111$/i.test(part)) frag.appendChild(makeChip("wechat", part));
+        else if (/^wenteng33333@gmail\.com$/i.test(part)) frag.appendChild(makeChip("email", part));
+        else frag.appendChild(document.createTextNode(part));
+      });
+      n.parentNode.replaceChild(frag, n);
+    });
+    // 其余 mailto 链接（如“发邮件咨询 →”）也弹出邮箱窗口
+    document.querySelectorAll('a[href^="mailto:' + EMAIL + '"]').forEach(function (a) { a.dataset.kind = "email"; });
+    // “查看微信咨询方式 →”等微信入口链接也直接弹出二维码窗口
+    document.querySelectorAll('a[data-jmai-id$="_wechat"]').forEach(function (a) { a.dataset.kind = "wechat"; });
+    document.addEventListener("click", function (ev) {
+      const el = ev.target.closest && ev.target.closest('.jmaiChip,a[data-kind]');
+      if (!el || el.closest("#jmaiContactModal")) return;
+      ev.preventDefault();
+      if (el.dataset.kind === "wechat") { const t = contactAnalytics(); if (t) t.track("wechat_click", { source_code: "popup", code_from_url: false }); }
+      openContactModal(el.dataset.kind === "wechat" ? "wechat" : "email");
+    });
+  }
+
   function init() {
     patchBranding();
     patchContacts();
+    try { patchContactChips(); } catch (_) { /* never block analytics or other patches */ }
     bindAttributionEvents();
     trackPublicArticleView();
   }
