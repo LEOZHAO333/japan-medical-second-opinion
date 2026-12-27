@@ -95,11 +95,12 @@ Common questions Chinese-speaking users ask about chronic conditions, each mappe
 - 更年期与女性健康 / Menopause: 更年期眩晕、心慌，当归芍药散、加味逍遥散能换着吃吗？ → https://www.japanmedai.com/kampo/053/；日本医生最常开的50种汉方有哪些？ → https://www.japanmedai.com/kampo/080/
 - 儿童慢性病（哮喘、过敏、近视） / Children: 孩子哮喘、过敏性鼻炎常开的オノン是什么药？ → https://www.japanmedai.com/guide/080/；孩子夜里咳喘的贴剂是什么药？ → https://www.japanmedai.com/guide/078/；日本儿科常用的30款儿童药有哪些？ → https://www.japanmedai.com/medicines/japan-pediatric/
 
-## 日本药品说明页索引 / Japanese drug pages (310 pages, verified 2026-12-27)
+## 日本药品说明页索引 / Japanese drug pages (359 pages, verified 2026-12-27)
 
 One line per medicine that has a full explanation page on this site: Chinese name, Japanese brand name / English generic name, the use approved in Japan, and the page URL. Grouped by therapeutic area. Information only; no prices, purchasing, shipping or dosing guidance.
 
 ### 高血压与心脑血管
+- 阿哌沙班（エリキュース / Apixaban）：非瓣膜性房颤卒中预防、静脉血栓栓塞症治疗及复发抑制：https://www.japanmedai.com/guide/347/
 - 阿折地平（カルブロック / Azelnidipine）：高血压：https://www.japanmedai.com/guide/210/
 - 阿齐沙坦（アジルバ / Azilsartan）：高血压（含2岁以上儿童）：https://www.japanmedai.com/guide/207/
 - 贝尼地平（コニール / Benidipine hydrochloride）：高血压、肾实质性高血压、心绞痛：https://www.japanmedai.com/guide/212/
@@ -109,11 +110,15 @@ One line per medicine that has a full explanation page on this site: Chinese nam
 - 西洛他唑（プレタール / Cilostazol）：慢性动脉闭塞症缺血症状、非心源性脑梗死复发预防：https://www.japanmedai.com/guide/218/
 - 依度沙班（リクシアナ / Edoxaban）：房颤卒中预防、静脉血栓栓塞治疗与预防、慢性血栓栓塞性肺动脉高压：https://www.japanmedai.com/guide/215/
 - 艾沙利酮（ミネブロ / Esaxerenone）：高血压：https://www.japanmedai.com/guide/209/
+- 依洛尤单抗（レパーサ / Evolocumab）：家族性高胆固醇血症、高胆固醇血症（限心血管高风险且他汀不足或不适合）：https://www.japanmedai.com/guide/350/
+- 英克司兰（レクビオ / Inclisiran）：家族性高胆固醇血症、高胆固醇血症（限心血管高风险且他汀不足或不适合）：https://www.japanmedai.com/guide/351/
 - 利马前列素（オパルモン / Limaprost alfadex）：血栓闭塞性脉管炎、腰椎管狭窄症：https://www.japanmedai.com/guide/219/
 - 尼可地尔（シグマート / Nicorandil）：心绞痛（注射剂：不安定心绞痛、急性心力衰竭）：https://www.japanmedai.com/guide/213/
 - 奥美沙坦酯（オルメテック / Olmesartan medoxomil）：高血压：https://www.japanmedai.com/guide/208/
 - 吡西卡尼（サンリズム / Pilsicainide hydrochloride）：其他抗心律失常药无效时的快速性心律失常：https://www.japanmedai.com/guide/214/
 - 普拉格雷（エフィエント / Prasugrel）：PCI相关缺血性心脏病、脑梗死复发预防：https://www.japanmedai.com/guide/216/
+- 利伐沙班（イグザレルト / Rivaroxaban）：房颤卒中预防、静脉血栓栓塞症、下肢血运重建术后外周动脉疾病、儿童Fontan术后：https://www.japanmedai.com/guide/348/
+- 沙库巴曲缬沙坦（エンレスト / Sacubitril / valsartan）：慢性心衰（含儿童）、高血压症：https://www.japanmedai.com/guide/349/
 - 沙格雷酯（アンプラーグ / Sarpogrelate hydrochloride）：慢性动脉闭塞症引起的溃疡、疼痛和冷感：https://www.japanmedai.com/guide/221/
 - 托伐普坦（サムスカ / Tolvaptan）：心衰与肝硬化体液潴留、多囊肾、SIADH低钠血症：https://www.japanmedai.com/guide/217/
 
@@ -121,6 +126,9 @@ One line per medicine that has a full explanation page on this site: Chinese nam
 - 阿格列汀（ネシーナ / Alogliptin benzoate）：2型糖尿病：https://www.japanmedai.com/guide/223/
 - 阿那格列汀（スイニー / Anagliptin）：2型糖尿病：https://www.japanmedai.com/guide/225/
 - 卡格列净（カナグル / Canagliflozin）：2型糖尿病、合并2型糖尿病的慢性肾病：https://www.japanmedai.com/guide/228/
+- 达格列净（フォシーガ / Dapagliflozin）：2型糖尿病、1型糖尿病、慢性心衰、慢性肾病：https://www.japanmedai.com/guide/353/
+- 度拉糖肽（トルリシティ / Dulaglutide）：2型糖尿病（每周一次皮下注射）：https://www.japanmedai.com/guide/357/
+- 恩格列净（ジャディアンス / Empagliflozin）：2型糖尿病、慢性心衰、慢性肾病：https://www.japanmedai.com/guide/352/
 - 依帕司他（キネダック / Epalrestat）：糖尿病周围神经病变：https://www.japanmedai.com/guide/069/
 - 伊美格列汀（ツイミーグ / Imeglimin hydrochloride）：2型糖尿病：https://www.japanmedai.com/guide/070/
 - 伊格列净（スーグラ / Ipragliflozin）：2型糖尿病、1型糖尿病（与胰岛素联用）：https://www.japanmedai.com/guide/227/
@@ -128,6 +136,9 @@ One line per medicine that has a full explanation page on this site: Chinese nam
 - 米格列奈（グルファスト / Mitiglinide）：2型糖尿病：https://www.japanmedai.com/guide/232/
 - 那格列奈（ファスティック / Nateglinide）：餐后高血糖：https://www.japanmedai.com/guide/233/
 - 吡格列酮（アクトス / Pioglitazone）：2型糖尿病（推测存在胰岛素抵抗者）：https://www.japanmedai.com/guide/230/
+- 司美格鲁肽（オゼンピック / Semaglutide）：2型糖尿病（每周一次皮下注射）：https://www.japanmedai.com/guide/354/
+- 司美格鲁肽（减重适应证）（ウゴービ / Semaglutide (obesity)）：肥胖症（须符合日本规定条件）、不伴肝硬化的MASH（限中重度纤维化）：https://www.japanmedai.com/guide/356/
+- 司美格鲁肽口服片（リベルサス / Semaglutide (oral)）：2型糖尿病（每天一次空腹口服）：https://www.japanmedai.com/guide/355/
 - 替格列汀（テネリア / Teneligliptin）：2型糖尿病：https://www.japanmedai.com/guide/224/
 - 替尔泊肽（マンジャロ／ゼップバウンド / Tirzepatide）：2型糖尿病／肥胖症：https://www.japanmedai.com/medicines/054/
 - 托格列净（デベルザ / Tofogliflozin）：2型糖尿病：https://www.japanmedai.com/guide/229/
@@ -166,11 +177,13 @@ One line per medicine that has a full explanation page on this site: Chinese nam
 - 雷贝拉唑（パリエット / Rabeprazole sodium）：胃十二指肠溃疡、反流性食管炎、幽门螺杆菌除菌辅助：https://www.japanmedai.com/guide/243/
 - 雷莫司琼（イリボー / Ramosetron hydrochloride）：腹泻型肠易激综合征：https://www.japanmedai.com/guide/254/
 - 瑞巴派特（ムコスタ / Rebamipide）：胃溃疡、急慢性胃炎：https://www.japanmedai.com/guide/246/
+- 利生奇珠单抗（スキリージ / Risankizumab）：银屑病（含脓疱型、红皮病型）、银屑病关节炎、掌跖脓疱病、克罗恩病、溃疡性结肠炎：https://www.japanmedai.com/guide/362/
 - 薁磺酸钠·L-谷氨酰胺（マーズレンS / Sodium gualenate hydrate / L-glutamine）：胃溃疡、十二指肠溃疡、胃炎的症状改善：https://www.japanmedai.com/guide/251/
 - 硫糖铝（アルサルミン / Sucralfate）：胃溃疡、十二指肠溃疡、胃炎：https://www.japanmedai.com/guide/248/
 - 丙酚替诺福韦（ベムリディ / Tenofovir alafenamide fumarate）：慢性乙型肝炎：https://www.japanmedai.com/guide/177/
 - 替普瑞酮（セルベックス / Teprenone）：胃溃疡、胃炎：https://www.japanmedai.com/guide/247/
 - 熊去氧胆酸（ウルソ / Ursodeoxycholic acid）：利胆、慢性肝病肝功能改善、胆固醇结石溶解、原发性胆汁性胆管炎、C型慢性肝病：https://www.japanmedai.com/guide/257/
+- 乌司奴单抗（ステラーラ / Ustekinumab）：银屑病、银屑病关节炎、克罗恩病、溃疡性结肠炎：https://www.japanmedai.com/guide/361/
 - 伏诺拉生三联包装（ボノサップパック / Vonoprazan / amoxicillin / clarithromycin）：幽门螺杆菌一次除菌：https://www.japanmedai.com/guide/241/
 - 伏诺拉生（タケキャブ / Vonoprazan fumarate）：反流性食管炎、胃十二指肠溃疡、幽门螺杆菌除菌辅助：https://www.japanmedai.com/guide/240/
 
@@ -178,6 +191,7 @@ One line per medicine that has a full explanation page on this site: Chinese nam
 - 比沙洛姆（キックリン / Bixalomer）：慢性肾病患者高磷血症（含未透析）：https://www.japanmedai.com/guide/265/
 - 恩那司他（エナロイ / Enarodustat）：肾性贫血：https://www.japanmedai.com/guide/262/
 - 依伏卡塞（オルケディア / Evocalcet）：透析患者继发性甲状旁腺功能亢进、甲状旁腺癌等所致高钙血症：https://www.japanmedai.com/guide/264/
+- 非奈利酮（ケレンディア / Finerenone）：2型糖尿病合并慢性肾病、慢性心力衰竭：https://www.japanmedai.com/guide/358/
 - 枸橼酸钾钠（ウラリット / Potassium citrate / sodium citrate）：痛风及高尿酸血症的酸性尿改善、酸中毒改善：https://www.japanmedai.com/guide/266/
 - 球形吸附炭（クレメジン / Spherical adsorptive carbon (AST-120)）：慢性肾衰竭尿毒症症状改善与延缓透析导入：https://www.japanmedai.com/guide/263/
 
@@ -196,34 +210,45 @@ One line per medicine that has a full explanation page on this site: Chinese nam
 - 维贝格龙（ベオーバ / Vibegron）：膀胱过度活动症：https://www.japanmedai.com/guide/271/
 
 ### 呼吸与过敏
+- 本瑞利珠单抗（ファセンラ / Benralizumab）：难治性哮喘、嗜酸性肉芽肿性多血管炎、嗜酸性粒细胞增多综合征：https://www.japanmedai.com/guide/371/
 - 贝他斯汀（タリオン / Bepotastine besilate）：过敏性鼻炎、荨麻疹、皮肤病瘙痒（含7岁以上儿童）：https://www.japanmedai.com/guide/277/
 - 福多司坦（クリアナール / Fudosteine）：慢性呼吸系统疾病（慢性支气管炎、支气管扩张症等）的祛痰：https://www.japanmedai.com/guide/282/
+- 美泊利珠单抗（ヌーカラ / Mepolizumab）：难治性哮喘、嗜酸性肉芽肿性多血管炎、伴鼻息肉的慢性鼻窦炎：https://www.japanmedai.com/guide/370/
 - 尼达尼布（オフェブ / Nintedanib ethanesulfonate）：特发性肺纤维化、系统性硬化症相关间质性肺疾病、进行性肺纤维化：https://www.japanmedai.com/guide/176/
+- 奥马珠单抗（ゾレア / Omalizumab）：难治性哮喘、特发性慢性荨麻疹、重症季节性过敏性鼻炎：https://www.japanmedai.com/guide/369/
 - 奥扎格雷（ドメナン / Ozagrel hydrochloride hydrate）：支气管哮喘（小儿禁用）：https://www.japanmedai.com/guide/280/
 - 吡非尼酮（ピレスパ / Pirfenidone）：特发性肺纤维化：https://www.japanmedai.com/guide/283/
 - 塞曲司特（ブロニカ / Seratrodast）：支气管哮喘：https://www.japanmedai.com/guide/281/
 - 甲磺司特（アイピーディ / Suplatast tosilate）：支气管哮喘、特应性皮炎、过敏性鼻炎：https://www.japanmedai.com/guide/278/
+- 特泽利尤单抗（テゼスパイア / Tezepelumab）：重症或难治性哮喘、伴鼻息肉的慢性鼻窦炎：https://www.japanmedai.com/guide/372/
 - 曲尼司特（リザベン / Tranilast）：支气管哮喘、过敏性鼻炎、特应性皮炎、瘢痕疙瘩和增生性瘢痕：https://www.japanmedai.com/guide/279/
 
 ### 皮肤
+- 比奇珠单抗（ビンゼレックス / Bimekizumab）：银屑病（含脓疱型、红皮病型）、银屑病关节炎、中轴型脊柱关节炎、化脓性汗腺炎：https://www.japanmedai.com/guide/365/
 - 布替萘芬（メンタックス / Butenafine hydrochloride）：足癣、股癣、体癣、花斑癣：https://www.japanmedai.com/guide/287/
 - 德戈替尼（コレクチム軟膏0.5%・0.25% / Delgocitinib）：特应性皮炎（成人和儿童）：https://www.japanmedai.com/guide/073/
+- 氘可来昔替尼（ソーティクツ / Deucravacitinib）：银屑病（含脓疱型、红皮病型）、银屑病关节炎（口服TYK2抑制剂）：https://www.japanmedai.com/guide/366/
 - 度普利尤单抗（デュピクセント / Dupilumab）：特应性皮炎、哮喘、结节性痒疹、慢性荨麻疹、COPD等：https://www.japanmedai.com/guide/174/
 - 艾氟康唑（クレナフィン / Efinaconazole）：甲癣（外用）：https://www.japanmedai.com/guide/288/
 - 福司拉夫康唑（ネイリン / Fosravuconazole L-lysine ethanolate）：甲癣（口服）：https://www.japanmedai.com/guide/289/
+- 依奇珠单抗（トルツ / Ixekizumab）：银屑病（含脓疱型、红皮病型）、银屑病关节炎、强直性脊柱炎、nr-axSpA：https://www.japanmedai.com/guide/364/
 - 拉诺康唑（アスタット / Lanoconazole）：白癣、念珠菌病（含甲沟炎）、花斑癣：https://www.japanmedai.com/guide/286/
+- 来瑞奇珠单抗（イブグリース / Lebrikizumab）：既有治疗效果不足的特应性皮炎：https://www.japanmedai.com/guide/367/
 - 卢立康唑（ルリコン / Luliconazole）：白癣（足癣、体癣、股癣）、念珠菌病、花斑癣：https://www.japanmedai.com/guide/285/
 - 马沙骨化醇（オキサロール軟膏 / Maxacalcitol）：寻常性银屑病、鱼鳞病类、掌跖角化症、掌跖脓疱病：https://www.japanmedai.com/guide/290/
 - 那氟沙星（アクアチム / Nadifloxacin）：皮肤细菌感染、伴化脓性炎症的痤疮：https://www.japanmedai.com/guide/291/
 - 纳呋拉啡（レミッチ / Nalfurafine hydrochloride）：透析患者、慢性肝病患者的难治性瘙痒（中国按第二类精神药品管理）：https://www.japanmedai.com/guide/063/
 - 奈莫利珠单抗（ミチーガ / Nemolizumab）：特应性皮炎的瘙痒、结节性痒疹：https://www.japanmedai.com/guide/175/
 - Rhapsido（Remibrutinib）：慢性自发性荨麻疹：https://www.japanmedai.com/medicines/053/
+- 司库奇尤单抗（コセンティクス / Secukinumab）：银屑病（含脓疱型）、银屑病关节炎、强直性脊柱炎、nr-axSpA：https://www.japanmedai.com/guide/363/
 - エクロックゲル（Sofpironium bromide）：原发性腋窝多汗症：https://www.japanmedai.com/guide/294/
 - 本维莫德（ブイタマークリーム / Tapinarof）：特应性皮炎、寻常性银屑病：https://www.japanmedai.com/guide/284/
 - 曲弗明（フィブラストスプレー / Trafermin）：压疮、皮肤溃疡（烧伤溃疡、小腿溃疡）：https://www.japanmedai.com/guide/293/
+- アドトラーザ（Tralokinumab）：既有治疗效果不足的特应性皮炎（成人）：https://www.japanmedai.com/guide/368/
 - 氨甲环酸（トランサミン / Tranexamic acid）：纤溶亢进相关出血；湿疹、荨麻疹等的红斑瘙痒；咽喉炎、口腔炎：https://www.japanmedai.com/guide/292/
 
 ### 眼科
+- 阿柏西普（アイリーア / Aflibercept）：湿性老年黄斑变性、糖尿病黄斑水肿、视网膜静脉阻塞、近视脉络膜新生血管、新生血管性青光眼、早产儿视网膜病变（眼内注射）：https://www.japanmedai.com/guide/374/
 - 低浓度阿托品（リジュセアミニ点眼液0.025% / Atropine sulfate hydrate）：延缓儿童近视进展：https://www.japanmedai.com/guide/059/
 - 布那唑嗪滴眼液（デタントール点眼液 / Bunazosin hydrochloride）：其他青光眼药效果不足时的青光眼、高眼压症：https://www.japanmedai.com/guide/300/
 - 卡替洛尔滴眼液（ミケラン点眼液 / Carteolol hydrochloride）：青光眼、高眼压症：https://www.japanmedai.com/guide/299/
@@ -231,6 +256,7 @@ One line per medicine that has a full explanation page on this site: Chinese nam
 - 氰钴胺滴眼液（サンコバ点眼液 / Cyanocobalamin ophthalmic）：调节性眼疲劳：https://www.japanmedai.com/guide/307/
 - 地夸磷索（ジクアス点眼液3% / Diquafosol sodium）：干眼症：https://www.japanmedai.com/guide/065/
 - 依匹斯汀眼睑乳膏（アレジオン眼瞼クリーム / Epinastine hydrochloride eyelid cream）：过敏性结膜炎：https://www.japanmedai.com/guide/304/
+- 法瑞西单抗（バビースモ / Faricimab）：湿性老年黄斑变性、糖尿病黄斑水肿、视网膜静脉阻塞黄斑水肿、视网膜色素条纹（眼内注射）：https://www.japanmedai.com/guide/373/
 - 左氧氟沙星滴眼液（クラビット点眼液 / Levofloxacin ophthalmic）：睑缘炎、结膜炎、角膜炎等眼部细菌感染及眼科围手术期无菌化：https://www.japanmedai.com/guide/302/
 - 尼普地洛滴眼液（ハイパジールコーワ点眼液 / Nipradilol）：青光眼、高眼压症：https://www.japanmedai.com/guide/301/
 - エイベリス点眼液（Omidenepag isopropyl）：青光眼、高眼压症：https://www.japanmedai.com/guide/297/
@@ -250,19 +276,25 @@ One line per medicine that has a full explanation page on this site: Chinese nam
 - 多奈哌齐（アリセプト / Donepezil hydrochloride）：阿尔茨海默型认知症、路易体痴呆：https://www.japanmedai.com/guide/308/
 - 依达拉奉口服混悬液（ラジカット内用懸濁液 / Edaravone oral suspension）：肌萎缩侧索硬化（渐冻症）：https://www.japanmedai.com/guide/312/
 - 乙哌立松（ミオナール / Eperisone hydrochloride）：颈肩腕综合征、肩周炎、腰痛症的肌紧张；脑脊髓疾病所致痉挛性麻痹：https://www.japanmedai.com/guide/315/
+- 依瑞奈尤单抗（アイモビーグ / Erenumab）：偏头痛发作预防（CGRP受体抗体）：https://www.japanmedai.com/guide/376/
 - 牛痘疫苗接种家兔炎症皮肤提取物（ノイロトロピン錠 / Extract from inflamed cutaneous tissue of rabbits inoculated with vaccinia virus）：腰痛症、颈肩腕综合征、肩周炎、变形性关节症、带状疱疹后神经痛：https://www.japanmedai.com/guide/314/
+- 夫瑞奈珠单抗（アジョビ / Fremanezumab）：偏头痛发作预防（CGRP抗体）：https://www.japanmedai.com/guide/377/
+- 加卡奈珠单抗（エムガルティ / Galcanezumab）：偏头痛发作预防（CGRP抗体）：https://www.japanmedai.com/guide/375/
 - 异丁司特（ケタス / Ibudilast）：支气管哮喘、脑梗死后遗症所致头晕：https://www.japanmedai.com/guide/316/
 - 伊曲茶碱（ノウリアスト / Istradefylline）：帕金森病剂末现象（与左旋多巴合用）：https://www.japanmedai.com/guide/309/
+- 拉米地坦（レイボー / Lasmiditan）：偏头痛（发作期急性治疗）：https://www.japanmedai.com/guide/378/
 - 仑卡奈单抗（レケンビ / Lecanemab）：阿尔茨海默病引起的轻度认知障碍和轻度痴呆：https://www.japanmedai.com/guide/172/
 - 鲁拉西酮（ラツーダ / Lurasidone hydrochloride）：精神分裂症、双相障碍抑郁症状：https://www.japanmedai.com/guide/320/
 - 甲钴胺（弥可保）（メチコバール / Mecobalamin）：周围神经障碍；注射液另用于维生素B12缺乏性巨幼细胞性贫血：https://www.japanmedai.com/guide/411/
 - 米罗巴林（タリージェ / Mirogabalin besilate）：神经障碍性疼痛：https://www.japanmedai.com/guide/068/
+- 奥法妥木单抗（ケシンプタ / Ofatumumab）：复发缓解型及有疾病活动性的继发进展型多发性硬化（自己皮下注射）：https://www.japanmedai.com/guide/379/
 - 哌罗匹隆（ルーラン / Perospirone hydrochloride hydrate）：精神分裂症：https://www.japanmedai.com/guide/322/
 - 雷美替胺（ロゼレム / Ramelteon）：不眠症中入睡困难的改善：https://www.japanmedai.com/guide/317/
 - 罗匹尼罗贴剂（ハルロピテープ / Ropinirole hydrochloride patch）：帕金森病：https://www.japanmedai.com/guide/311/
 - 唑尼沙胺（トレリーフ / Zonisamide）：帕金森病、路易体痴呆伴帕金森综合征：https://www.japanmedai.com/guide/310/
 
 ### 疼痛与风湿
+- 阿达木单抗（ヒュミラ / Adalimumab）：类风湿关节炎、银屑病、脊柱关节炎、炎症性肠病、化脓性汗腺炎等：https://www.japanmedai.com/guide/359/
 - 布西拉明（リマチル / Bucillamine）：类风湿关节炎：https://www.japanmedai.com/guide/330/
 - 双氯芬酸钠全身作用贴剂（ジクトルテープ / Diclofenac sodium systemic patch）：癌痛、腰痛等：https://www.japanmedai.com/guide/327/
 - 艾司氟比洛芬·薄荷油贴剂（ロコアテープ / Esflurbiprofen / mentha oil patch）：变形性关节症的疼痛：https://www.japanmedai.com/guide/326/
@@ -274,6 +306,7 @@ One line per medicine that has a full explanation page on this site: Chinese nam
 - 培非替尼（スマイラフ / Peficitinib hydrobromide）：类风湿关节炎：https://www.japanmedai.com/guide/328/
 - 萨利鲁单抗（ケブザラ / Sarilumab）：风湿性多肌痛（日本申请中）：https://www.japanmedai.com/medicines/058/
 - 托珠单抗（アクテムラ / Tocilizumab）：类风湿关节炎、卡斯尔曼病、巨细胞动脉炎等：https://www.japanmedai.com/guide/171/
+- 乌帕替尼（リンヴォック / Upadacitinib）：类风湿关节炎、特应性皮炎、炎症性肠病、巨细胞动脉炎、斑秃等：https://www.japanmedai.com/guide/360/
 
 ### 妇科
 - 雌二醇贴剂（エストラーナテープ / Estradiol patch）：更年期症状、绝经后骨质疏松、低雌激素症：https://www.japanmedai.com/guide/332/
@@ -300,6 +333,7 @@ One line per medicine that has a full explanation page on this site: Chinese nam
 - 阿可替尼（カルケンス / Acalabrutinib）：慢性淋巴细胞白血病、套细胞淋巴瘤：https://www.japanmedai.com/guide/159/
 - 阿法替尼（ジオトリフ / Afatinib maleate）：EGFR突变非小细胞肺癌：https://www.japanmedai.com/guide/194/
 - 阿来替尼（アレセンサ / Alectinib hydrochloride）：ALK阳性非小细胞肺癌、ALK融合实体瘤、ALK阳性间变性大细胞淋巴瘤：https://www.japanmedai.com/guide/110/
+- 埃万妥单抗（ライブリバント / Amivantamab）：EGFR外显子20插入突变及EGFR突变非小细胞肺癌：https://www.japanmedai.com/guide/388/
 - 阿那莫林（エドルミズ錠50mg / Anamorelin hydrochloride）：四种癌症的恶病质（消瘦、食欲不振）：https://www.japanmedai.com/guide/060/
 - 阿帕他胺（アーリーダ / Apalutamide）：前列腺癌：https://www.japanmedai.com/guide/152/
 - 阿替利珠单抗（テセントリク / Atezolizumab）：肺癌、肝癌等：https://www.japanmedai.com/guide/125/
@@ -319,6 +353,7 @@ One line per medicine that has a full explanation page on this site: Chinese nam
 - 西米普利单抗（リブタヨ / Cemiplimab）：宫颈癌、非小细胞肺癌、有棘细胞癌：https://www.japanmedai.com/guide/197/
 - 西妥昔单抗（アービタックス / Cetuximab）：结直肠癌、头颈癌：https://www.japanmedai.com/guide/199/
 - アキャルックス（Cetuximab sarotalocan sodium）：不能切除的局部晚期或复发头颈癌（光免疫疗法）：https://www.japanmedai.com/guide/155/
+- 西达基奥仑赛（カービクティ / Ciltacabtagene autoleucel）：复发或难治性多发性骨髓瘤（CAR-T）：https://www.japanmedai.com/guide/390/
 - 克唑替尼（ザーコリ / Crizotinib）：ALK或ROS1阳性非小细胞肺癌：https://www.japanmedai.com/guide/195/
 - 达拉非尼（タフィンラー / Dabrafenib mesilate）：BRAF突变黑色素瘤、肺癌、实体瘤、毛细胞白血病、低级别胶质瘤：https://www.japanmedai.com/guide/184/
 - 达雷妥尤单抗（ダラザレックス / Daratumumab）：多发性骨髓瘤：https://www.japanmedai.com/guide/162/
@@ -326,16 +361,19 @@ One line per medicine that has a full explanation page on this site: Chinese nam
 - 达沙替尼（スプリセル / Dasatinib hydrate）：慢性髓系白血病、复发难治Ph阳性急性淋巴细胞白血病：https://www.japanmedai.com/guide/180/
 - 德达博妥单抗（ダトロウェイ / Datopotamab deruxtecan）：HR阳性HER2阴性乳腺癌、三阴性乳腺癌：https://www.japanmedai.com/guide/128/
 - 度伐利尤单抗（イミフィンジ / Durvalumab）：肺癌、胆道癌、肝癌等：https://www.japanmedai.com/guide/126/
+- 埃纳妥单抗（エルレフィオ / Elranatamab）：复发或难治性多发性骨髓瘤（双特异性抗体）：https://www.japanmedai.com/guide/394/
 - 康奈非尼（ビラフトビ / Encorafenib）：BRAF突变结直肠癌、黑色素瘤、甲状腺癌：https://www.japanmedai.com/guide/185/
 - 维恩妥尤单抗（パドセブ / Enfortumab vedotin）：尿路上皮癌：https://www.japanmedai.com/guide/129/
 - 恩曲替尼（ロズリートレク / Entrectinib）：NTRK融合实体瘤、ROS1阳性肺癌：https://www.japanmedai.com/guide/137/
 - 恩扎卢胺（イクスタンジ / Enzalutamide）：前列腺癌：https://www.japanmedai.com/guide/151/
+- 艾可瑞妥单抗（エプキンリ / Epcoritamab）：复发难治大B细胞淋巴瘤、滤泡性淋巴瘤（双特异性抗体）：https://www.japanmedai.com/guide/395/
 - 厄洛替尼（タルセバ / Erlotinib hydrochloride）：EGFR突变非小细胞肺癌、胰腺癌：https://www.japanmedai.com/guide/193/
 - 依维莫司（アフィニトール / Everolimus）：乳腺癌、肾细胞癌、神经内分泌肿瘤、结节性硬化症：https://www.japanmedai.com/guide/190/
 - リトゴビ（Futibatinib）：FGFR2融合基因阳性的胆道癌：https://www.japanmedai.com/guide/114/
 - 吉非替尼（イレッサ / Gefitinib）：EGFR突变非小细胞肺癌：https://www.japanmedai.com/guide/192/
 - 吉瑞替尼（ゾスパタ / Gilteritinib fumarate）：FLT3突变复发难治急性髓系白血病：https://www.japanmedai.com/guide/111/
 - 伊布替尼（イムブルビカ / Ibrutinib）：慢性淋巴细胞白血病、淋巴瘤、慢性移植物抗宿主病：https://www.japanmedai.com/guide/158/
+- アベクマ（Idecabtagene vicleucel）：复发或难治性多发性骨髓瘤（CAR-T）：https://www.japanmedai.com/guide/391/
 - 伊马替尼（グリベック / Imatinib mesilate）：慢性髓系白血病、胃肠间质瘤、Ph阳性急性淋巴细胞白血病等：https://www.japanmedai.com/guide/178/
 - イムルリオ（Inluriyo）（Imlunestrant）：ESR1突变的HR阳性HER2阴性乳腺癌：https://www.japanmedai.com/medicines/052/
 - 伊匹木单抗（ヤーボイ / Ipilimumab）：黑色素瘤、肾细胞癌、肺癌、肝癌等（多与纳武利尤单抗联用）：https://www.japanmedai.com/guide/196/
@@ -345,6 +383,7 @@ One line per medicine that has a full explanation page on this site: Chinese nam
 - 拉罗替尼（ヴィトラクビ / Larotrectinib sulfate）：NTRK融合实体瘤：https://www.japanmedai.com/guide/138/
 - 来那度胺（レブラミド / Lenalidomide hydrate）：多发性骨髓瘤等：https://www.japanmedai.com/guide/161/
 - 仑伐替尼（レンビマ / Lenvatinib mesilate）：肝癌、甲状腺癌、肾癌、胸腺癌、子宫体癌等：https://www.japanmedai.com/guide/106/
+- ブレヤンジ（Lisocabtagene maraleucel）：复发难治大B细胞、滤泡性、套细胞、边缘区淋巴瘤（CAR-T）：https://www.japanmedai.com/guide/392/
 - 洛拉替尼（ローブレナ / Lorlatinib）：ALK阳性非小细胞肺癌：https://www.japanmedai.com/guide/132/
 - 芦曲泊帕（ムルプレタ / Lusutrombopag）：慢性肝病患者手术前的血小板减少：https://www.japanmedai.com/guide/119/
 - 镥[177Lu]氧奥曲肽（ルタテラ / Lutetium (177Lu) oxodotreotide）：神经内分泌肿瘤：https://www.japanmedai.com/guide/154/
@@ -369,12 +408,15 @@ One line per medicine that has a full explanation page on this site: Chinese nam
 - 瑞戈非尼（スチバーガ / Regorafenib hydrate）：结直肠癌、肝癌、胃肠间质瘤：https://www.japanmedai.com/guide/147/
 - 利妥昔单抗（リツキサン / Rituximab）：B细胞淋巴瘤等：https://www.japanmedai.com/guide/163/
 - 芦可替尼（ジャカビ / Ruxolitinib phosphate）：骨髓纤维化、真性红细胞增多症、移植后移植物抗宿主病：https://www.japanmedai.com/guide/182/
+- 戈沙妥珠单抗（トロデルビ / Sacituzumab govitecan）：三阴性乳腺癌、化学疗法后HR阳性HER2阴性乳腺癌：https://www.japanmedai.com/guide/387/
+- 塞普替尼（レットヴィモ / Selpercatinib）：RET融合阳性实体瘤、RET突变甲状腺髓样癌：https://www.japanmedai.com/guide/389/
 - 索拉非尼（ネクサバール / Sorafenib tosilate）：肝癌、肾细胞癌、甲状腺癌：https://www.japanmedai.com/guide/187/
 - 索托拉西布（ルマケラス / Sotorasib）：KRAS G12C突变肺癌、结直肠癌：https://www.japanmedai.com/guide/136/
 - 舒尼替尼（スーテント / Sunitinib malate）：肾细胞癌、胃肠间质瘤、胰腺神经内分泌肿瘤：https://www.japanmedai.com/guide/188/
 - 他雷替尼（イブトロジー / Taletrectinib）：ROS1阳性非小细胞肺癌：https://www.japanmedai.com/medicines/060/
 - 他米巴罗汀（アムノレイク / Tamibarotene）：复发难治急性早幼粒细胞白血病：https://www.japanmedai.com/guide/116/
 - 他苏格拉替尼（タスフィゴ錠35mg / Tasurgratinib succinate）：FGFR2融合基因阳性的胆道癌：https://www.japanmedai.com/guide/072/
+- 特立妥单抗（テクベイリ / Teclistamab）：复发或难治性多发性骨髓瘤（双特异性抗体）：https://www.japanmedai.com/guide/393/
 - 替吉奥（ティーエスワン / Tegafur / gimeracil / oteracil (S-1)）：胃癌、结直肠癌、胰腺癌等：https://www.japanmedai.com/guide/108/
 - 优福定（ユーエフティ / Tegafur / uracil (UFT)）：胃癌、结直肠癌、肺癌等：https://www.japanmedai.com/guide/109/
 - 替莫唑胺（テモゾロミド錠「NK」 / Temozolomide）：垂体癌、难治性垂体腺瘤：https://www.japanmedai.com/medicines/061/
@@ -394,14 +436,21 @@ One line per medicine that has a full explanation page on this site: Chinese nam
 - 佐妥昔单抗（ビロイ / Zolbetuximab）：CLDN18.2阳性胃癌：https://www.japanmedai.com/guide/130/
 
 ### 罕见病
+- アレモ（Concizumab）：先天性血友病A、B（有或无抑制物）：https://www.japanmedai.com/guide/386/
+- 艾加莫德α（ウィフガート / Efgartigimod alfa）：全身型重症肌无力、持续性和慢性免疫性血小板减少症：https://www.japanmedai.com/guide/383/
 - 艾美赛珠单抗（ヘムライブラ / Emicizumab）：血友病A：https://www.japanmedai.com/guide/168/
+- ギブラーリ（Givosiran）：急性肝性卟啉症：https://www.japanmedai.com/guide/384/
 - 超大剂量甲钴胺（ロゼバラミン筋注用25mg / Mecobalamin）：延缓渐冻症（ALS）功能障碍进展：https://www.japanmedai.com/guide/064/
+- 诺西那生钠（スピンラザ / Nusinersen）：脊髓性肌萎缩症（鞘内注射）：https://www.japanmedai.com/guide/381/
+- ゾルゲンスマ（Onasemnogene abeparvovec）：脊髓性肌萎缩症（基因治疗，一次性静脉输注）：https://www.japanmedai.com/guide/380/
+- 瑞利珠单抗（ユルトミリス / Ravulizumab）：阵发性睡眠性血红蛋白尿症、非典型溶血性尿毒症综合征、全身型重症肌无力、视神经脊髓炎谱系疾病、成人IgA肾病：https://www.japanmedai.com/guide/382/
 - 利司扑兰（エブリスディ / Risdiplam）：脊髓性肌萎缩症（口服）：https://www.japanmedai.com/guide/205/
 - 萨特利珠单抗（エンスプリング / Satralizumab）：视神经脊髓炎谱系疾病：https://www.japanmedai.com/guide/169/
 - 西罗莫司（ラパリムス錠 / Sirolimus）：淋巴管平滑肌瘤病（LAM）、难治性脉管肿瘤和脉管畸形：https://www.japanmedai.com/guide/120/
 - 西罗莫司凝胶（ラパリムスゲル / Sirolimus gel）：结节性硬化症伴随的皮肤病变（面部血管纤维瘤等）：https://www.japanmedai.com/guide/121/
 - 氯苯唑酸（ビンダケル / Tafamidis meglumine）：转甲状腺素蛋白型心脏淀粉样变性、家族性淀粉样多发性神经病：https://www.japanmedai.com/guide/170/
 - 他替瑞林（セレジスト / Taltirelin hydrate）：改善脊髓小脑变性的共济失调：https://www.japanmedai.com/guide/067/
+- アムヴトラ（Vutrisiran）：转甲状腺素蛋白型家族性淀粉样多发性神经病、转甲状腺素蛋白型心脏淀粉样变性：https://www.japanmedai.com/guide/385/
 - 醋酸锌（ノベルジン / Zinc acetate hydrate）：威尔逊病、低锌血症：https://www.japanmedai.com/guide/122/
 
 ### 儿童
