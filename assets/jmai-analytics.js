@@ -387,13 +387,13 @@
   const EMAIL = "wenteng33333@gmail.com";
   const QR = "/assets/wechat-qr.png";
   const C = LANG.indexOf("en") === 0 ? {
-    wtitle: "Contact us on WeChat", wtip: "Scan the QR code with WeChat, or search for the WeChat ID below.", wnoqr: "In WeChat, tap Add Contacts and search for this ID.", copyId: "Copy WeChat ID",
+    wtitle: "Contact us on WeChat", wtip: "Scan the QR code with WeChat (on a phone, long-press it or save it), or search for the WeChat ID below.", wnoqr: "In WeChat, tap Add Contacts and search for this ID.", copyId: "Copy WeChat ID",
     etitle: "Contact us by email", etip: "Briefly describe your country or region and your question. We usually reply within 1–2 working days.", copyMail: "Copy email address", openMail: "Open email app", copiedMail: "✓ Email copied", close: "Close"
   } : LANG.indexOf("zh-hant") === 0 ? {
-    wtitle: "加微信詢問", wtip: "用微信掃描 QR Code，或搜尋下方微信號加好友。", wnoqr: "打開微信 →「新增朋友」→ 搜尋下方微信號。", copyId: "複製微信號",
+    wtitle: "加微信詢問", wtip: "用微信掃描 QR Code（手機上可長按圖片辨識），或搜尋下方微信號加好友。", wnoqr: "打開微信 →「新增朋友」→ 搜尋下方微信號。", copyId: "複製微信號",
     etitle: "寄電子郵件詢問", etip: "請簡單說明所在國家或地區，以及想了解的問題。", copyMail: "複製電子郵件", openMail: "開啟郵件 App", copiedMail: "✓ 已複製", close: "關閉"
   } : {
-    wtitle: "添加微信咨询", wtip: "用微信扫描二维码，或搜索下方微信号添加好友。", wnoqr: "打开微信 →“添加朋友” → 搜索下方微信号。", copyId: "复制微信号",
+    wtitle: "添加微信咨询", wtip: "用微信扫描二维码（手机上可长按图片识别），或搜索下方微信号添加好友。", wnoqr: "打开微信 →“添加朋友” → 搜索下方微信号。", copyId: "复制微信号",
     etitle: "发邮件咨询", etip: "请简单说明所在国家或地区，以及想了解的问题。", copyMail: "复制邮箱", openMail: "打开邮件应用", copiedMail: "✓ 已复制", close: "关闭"
   };
 
