@@ -118,7 +118,7 @@ def names(lang):
     alt = {"cn": "/medicines/drug-names/", "ht": "/zh-hant/drug-names/"}
     rows = all_rows(); n_page = sum(r["page"] for r in rows)
     title = T(f"日本药品名称对照表：{len(rows)}款日本药品的日文商品名、英文通用名、中文名与用途")
-    desc = T(f"{len(rows)}款日本常用、具有日本特色的药品名称对照：慢病原研药、靶向药与新特药、日本药店药与益生菌、儿童药，按疾病领域分组，列出日文商品名、英文通用名、中文名、用途和日本特色（日本原研、日本全球首批等）。其中{n_page}款附详细说明页。")
+    desc = T(f"{len(rows)}款日本常用、具有日本特色的药品名称对照：慢病原研药、靶向药与新特药、在日本已批准的跨国药企热销药、日本药店药与益生菌、儿童药，按疾病领域分组，列出日文商品名、英文通用名、中文名、用途和日本特色（日本原研、日本全球首批等）。其中{n_page}款附详细说明页。")
     cols = [T(x) for x in ["日文商品名", "英文通用名", "中文名", "用途", "日本特色", "说明页"]]
     areas = [a for a in AREAS if any(r["area"] == a for r in rows)] + sorted({r["area"] for r in rows} - set(AREAS))
     toc = "".join(f'<a href="#a{i}">{e(T(a))}（{sum(r["area"] == a for r in rows)}）</a>' for i, a in enumerate(areas))
@@ -131,7 +131,7 @@ def names(lang):
             det = f'<a href="{r["url"]}">{e(T("查看"))} →</a>' if r["page"] else f'<span class="soon">{e(T("整理中"))}</span>'
             tr += f'<tr id="{r["id"]}"><td>{name}</td><td>{e(r["en"])}</td><td>{cnh}</td><td>{e(T(r["use"]))}</td><td>{e(T(r["feat"]))}</td><td>{det}</td></tr>'
         secs += f'<h2 id="a{i}">{e(T(a))}</h2><div class="tbl"><table><thead><tr>' + "".join(f"<th>{c}</th>" for c in cols) + f'</tr></thead><tbody>{tr}</tbody></table></div>'
-    lead = T("同一种药在日本、中国和欧美往往名字不同，中文译名也常常不统一。这张表按疾病领域整理日本常用、具有日本特色的药品：日文商品名、英文通用名和中文名一一对照，并注明日本原研或日本全球首批等特点。带链接的药品已有详细说明页，其余正在陆续整理。汉方药的名称与津村编号见“日本医生最常开的50种汉方”。")
+    lead = T("同一种药在日本、中国和欧美往往名字不同，中文译名也常常不统一。这张表按疾病领域整理日本常用、具有日本特色的药品，以及在日本已经批准的跨国药企热销药：日文商品名、英文通用名和中文名一一对照，并注明日本原研或日本全球首批等特点。带链接的药品已有详细说明页，其余正在陆续整理。汉方药的名称与津村编号见“日本医生最常开的50种汉方”。")
     body = (f'<header><span class="kicker">DRUG NAME INDEX</span><h1>{e(title)}</h1><p class="lead">{e(lead)}</p></header>'
             f'<nav class="toc">{toc}</nav><section class="panel">{secs}'
             f'<p><small>{e(T("中文名仅为常见译名，以各国药监部门的正式名称为准。“—”表示尚无统一中文译名。“日本特色”一栏只写可以核实的原研企业或日本首批信息。注射剂、抗癌药和医院专用药须在医疗机构由医生使用。"))}</small></p></section>'
