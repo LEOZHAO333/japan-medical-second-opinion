@@ -21,6 +21,8 @@ DRUG_HUBS = ("/medicines/japan-specific/", "/medicines/japan-pediatric/", "/medi
 NAV_GUIDE = '<a href="/">首页</a><a href="/guide/">决策指南</a><a href="/second-opinion/">二次会诊</a><a href="/checkup/qa/">二次会诊问答</a>'
 NAV_DRUG = '<a href="/">首页</a><a href="/medicines/drug-names/">日本药品</a><a href="/chronic/">慢病导航</a><a href="/second-opinion/">二次会诊</a>'
 e = lambda x: html.escape(str(x), quote=True)
+_DP = ROOT / "scripts/hubs/drug_pages.json"  # written by scripts/hubs/build_chronic.py
+DRUG_PAGES = json.loads(_DP.read_text()) if _DP.exists() else {}
 
 
 def ld(o):
@@ -104,6 +106,12 @@ def render(meta, body):
     fq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in meta["faqs"]]}
     is_drug = any(r["url"] in DRUG_HUBS for r in meta["related"])
+    dg = DRUG_PAGES.get(f"/guide/{gid}/")
+    if dg:  # schema.org Drug entity: Japanese brand + English generic + Chinese name, for search / AI entity matching
+        drug = {"@type": "Drug", "name": dg["jp"], "nonProprietaryName": dg["en"], "description": dg["use"]}
+        if dg["cn"] not in ("", "—"): drug["alternateName"] = dg["cn"]
+        art["about"] = drug
+        art["medicalAudience"] = {"@type": "Patient"}
     h = ['<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">',
          f'<title>{T}</title><meta name="description" content="{e(desc)}"><meta name="robots" content="{"index,follow,max-snippet:-1,max-image-preview:large" if meta.get("indexable", True) else "noindex,nofollow"}"><link rel="canonical" href="{url}">',
          f'<meta property="og:type" content="article"><meta property="og:site_name" content="JapanMedAI"><meta property="og:title" content="{T}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta name="twitter:card" content="summary">',
