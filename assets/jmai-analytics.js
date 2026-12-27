@@ -388,13 +388,16 @@
   const QR = "/assets/wechat-qr.png";
   const C = LANG.indexOf("en") === 0 ? {
     wtitle: "Contact us on WeChat", wtip: "Scan the QR code with WeChat (on a phone, long-press it or save it), or search for the WeChat ID below.", wnoqr: "In WeChat, tap Add Contacts and search for this ID.", copyId: "Copy WeChat ID",
-    etitle: "Contact us by email", etip: "Briefly describe your country or region and your question. We usually reply within 1–2 working days.", copyMail: "Copy email address", openMail: "Open email app", copiedMail: "✓ Email copied", close: "Close"
+    etitle: "Contact us by email", etip: "Briefly describe your country or region and your question. We usually reply within 1–2 working days.", copyMail: "Copy email address", openMail: "Open email app", copiedMail: "✓ Email copied", close: "Close",
+    note: "In the friend-request note, please write: ", site: "website", subj: "Website inquiry", src: "Where did you hear about us (search / WeChat article / Zhihu / friend / other): ", region: "Country or region: ", ask: "My question: ", seen: "Page I was reading: "
   } : LANG.indexOf("zh-hant") === 0 ? {
     wtitle: "加微信詢問", wtip: "用微信掃描 QR Code（手機上可長按圖片辨識），或搜尋下方微信號加好友。", wnoqr: "打開微信 →「新增朋友」→ 搜尋下方微信號。", copyId: "複製微信號",
-    etitle: "寄電子郵件詢問", etip: "請簡單說明所在國家或地區，以及想了解的問題。", copyMail: "複製電子郵件", openMail: "開啟郵件 App", copiedMail: "✓ 已複製", close: "關閉"
+    etitle: "寄電子郵件詢問", etip: "請簡單說明所在國家或地區，以及想了解的問題。", copyMail: "複製電子郵件", openMail: "開啟郵件 App", copiedMail: "✓ 已複製", close: "關閉",
+    note: "加好友時，驗證訊息請寫：", site: "官網", subj: "官網詢問", src: "從哪裡知道我們（搜尋／公眾號／知乎／朋友介紹／其他）：", region: "所在國家或地區：", ask: "想了解的問題：", seen: "正在看的頁面："
   } : {
     wtitle: "添加微信咨询", wtip: "用微信扫描二维码（手机上可长按图片识别），或搜索下方微信号添加好友。", wnoqr: "打开微信 →“添加朋友” → 搜索下方微信号。", copyId: "复制微信号",
-    etitle: "发邮件咨询", etip: "请简单说明所在国家或地区，以及想了解的问题。", copyMail: "复制邮箱", openMail: "打开邮件应用", copiedMail: "✓ 已复制", close: "关闭"
+    etitle: "发邮件咨询", etip: "请简单说明所在国家或地区，以及想了解的问题。", copyMail: "复制邮箱", openMail: "打开邮件应用", copiedMail: "✓ 已复制", close: "关闭",
+    note: "加好友时，验证消息请写：", site: "官网", subj: "官网咨询", src: "从哪里知道我们（搜索／公众号／知乎／朋友介绍／其他）：", region: "所在国家或地区：", ask: "想咨询的问题：", seen: "正在看的页面："
   };
 
   function contactStyles() {
@@ -408,10 +411,35 @@
       "#jmaiContactModal h3{margin:0 0 6px;font-size:18px}#jmaiContactModal p{margin:0 0 12px;color:#4a5d74;font-size:14px}" +
       "#jmaiContactModal img{width:220px;height:220px;max-width:100%;object-fit:contain;border:1px solid #e3ebf3;border-radius:12px;margin:4px auto 10px;display:block}" +
       "#jmaiContactModal .val{font-size:20px;font-weight:800;letter-spacing:.5px;margin:4px 0 14px;word-break:break-all}" +
+      "#jmaiContactModal .note{margin:-6px 0 14px;font-size:14px;color:#10233f;background:#f3f8f6;border-radius:10px;padding:8px 10px}" +
       "#jmaiContactModal .row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}" +
       "#jmaiContactModal .row a,#jmaiContactModal .row button{flex:1 1 140px;padding:10px 12px;border-radius:10px;border:1px solid #0b5c4a;background:#0b5c4a;color:#fff;font:inherit;font-weight:700;cursor:pointer;text-decoration:none}" +
       "#jmaiContactModal .row .ghost{background:#fff;color:#0b5c4a}#jmaiContactModal .x{margin-top:10px;background:none;border:0;color:#6a7c90;font:inherit;cursor:pointer}";
     document.head.appendChild(s);
+  }
+
+  /* 当前页面主题：药品页取结构化数据里的药名（中文名优先），其他页面不带 */
+  function pageTopic() {
+    try {
+      const s = document.querySelectorAll('script[type="application/ld+json"]');
+      for (let i = 0; i < s.length; i++) {
+        const d = JSON.parse(s[i].textContent); const list = Array.isArray(d) ? d : [d];
+        for (let j = 0; j < list.length; j++) {
+          const ab = list[j] && list[j].about;
+          if (ab && ab["@type"] === "Drug") return String(ab.alternateName || ab.name || "").slice(0, 24);
+        }
+      }
+    } catch (_) {}
+    return "";
+  }
+
+  /* 邮件模板：主题带页面主题，正文请对方填写来源渠道 */
+  function mailtoWithSource() {
+    const topic = pageTopic();
+    const subject = C.subj + (topic ? "｜" + topic : "");
+    const body = C.seen + (document.title || "") + "\n" + location.origin + location.pathname + "\n\n" +
+      C.src + "\n" + C.region + "\n" + C.ask + "\n";
+    return "mailto:" + EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
   }
 
   function closeContactModal() { const m = document.getElementById("jmaiContactModal"); if (m) m.remove(); }
@@ -427,12 +455,16 @@
     const row = document.createElement("div"); row.className = "row";
     if (kind === "wechat") {
       h.textContent = C.wtitle; tip.textContent = C.wtip; val.textContent = "Japanyao111";
+      // 2026-12-27 Leo：新客户来源。验证消息自动带上“官网＋当前药名”，加好友时一眼看出从哪一页来
+      const nt = document.createElement("p"); nt.className = "note";
+      nt.append(document.createTextNode(C.note));
+      const nb = document.createElement("b"); nb.textContent = C.site + (pageTopic() ? " " + pageTopic() : ""); nt.appendChild(nb);
       const img = document.createElement("img"); img.alt = "WeChat QR code Japanyao111"; img.src = QR;
       img.onerror = function () { img.remove(); tip.textContent = C.wnoqr; };
       const b = document.createElement("button"); b.type = "button"; b.textContent = C.copyId;
       b.addEventListener("click", function () { copyWechat(b); });
       row.appendChild(b);
-      box.append(h, tip, img, val, row);
+      box.append(h, tip, img, val, nt, row);
     } else {
       h.textContent = C.etitle; tip.textContent = C.etip; val.textContent = EMAIL;
       const b = document.createElement("button"); b.type = "button"; b.textContent = C.copyMail;
@@ -441,7 +473,7 @@
         try { await navigator.clipboard.writeText(EMAIL); ok = true; } catch (_) {}
         if (ok) { const o = b.textContent; b.textContent = C.copiedMail; setTimeout(function () { b.textContent = o; }, 1800); }
       });
-      const a = document.createElement("a"); a.href = "mailto:" + EMAIL; a.className = "ghost"; a.textContent = C.openMail;
+      const a = document.createElement("a"); a.href = mailtoWithSource(); a.className = "ghost"; a.textContent = C.openMail;
       a.addEventListener("click", function () { const t = contactAnalytics(); if (t) t.track("email_click"); });
       row.append(b, a);
       box.append(h, tip, val, row);
