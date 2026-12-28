@@ -1,0 +1,40 @@
+name: AI concierge offline checks
+
+on:
+  pull_request:
+    paths:
+      - 'api/**'
+      - 'assets/jmai-concierge.js'
+      - 'scripts/build_concierge_index.py'
+      - 'scripts/hubs/drug_pages.json'
+      - 'tests/concierge-*'
+      - '.github/workflows/concierge-tests.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'api/**'
+      - 'assets/jmai-concierge.js'
+      - 'scripts/build_concierge_index.py'
+      - 'scripts/hubs/drug_pages.json'
+      - 'tests/concierge-*'
+      - '.github/workflows/concierge-tests.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  offline-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python3 scripts/build_concierge_index.py --check
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node --test tests/concierge-core.test.cjs
