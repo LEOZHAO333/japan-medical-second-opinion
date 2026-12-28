@@ -21,7 +21,7 @@ NOTE_MED = "药品批准与适应证以 PMDA 电子说明书、厚生劳动省�
 NOTE_BNCT = "BNCT 监管信息以 PMDA、厚生劳动省及企业公告原文为准；获批范围不等于个体适用，具体病例须由实施机构依据完整资料正式评估。"
 SECTIONS = {
     "kampo": {"src": "content/kampo-articles", "label": "日本汉方", "kicker": "JAPANESE KAMPO",
-              "nav": '<a href="/">首页</a><a href="/medicines/drug-names/">日本药品</a><a href="/kampo/">日本汉方</a><a href="/kampo/qa/">汉方100问</a><a href="/second-opinion/">二次会诊</a>', "consult": "kampo",
+              "nav": '<a href="/">首页</a><a href="/medicines/drug-names/">日本药品</a><a href="/chronic/">慢病导航</a><a href="/kampo/">日本汉方</a><a href="/second-opinion/">二次会诊</a>', "consult": "kampo",
               "anchor": 'data-jmai-id="hub_kampo_050" data-jmai-position="hub"><h3>怎么看一篇“日本汉方神方”文章是否可信？</h3></a>',
               "extra": ('<a href="/kampo/qa/">日本汉方100问 →</a><a href="/kampo/">查看日本汉方专题 →</a>'),
               "llms_head": "## 日本汉方长文（/kampo/051/ 起）", "a2": False,
