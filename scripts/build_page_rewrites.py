@@ -12,6 +12,12 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); import pillar_
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 SITE="https://www.japanmedai.com"
 # 2026-12-28 Leo：汉方页导航与内容页一致（日本药品／慢病导航／日本汉方／二次会诊），“汉方100问”不再单独占导航
+def nav_html(sec, cfg):
+    if sec == "kampo":
+        return KAMPO_NAV
+    return '<a href="/">首页</a><a href="/' + sec + '/">' + e(cfg["label"]) + '</a><a href="/second-opinion/">二次会诊</a><a href="/blog/">医疗知识库</a>'
+
+
 KAMPO_NAV = '<a href="/">首页</a><a href="/medicines/drug-names/">日本药品</a><a href="/chronic/">慢病导航</a><a href="/kampo/">日本汉方</a><a href="/second-opinion/">二次会诊</a>'
 PLACEHOLDER=("这个问题的事实层面是什么","哪些条件会改变结论","优先决策参考")
 BAD=("草稿","待审核","Claude","GPT","主仓","私库","BLOCKED","DRAFT")
@@ -31,7 +37,7 @@ def render(cfg,p,old):
        f'<title>{T}</title><meta name="description" content="{e(desc)}"><meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large"><link rel="canonical" href="{url}">',
        f'<meta property="og:type" content="article"><meta property="og:site_name" content="JapanMedAI"><meta property="og:title" content="{T}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="{T}"><meta name="twitter:description" content="{e(desc)}">',
        '<link rel="stylesheet" href="/assets/jmai.css">',style,ld(mw),ld(bc),ld(fq),'</head><body>',
-       f'<div class="top"><div class="wrap nav navHome"><a class="brand" href="/">JapanMed AI<small>日本医疗知识与预约协调服务平台</small></a><nav class="navMenu">{KAMPO_NAV if sec == "kampo" else f'<a href="/">首页</a><a href="/{sec}/">{e(cfg["label"])}</a><a href="/second-opinion/">二次会诊</a><a href="/blog/">医疗知识库</a>'}</nav></div></div>',
+       f'<div class="top"><div class="wrap nav navHome"><a class="brand" href="/">JapanMed AI<small>日本医疗知识与预约协调服务平台</small></a><nav class="navMenu">{nav_html(sec, cfg)}</nav></div></div>',
        f'<main class="article"><div class="crumb"><a href="/">首页</a> › <a href="/{sec}/">{e(cfg["label"])}</a> › 第{int(p["id"])}篇</div><article><header><span class="kicker">{e(cfg["kicker"])}</span><h1>{e(title)}</h1><p class="meta">JapanMedAI医学信息整理｜首次发布：{pub}｜资料核对：{p.get("updated",cfg["updated"])}'+('｜日本药剂师审核：'+p["pharmacist_reviewed"] if p.get("pharmacist_reviewed") else "")+f'</p></header>',
        '<h2>直接回答</h2><div class="answer"><p>'+e(p["direct"])+'</p></div>',
        '<h2>为什么这样判断</h2>'+"".join('<p>'+e(x)+'</p>' for x in p["explanations"]),
