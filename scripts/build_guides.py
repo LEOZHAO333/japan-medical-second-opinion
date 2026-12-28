@@ -37,6 +37,11 @@ def parse(path):
     return meta, m.group(2).strip()
 
 
+def ie(x):
+    """escape + **加粗**（之前 406–415 等指南的 ** 会原样显示在页面上）"""
+    return re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", e(x))
+
+
 def body_html(body):
     out = []
     for block in re.split(r"\n\s*\n", body):
@@ -51,9 +56,9 @@ def body_html(body):
             rows = [r.strip().strip("|").split("|") for r in block.split("\n") if not re.match(r"^\|[-| ]+\|$", r.strip())]
             head, rest = rows[0], rows[1:]
             out.append('<div class="tableWrap"><table><thead><tr>' + "".join("<th>" + e(c.strip()) + "</th>" for c in head) + "</tr></thead><tbody>"
-                       + "".join("<tr>" + "".join("<td>" + e(c.strip()) + "</td>" for c in r) + "</tr>" for r in rest) + "</tbody></table></div>")
+                       + "".join("<tr>" + "".join("<td>" + ie(c.strip()) + "</td>" for c in r) + "</tr>" for r in rest) + "</tbody></table></div>")
         else:
-            out.append("<p>" + "<br>".join(e(x) for x in block.split("\n")) + "</p>")
+            out.append("<p>" + "<br>".join(ie(x) for x in block.split("\n")) + "</p>")
     return "".join(out)
 
 
