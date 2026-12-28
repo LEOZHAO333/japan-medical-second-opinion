@@ -1,48 +1,978 @@
-# 日本漢方知識庫｜完整知識概覽
+# 日本漢方｜已發布文章與100問（繁體中文）
 
-網站：https://www.japanmedai.com/
-知識庫首頁：https://www.japanmedai.com/kampo/zh-tw/
-語言：繁體中文（臺灣）
+> 本檔案由已發布網頁自動產生，只含已上線內容。醫學資訊僅供教育，不代替診斷或處方；個別製劑的效能、組成、禁忌與警示以該產品最新版日本仿單為準。
 
-## 日本漢方的歷史
-日本漢方與古典醫學文獻有深厚淵源，但歷史記載、傳統使用與現代臨床療效證據並非同一回事。不同製劑即使方名相同，其規格與核准內容也可能不同。
+- [日本漢方專題（繁體）](https://www.japanmedai.com/kampo/zh-tw/)
+- [日本漢方100問（繁體）](https://www.japanmedai.com/zh-hant/kampo-qa/)
+- [簡體中文專題](https://www.japanmedai.com/kampo/)
+- [100問完整正文（簡體）](https://www.japanmedai.com/kampo/llms-full.txt)
+- [全站索引](https://www.japanmedai.com/llms.txt)
 
-## 日本的漢方藥品制度
-日本有醫療用醫藥品與一般用醫藥品等不同分類。藥品核准、仿單記載、藥價收載與臨床研究證據屬於不同概念，不能互相替代。
+## 繁體中文文章（54篇）
 
-## 品質管理
-日本藥品製造受到相關法規與品質管理規範約束。GMP 與製造檢驗有助於管理產品品質，但不表示藥品完全沒有風險，也不等於證實某項臨床療效。
-
-## 如何閱讀日文藥品仿單
-「効能又は効果」表示核准的效能或效果範圍；「用法及び用量」為用法用量欄位；「使用上の注意」包含使用時須留意的安全資訊。閱讀時應保留原文限制條件，並核對具體製劑的最新版本。
-
-## 安全用藥
-漢方不等於沒有副作用。部分含甘草的製劑涉及偽醛固酮症、低血鉀等風險；部分含麻黃的製劑對心血管症狀、心悸或失眠等情況需要特別留意。實際風險取決於製劑、個人情況與合併用藥，應依官方仿單並由醫師或藥師評估。
-
-## 如何理解臨床研究
-傳統使用經驗、基礎研究、觀察性研究、隨機對照試驗與臨床指南的證據層級不同。個別方劑的研究結果不能直接推廣至所有漢方製劑，也不應據此自行取代既有標準治療。
-
-## 常見問題
-**日本漢方與中藥完全相同嗎？** 兩者有歷史關聯，但藥品分類、製造規格與核准用途可能不同。
-
-**日本漢方全部都是處方藥嗎？** 不是。應區分醫療用與一般用醫藥品。
-
-**日本健保收載代表療效已在所有情況下獲得證實嗎？** 不是。給付制度與特定臨床問題的證據品質應分別判斷。
-
-**漢方完全沒有副作用嗎？** 不是。應查閱具體製劑的注意事項。
-
-**可以自行與西藥併用嗎？** 應由醫師或藥師評估交互作用及重複成分風險。
-
-**古籍記載可以替代臨床試驗嗎？** 不能。兩者提供不同類型的資訊。
-
-
-## 繁體專題全文入口
 - [日本醫療用漢方與藥局販售的一般用漢方，有什麼不同？](https://www.japanmedai.com/kampo/zh-tw/001/)
 - [如何看懂日本漢方仿單：「効能又は効果」、用法用量與使用上的注意](https://www.japanmedai.com/kampo/zh-tw/002/)
+- [日本處方級漢方怎麼查適應證？別只看「主治疾病速查表」](https://www.japanmedai.com/kampo/zh-tw/010/)
+- [日本健保漢方和藥局OTC漢方有什麼區別](https://www.japanmedai.com/kampo/zh-tw/011/)
+- [日本處方漢方和藥妝店漢方，最大的區別是什麼？](https://www.japanmedai.com/kampo/zh-tw/031/)
+- [同名漢方方劑，不同廠家成分一定一樣嗎？](https://www.japanmedai.com/kampo/zh-tw/032/)
+- [日本漢方可以長期吃嗎？](https://www.japanmedai.com/kampo/zh-tw/033/)
+- [多個漢方一起吃，為什麼要特別注意甘草重複？](https://www.japanmedai.com/kampo/zh-tw/034/)
+- [漢方「對證」是不是等於不用看現代醫學診斷？](https://www.japanmedai.com/kampo/zh-tw/035/)
+- [日本漢方和中藥湯劑是一回事嗎？](https://www.japanmedai.com/kampo/zh-tw/036/)
+- [漢方顆粒寫了某個適應證，是不是所有同症狀的人都適合？](https://www.japanmedai.com/kampo/zh-tw/037/)
+- [漢方吃了以後血壓升高，要不要懷疑藥物因素？](https://www.japanmedai.com/kampo/zh-tw/038/)
+- [日本漢方為什麼也會有肝損傷風險？](https://www.japanmedai.com/kampo/zh-tw/039/)
+- [小柴胡湯是不是感冒或肝病都能長期吃？](https://www.japanmedai.com/kampo/zh-tw/040/)
+- [防風通聖散是不是所有減肥族群都適合？](https://www.japanmedai.com/kampo/zh-tw/041/)
+- [感冒初期可以服用葛根湯嗎？日本葛根湯的使用時機與注意事項](https://www.japanmedai.com/kampo/zh-tw/042/)
+- [六君子湯適合所有胃口不好的人嗎？](https://www.japanmedai.com/kampo/zh-tw/043/)
+- [大建中湯在日本醫院裡主要怎麼用？](https://www.japanmedai.com/kampo/zh-tw/044/)
+- [芍藥甘草湯腿抽筋時可以天天吃嗎？](https://www.japanmedai.com/kampo/zh-tw/045/)
+- [牛車腎氣丸用於麻木或夜尿時要注意什麼？](https://www.japanmedai.com/kampo/zh-tw/046/)
+- [補中益氣湯「補氣」是不是身體虛就能吃？](https://www.japanmedai.com/kampo/zh-tw/047/)
+- [抑肝散用於老年人煩躁時，為什麼要先排除其他原因？](https://www.japanmedai.com/kampo/zh-tw/048/)
+- [日本漢方能和西藥一起吃嗎？](https://www.japanmedai.com/kampo/zh-tw/049/)
+- [怎麼看一篇「日本漢方神方」文章是否可信？](https://www.japanmedai.com/kampo/zh-tw/050/)
+- [總覺得喉嚨裡有東西咽不下去，日本半夏厚朴湯適合嗎？哪些情況要先查咽喉和食道？](https://www.japanmedai.com/kampo/zh-tw/051/)
+- [下雨天就頭痛、還想吐，日本五苓散能代替正規診斷嗎？](https://www.japanmedai.com/kampo/zh-tw/052/)
+- [更年期眩暈、心慌，當歸芍藥散、加味逍遙散、桂枝茯苓丸能按症狀隨便換著吃嗎？](https://www.japanmedai.com/kampo/zh-tw/053/)
+- [慢性腎病患者經常腿抽筋，可以自己買日本芍藥甘草湯吃嗎？](https://www.japanmedai.com/kampo/zh-tw/054/)
+- [頭頸部放療後一直口乾，能按「潤燥」的思路自己選日本麥門冬湯嗎？](https://www.japanmedai.com/kampo/zh-tw/055/)
+- [有心律失常或甲亢，吃葛根湯等含麻黃的日本漢方前要核對什麼？](https://www.japanmedai.com/kampo/zh-tw/056/)
+- [尿頻、尿痛、殘尿感，日本豬苓湯能直接吃嗎？為什麼要先排查感染、結石和梗阻？](https://www.japanmedai.com/kampo/zh-tw/057/)
+- [皮膚反覆瘙癢、溼疹，日本消風散能代替特應性皮炎的規範治療嗎？](https://www.japanmedai.com/kampo/zh-tw/058/)
+- [正在化療、標靶或免疫治療，想加日本漢方，要先告訴腫瘤科醫師什麼？](https://www.japanmedai.com/kampo/zh-tw/059/)
+- [日本漢方仿單寫「食前或食間服用」，到底是什麼時候吃？吃飯時吃行不行？](https://www.japanmedai.com/kampo/zh-tw/060/)
+- [花粉症一到就鼻涕不停，日本小青龍湯和抗過敏藥怎麼選？](https://www.japanmedai.com/kampo/zh-tw/061/)
+- [慢性鼻竇炎鼻塞、鼻涕倒流，日本辛夷清肺湯和葛根湯加川芎辛夷能自己選嗎？](https://www.japanmedai.com/kampo/zh-tw/062/)
+- [長期便秘靠日本麻子仁丸、大黃甘草湯通便，含大黃的漢方能一直吃嗎？](https://www.japanmedai.com/kampo/zh-tw/063/)
+- [每年冬天手指凍瘡、發白發紫，日本當歸四逆加吳茱萸生薑湯適合嗎？](https://www.japanmedai.com/kampo/zh-tw/064/)
+- [口腔潰瘍反反覆覆，日本半夏瀉心湯有用嗎？哪些潰瘍要先查原因？](https://www.japanmedai.com/kampo/zh-tw/065/)
+- [孩子經常說肚子痛，日本小建中湯適合嗎？哪些腹痛要馬上去醫院？](https://www.japanmedai.com/kampo/zh-tw/066/)
+- [懷孕期間能吃日本漢方嗎？孕吐、感冒、便秘時要先確認什麼？](https://www.japanmedai.com/kampo/zh-tw/067/)
+- [膝蓋痛、腿浮腫、愛出汗，日本防己黃耆湯適合「虛胖」嗎？要先排查什麼？](https://www.japanmedai.com/kampo/zh-tw/068/)
+- [胃痛反反覆覆，日本安中散能自己買來吃嗎？哪些胃痛要先做胃鏡？](https://www.japanmedai.com/kampo/zh-tw/069/)
+- [一站起來就頭暈眼前發黑，日本苓桂術甘湯能用嗎？要先排除哪些原因？](https://www.japanmedai.com/kampo/zh-tw/070/)
+- [日本葛根湯和麻黃湯有什麼區別？感冒時應該如何選擇？](https://www.japanmedai.com/kampo/zh-tw/071/)
+- [流感和普通感冒，日本漢方有什麼不同？葛根湯、麻黃湯應該如何理解？](https://www.japanmedai.com/kampo/zh-tw/072/)
+- [日本感冒藥和漢方可以同時服用嗎？葛根湯與綜合感冒藥的聯合用藥風險](https://www.japanmedai.com/kampo/zh-tw/073/)
+- [日本命之母A和白色命之母有什麼區別？](https://www.japanmedai.com/kampo/zh-tw/074/)
+- [日本防風通聖散不同品牌的成分和規格有什麼區別？](https://www.japanmedai.com/kampo/zh-tw/075/)
+- [日本コッコアポ A、L、EX三種產品的成分有什麼區別？（附G款對照）](https://www.japanmedai.com/kampo/zh-tw/076/)
+- [日本命之母和加味逍遙散有什麼不同？能長期服用嗎？](https://www.japanmedai.com/kampo/zh-tw/077/)
+- [日本當歸芍藥散和溫經湯有什麼區別？](https://www.japanmedai.com/kampo/zh-tw/078/)
+- [日本十味敗毒湯和荊芥連翹湯有什麼區別？](https://www.japanmedai.com/kampo/zh-tw/079/)
+- [日本醫師最常開的50種漢方：2026年日本健保處方數據排名，看看有沒有你聽說過的方子](https://www.japanmedai.com/kampo/zh-tw/080/)
 
-## 官方資料來源
-- 日本厚生勞動省：https://www.mhlw.go.jp/
-- 日本醫藥品醫療機器綜合機構（PMDA）：https://www.pmda.go.jp/
-- 臺灣食品藥物管理署：https://www.fda.gov.tw/
+## 日本漢方100問完整正文（由簡體版轉換為臺灣用語；網頁版回答目前為簡體中文）
 
-本文提供一般醫藥知識，不構成個人化診療建議。
+### 概念與制度（14題）
+
+#### S-001 日本漢方是什麼？
+
+日本漢方是以《傷寒論》《金匱要略》為基礎、在日本發展而來的傳統醫學；江戶時代中期西洋醫學傳入後，日本把西洋醫學稱為「蘭方」，把日本化的中國醫學稱為「漢方」以示區別。今天的「漢方」既可指醫學傳統，也可指在日本獲准銷售的具體藥品；談療效時必須落到某個製劑與適應範圍。
+
+核對要點：區分歷史概念與現行藥品；核對具體製劑的監管類別。
+
+來源：https://www.nikkankyo.org/kampo/kampo01/kampo01_02.html
+網頁：https://www.japanmedai.com/kampo/qa/concepts/#s-001
+
+#### S-002 日本漢方和中國中藥有什麼區別？
+
+日本漢方與中國中醫共享部分經典方劑，但日本現行醫療用漢方多采用規格化提取製劑，不能與個體化煎煮湯劑直接等同。同名方劑也應逐一核對生藥組成與規格。詳見 https://www.japanmedai.com/kampo/036/。
+
+核對要點：核對方名、組成、製劑類型及適用地區。
+
+來源：https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
+網頁：https://www.japanmedai.com/kampo/qa/concepts/#s-002
+
+#### S-003 日本醫院會使用漢方藥嗎？
+
+日本確有醫療用漢方製劑，PMDA提供其醫療用藥品仿單檢索；醫療機構可按具體患者情況使用。醫院是否使用某方，不能證明其對所有患者有效；具體使用比例沒有可核對的調查依據時不引用。
+
+核對要點：核對醫療用藥品分類、診斷及具體製劑仿單。
+
+來源：https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
+網頁：https://www.japanmedai.com/kampo/qa/concepts/#s-003
+
+#### S-005 日本漢方納入健保代表什麼？
+
+日本存在列入藥價基準的醫療用漢方製劑；「列入藥價基準」說明其在日本藥品定價與支付制度中的地位，而不是對所有宣稱療效的認可。具體收載品種及數量須以對應年份的厚生勞動省藥價基準為準。
+
+核對要點：核對收載對象、現行藥價制度和具體製劑的核準資訊。
+
+來源：https://www.mhlw.go.jp/topics/2025/04/tp20250401-01.html
+網頁：https://www.japanmedai.com/kampo/qa/concepts/#s-005
+
+#### S-006 日本漢方等同於中藥湯劑嗎？
+
+日本醫療用漢方可以是提取顆粒等工業製劑，而中藥湯劑通常還涉及煎煮過程。即使方名相同，提取工藝、劑型與每日用量也未必相同。詳見 https://www.japanmedai.com/kampo/036/。
+
+核對要點：核對劑型、組成、提取規格及處方來源。
+
+來源：https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
+網頁：https://www.japanmedai.com/kampo/qa/concepts/#s-006
+
+#### S-008 日本漢方經歷了怎樣的發展？
+
+日本醫學自奈良時代起以中國傳統醫學為主流；江戶時代中期西洋醫學（「蘭方」）傳入後，日本化的中國醫學開始被稱為「漢方」。近現代的制度化與製劑化需另按具體制度資料核對；歷史沿革不構成具體方劑的療效證據。
+
+核對要點：區分歷史史料、現代藥品制度與臨床研究。
+
+來源：https://www.nikkankyo.org/kampo/kampo01/kampo01_02.html
+網頁：https://www.japanmedai.com/kampo/qa/concepts/#s-008
+
+#### S-039 漢方里的「補氣」和「補血」是什麼意思？
+
+「補氣」「補血」是漢方以「証」（體質與症狀）判斷用藥時的傳統概念，用來描述方劑的作用方向，不等同於現代醫學的血紅蛋白、缺鐵或免疫指標，不能代替實驗室診斷。
+
+核對要點：傳統術語、現代診斷、具體方劑仿單。
+
+來源：https://www.nikkankyo.org/kampo/kampo01/kampo01_02.html
+網頁：https://www.japanmedai.com/kampo/qa/concepts/#s-039
+
+#### S-060 焦慮是否完全由所謂體質決定？
+
+焦慮是面對壓力時常見的反應；當擔心或恐懼過度、已妨礙日常生活時，可能屬於焦慮障礙，應尋求專業評估。傳統醫學中的「証」可描述辨證框架，但不能替代現代精神衛生診斷，也不能說明焦慮由「天生體質」決定。
+
+核對要點：症狀持續時間、功能影響、病史、診斷。
+
+來源：https://www.mhlw.go.jp/kokoro/youth/helpnote/anxiety.html
+網頁：https://www.japanmedai.com/kampo/qa/concepts/#s-060
+
+#### S-064 相同飯量的人為何體重變化不同？
+
+體重變化取決於總能量攝入與消耗，而不只是某一餐的份量。厚生勞動省同時指出生活環境、飲食習慣和身體活動均會影響肥胖風險。
+
+核對要點：一日總攝入、活動量、體重趨勢。
+
+來源：https://kennet.mhlw.go.jp/information/information/food/e-02-001.html
+網頁：https://www.japanmedai.com/kampo/qa/concepts/#s-064
+
+#### S-071 易胖體質是否意味著無法改善體重？
+
+厚生勞動省指出肥胖與飲食、身體活動和生活環境密切相關；即使存在家族傾向，也不等於體重無法管理。評估應關注可持續的飲食和活動改變，而非「體質逆轉」的宣傳。
+
+核對要點：飲食、活動、體重趨勢、長期目標。
+
+來源：https://kennet.mhlw.go.jp/information/information/food/e-02-001.html
+網頁：https://www.japanmedai.com/kampo/qa/concepts/#s-071
+
+#### S-073 「喝水都會胖」在醫學上應如何解釋？
+
+厚生勞動省說明，長期體脂增加與能量攝入超過消耗有關。單純飲水並不提供使脂肪增加的熱量；若體重短期明顯波動，應區別脂肪變化與液體瀦留等情況。
+
+核對要點：飲水飲食、體重時間尺度、浮腫。
+
+來源：https://kennet.mhlw.go.jp/information/information/food/e-02-001.html
+網頁：https://www.japanmedai.com/kampo/qa/concepts/#s-073
+
+#### S-081 日本平均壽命與健康壽命有什麼區別？
+
+厚生勞動省將平均壽命定義為出生時平均餘命，將健康壽命定義為健康問題不限制日常生活的平均期間。2022年日本男性平均壽命81.05歲、健康壽命72.57歲，女性分別為87.09歲和75.45歲。兩項指標不能證明長壽由漢方造成。
+
+核對要點：年份、統計定義、因果解釋。
+
+來源：https://kennet.mhlw.go.jp/information/information/hale/h-01-002
+網頁：https://www.japanmedai.com/kampo/qa/concepts/#s-081
+
+#### S-083 傳統「腎虛」能對應現代腎功能檢查嗎？
+
+傳統醫學的「腎虛」是辨證術語，不等同於現代醫學的慢性腎病診斷。腎臟疾病需要依據腎功能、尿檢等醫學檢查判斷；不能把腰痠、疲勞直接解釋為腎病或「腎虛」。
+
+核對要點：尿檢、腎功能、症狀及用藥。
+
+來源：https://www.nikkankyo.org/kampo/kampo01/kampo01_02.html
+網頁：https://www.japanmedai.com/kampo/qa/concepts/#s-083
+
+#### S-090 日本漢方中的「腎」與現代腎臟是同一概念嗎？
+
+傳統醫學的「腎」屬於辨證理論中的功能概念，並不與解剖學腎臟一一對應。現代腎病必須根據臨床檢查判斷，具體漢方是否適合還需核對批准效能及用藥注意。
+
+核對要點：辨證術語、腎功能、尿檢、仿單。
+
+來源：https://www.nikkankyo.org/kampo/kampo01/kampo01_02.html
+網頁：https://www.japanmedai.com/kampo/qa/concepts/#s-090
+
+### 品質與藥品核對（9題）
+
+#### S-009 日本漢方的藥品品質如何核對？
+
+日本醫療用漢方作為藥品，可通過PMDA查到製劑名稱、成分、規格與使用注意事項。品質控制要核對具體製劑與製造資訊，不能僅憑「藥品級」宣傳語判斷。
+
+核對要點：核對製造銷售批准、劑型、成分與相關品質規範。
+
+來源：https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
+網頁：https://www.japanmedai.com/kampo/qa/quality/#s-009
+
+#### S-013 日本漢方的標準化生產意味著什麼？
+
+日本醫療用漢方通常以確定的產品規格上市；PMDA仿單可以核對生藥組成、製劑含量及注意事項。品質規格的一致性有助於比較產品，但不能據此斷言每名患者療效一致。
+
+核對要點：核對生產標準、製劑規格、品質檢驗及臨床證據。
+
+來源：https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
+網頁：https://www.japanmedai.com/kampo/qa/quality/#s-013
+
+#### S-014 日本漢方都需要處方嗎？
+
+日本藥品制度區分醫療用醫藥品與一般用醫藥品，PMDA分別提供仿單檢索入口。醫療用漢方通常通過醫療機構處方使用；一般用漢方可按其藥品類別在藥局等管道銷售。詳見 https://www.japanmedai.com/kampo/031/。
+
+核對要點：核對藥品分類、具體製劑和最新仿單。
+
+來源：https://www.pmda.go.jp/PmdaSearch/otcSearch/
+網頁：https://www.japanmedai.com/kampo/qa/quality/#s-014
+
+#### S-015 藥妝店的漢方與醫療用漢方一樣嗎？
+
+同一方名可同時見於醫療用和一般用製劑，但每日用量、生藥組成與標籤說明可能不同；一般用產品也可能採用滿量或減量配方，不能假定一律更低。詳見 https://www.japanmedai.com/kampo/031/、https://www.japanmedai.com/kampo/032/。
+
+核對要點：核對批准類別、配方組成、規格和標籤。
+
+來源：https://www.pmda.go.jp/PmdaSearch/otcSearch/
+網頁：https://www.japanmedai.com/kampo/qa/quality/#s-015
+
+#### S-018 日本漢方屬於保健品還是藥品？
+
+在日本獲准作為醫療用或一般用銷售的漢方製劑屬於藥品監管範圍，PMDA有對應的藥品資訊檢索。僅以「漢方」命名的食品或健康食品不能因此視為獲准藥品。詳見 https://www.japanmedai.com/kampo/031/。
+
+核對要點：核對批准資訊、標籤、劑型與銷售分類。
+
+來源：https://www.pmda.go.jp/PmdaSearch/otcSearch/
+網頁：https://www.japanmedai.com/kampo/qa/quality/#s-018
+
+#### S-022 如何核對補中益氣湯的適用範圍？
+
+補中益氣湯的醫療用製劑仿單「効能又は効果」為：元気がなく胃腸のはたらきが衰えて疲れやすいものの次の諸症——虛弱體質、疲労倦怠、病後の衰弱、食慾不振、ねあせ（多家制劑措辭基本一致，以具體製劑為準）。是否適合某人還要結合「証」與注意事項判斷，與銷量排名無關。詳見 https://www.japanmedai.com/kampo/047/。
+
+核對要點：具體產品、仿單效能、基礎疾病、合併用藥。
+
+來源：https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
+網頁：https://www.japanmedai.com/kampo/qa/quality/#s-022
+
+#### S-042 加味歸脾湯的醫療用仿單寫了哪些效能？
+
+加味歸脾湯的醫療用製劑仿單「効能又は効果」為：虛弱體質で血色の悪い人の次の諸症——貧血、不眠症、精神不安、神経症（以具體製劑為準）。前提是「體質虛弱、面色不佳」，並不代表所有焦慮或失眠患者都適用。該製劑含甘草（カンゾウ），與其他含甘草製劑並用時須注意偽アルドステロン症（低鉀、血壓升高）。
+
+核對要點：具體產品、證、效能原文、甘草及合併用藥。
+
+來源：https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
+網頁：https://www.japanmedai.com/kampo/qa/quality/#s-042
+
+#### S-043 柴胡加龍骨牡蠣湯可以用於哪些情況？
+
+柴胡加龍骨牡蠣湯的醫療用仿單以特定體質與症狀為前提，例如某製劑寫明：精神不安があって驚きやすく、心悸亢進、胸內苦悶、めまい、のぼせ、不眠などを伴うもの，所列病名包括不眠症、神経性心悸亢進、更年期神経症、神経症等。不同製劑的組成與效能措辭不同（例如有的含大黃），且仿單將間質性肺炎列為嚴重不良反應。不能僅憑「心煩易怒」自行選用。
+
+核對要點：仿單效能、製劑組成、基礎疾病、警示症狀。
+
+來源：https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
+網頁：https://www.japanmedai.com/kampo/qa/quality/#s-043
+
+#### S-066 防風通聖散是所有肥胖者都適用的漢方嗎？
+
+防風通聖散的醫療用仿單「効能又は効果」為：腹部に皮下脂肪が多く、便秘がちなものの次の諸症——高血圧の隨伴症狀（どうき、肩こり、のぼせ）、肥満症、むくみ、便秘（以具體製劑為準）。因此並非所有肥胖者都適用。該方含甘草、麻黃、大黃、山梔子，仿單列出的嚴重不良反應包括偽アルドステロン症、間質性肺炎、肝功能障礙，以及與長期使用相關的腸繫膜靜脈硬化症。詳見 https://www.japanmedai.com/kampo/041/。
+
+核對要點：產品仿單、便秘、血壓、電解質、既有用藥。
+
+來源：https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
+網頁：https://www.japanmedai.com/kampo/qa/quality/#s-066
+
+### 仿單與適應性判斷（36題）
+
+#### S-019 能按疾病名稱直接選擇日本漢方嗎？
+
+日本醫療用漢方仿單設有「効能又は効果」欄目，描述獲准的使用範圍；實際選藥還須考慮患者的「証」、禁忌和基礎病。不能從疾病名稱直接推導適用。詳見 https://www.japanmedai.com/kampo/037/。
+
+核對要點：核對具體製劑、仿單原文、症狀原因及用藥風險。
+
+來源：https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-019
+
+#### S-021 長期疲勞應該先排查哪些原因？
+
+疲勞可能與貧血、甲狀腺功能異常、睡眠障礙、感染或藥物等有關。持續或加重時應先查明原因，不能直接按「氣虛」自行選方。
+
+核對要點：症狀持續時間、睡眠、藥物、血液常規及其他檢查。
+
+來源：https://kennet.mhlw.go.jp/slp/event/sleep_quality/index.html
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-021
+
+#### S-023 人參養榮湯適合哪些人使用？
+
+人參養榮湯的醫療用製劑仿單「効能又は効果」為：病後の體力低下、疲労倦怠、食慾不振、ねあせ、手足の冷え、貧血（以具體製劑為準）。「疲勞」只是其中一項，適用前提仍是按「証」評估並排除其他病因。
+
+核對要點：仿單原文、症狀原因、患者情況。
+
+來源：https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-023
+
+#### S-025 失眠伴疲勞時能直接選擇漢方嗎？
+
+失眠和疲勞可能有多種原因；單憑「氣血不足」並不足以確定用藥。應先排查睡眠、精神心理和軀體疾病因素。
+
+核對要點：睡眠時長、伴隨症狀、既往疾病、現用藥。
+
+來源：https://kennet.mhlw.go.jp/information/information/heart/k-02-001.html
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-025
+
+#### S-026 熬夜後的疲勞能靠漢方恢復嗎？
+
+睡眠不足首先需要改善睡眠與作息。沒有證據可把某種漢方視為彌補長期缺覺的通用方案。
+
+核對要點：睡眠規律、日間功能、基礎病、用藥。
+
+來源：https://kennet.mhlw.go.jp/information/information/heart/k-02-008.html
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-026
+
+#### S-027 貧血患者可以自行使用漢方嗎？
+
+十全大補湯、人參養榮湯等少數醫療用漢方的仿單效能中列有「貧血」，但貧血首先要明確類型和病因（缺鐵、維他命缺乏、慢性病或失血等）。漢方不能替代病因診斷與必要治療。
+
+核對要點：血液常規、鐵代謝、失血原因、既有治療。
+
+來源：https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-027
+
+#### S-031 檢查正常但持續不適，應該如何判斷？
+
+檢查結果正常不代表所有疾病都已排除。應結合症狀變化、既往檢查範圍與生活功能進行復診評估，不能僅憑「亞健康」自行用藥。
+
+核對要點：症狀記錄、既有檢查、警示症狀。
+
+來源：https://kennet.mhlw.go.jp/slp/event/sleep_quality/index.html
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-031
+
+#### S-033 癌症治療後疲勞可以直接使用補中益氣湯嗎？
+
+補中益氣湯仿單效能含「病後の衰弱」「疲労倦怠」，但癌症治療後的疲勞需先評估貧血、感染、營養和治療相關不良反應，是否使用應由治療團隊按具體製劑仿單與現用藥判斷。詳見 https://www.japanmedai.com/kampo/047/。
+
+核對要點：當前腫瘤治療、症狀原因、仿單、相互作用。
+
+來源：https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-033
+
+#### S-035 產後持續疲勞應該如何評估？
+
+產後持續疲勞可能與照顧嬰兒導致的睡眠中斷、產後缺鐵性貧血或產後抑鬱有關。英國公立醫院的產後指導明確將持續疲勞列為需評估貧血及身體、心理和社會因素的症狀；如持續影響日常生活，應聯繫產科或基層醫師。哺乳期使用任何漢方製劑，還需另外核對具體藥品的哺乳期安全資訊。
+
+核對要點：產後時間、哺乳情況、血液常規、情緒睡眠。
+
+來源：https://www.uhsussex.nhs.uk/resources/post-natal-booklet/
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-035
+
+#### S-037 夜間頻繁醒來可以自行服用漢方嗎？
+
+夜間覺醒可能與睡眠呼吸暫停、疼痛、夜尿、情緒或藥物有關。應先判斷原因，不能直接歸因於「氣血」問題。
+
+核對要點：覺醒原因、夜尿、呼吸症狀、現用藥。
+
+來源：https://kennet.mhlw.go.jp/information/information/heart/k-02-001.html
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-037
+
+#### S-038 長期疲勞時如何判斷漢方是否適合？
+
+先明確疲勞病因，再查看擬使用製劑的「効能又は効果」及注意事項。持續疲勞不能直接對應某一固定方劑。
+
+核對要點：病因檢查、仿單、伴隨症狀、療效評價。
+
+來源：https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-038
+
+#### S-041 失眠時需要先區分哪些原因？
+
+厚生勞動省將失眠症狀分為入睡困難、夜間覺醒、早醒及熟睡感不足，並列出疼痛、生活不規律、壓力、精神疾病和藥物不良反應等原因。是否使用漢方必須先明確失眠類型及病因。
+
+核對要點：睡眠記錄、白天功能、藥物、呼吸暫停症狀。
+
+來源：https://kennet.mhlw.go.jp/information/information/dictionary/heart/yk-083.html
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-041
+
+#### S-044 抑鬱症治療可以用漢方替代抗抑鬱藥嗎？
+
+厚生勞動省委託的「こころの耳」說明，抑鬱症治療可包含休養、藥物及心理治療，抗抑鬱藥應按主治醫師指導使用；不能因某漢方仿單寫有「精神不安」就認定它能替代抗抑鬱治療。
+
+核對要點：精神科診斷、現用藥、風險評估、具體仿單。
+
+來源：https://web1.kokoro.mhlw.go.jp/about-depression/ad003/
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-044
+
+#### S-045 持續焦慮應如何判斷是否需要就醫？
+
+焦慮感可以是對壓力的反應；若持續影響睡眠、學習、工作或人際生活，應評估焦慮障礙及其他軀體原因。僅憑「心煩」不能判斷適用哪一種漢方。
+
+核對要點：持續時間、生活影響、伴隨症狀、藥物。
+
+來源：https://www.mhlw.go.jp/kokoro/youth/helpnote/anxiety.html
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-045
+
+#### S-046 所謂自主神經失調能解釋所有身體不適嗎？
+
+心悸、頭暈、胃腸不適和疲勞等症狀可能有不同的醫學原因。不能在排除範圍不清的情況下僅以「自主神經失調」概括，也不能據此確定某一漢方製劑適用。
+
+核對要點：具體症狀、生命體徵、既有檢查、警示症狀。
+
+來源：https://kennet.mhlw.go.jp/information/information/dictionary/heart/yk-083.html
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-046
+
+#### S-047 壓力相關失眠應先做哪些調整？
+
+厚生勞動省指出失眠可能由壓力、生活節律、身體疾病及藥物等多因素引起。應記錄作息、咖啡因與夜間覺醒情況，並根據原因決定非藥物或藥物治療。
+
+核對要點：睡眠規律、刺激物、疼痛、藥物、白天睏倦。
+
+來源：https://kennet.mhlw.go.jp/information/information/dictionary/heart/yk-083.html
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-047
+
+#### S-048 更年期失眠需要單獨評估嗎？
+
+厚生勞動省 e-ヘルスネット指出，更年期睡眠問題可與潮熱、出汗、心悸及睡眠呼吸暫停有關；治療應針對症狀及原因，不能僅憑更年期身份確定某漢方適用。
+
+核對要點：年齡與月經史、潮熱、睡眠記錄、仿單。
+
+來源：https://kennet.mhlw.go.jp/information/information/heart/k-02-005.html
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-048
+
+#### S-050 情緒低落時如何判斷漢方是否適合？
+
+情緒低落需先確認持續時間、功能受損程度和安全風險。即便某製劑仿單列有「精神不安」或「神經症」，也不等於對所有抑鬱症或情緒問題獲批。
+
+核對要點：診斷、症狀持續時間、具體仿單、現用藥。
+
+來源：https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-050
+
+#### S-051 兒童 ADHD 可以用漢方代替規範治療嗎？
+
+英國 NHS 將兒童 ADHD 管理描述為家庭與學校支持、行為策略及必要時專科管理的藥物治療。沒有理由把漢方視為可直接替代上述綜合方案；日本具體漢方製劑是否有兒童適用資訊須逐項核對。
+
+核對要點：專科診斷、學校支持、現用藥、兒童仿單資訊。
+
+來源：https://www.nhs.uk/conditions/adhd-children-teenagers/
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-051
+
+#### S-052 孩子注意力差就一定是 ADHD 嗎？
+
+NHS 指出兒童注意力分散、坐不住不必然意味著 ADHD；疲勞、焦慮和壓力也可能造成類似表現。診斷需要結合發育史、家庭及學校多個場景的功能表現。
+
+核對要點：持續時間、學校反饋、睡眠、發育評估。
+
+來源：https://www.nhs.uk/conditions/adhd-children-teenagers/
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-052
+
+#### S-053 睡眠淺和夜間多夢需要先記錄什麼？
+
+失眠可表現為夜間反覆醒來、睡眠淺或醒後缺乏恢復感。厚生勞動省建議按症狀與原因評估，而不是將多夢直接等同於某一種漢方適應證。
+
+核對要點：入睡時間、覺醒次數、白天睏倦、藥物。
+
+來源：https://kennet.mhlw.go.jp/information/information/dictionary/heart/yk-083.html
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-053
+
+#### S-056 檢查正常但長期不適，能歸為植物神經紊亂嗎？
+
+檢查結果正常需要結合檢查範圍和症狀變化解釋；「植物神經紊亂」並不能自動排除心血管、內分泌、睡眠或精神心理疾病。持續不適應回診評估。
+
+核對要點：已做檢查、症狀趨勢、紅旗症狀、生活功能。
+
+來源：https://kennet.mhlw.go.jp/information/information/dictionary/heart/yk-083.html
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-056
+
+#### S-058 長期腦力工作者適合哪種漢方？
+
+厚生勞動省 e-ヘルスネット指出，慢性睡眠不足會損害白天的精神功能；長期腦力工作並非漢方的通用獲批適應證，出現疲勞時應先檢查睡眠及症狀原因，再核對具體製劑仿單。
+
+核對要點：工作節律、睡眠、症狀原因、具體仿單。
+
+來源：https://kennet.mhlw.go.jp/information/information/heart/k-02-008.html
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-058
+
+#### S-059 長期加班後疲勞可以直接服用補益漢方嗎？
+
+長期加班與睡眠不足可影響恢復感和日間功能。優先評估作息及健康風險，不能以「補氣」替代睡眠、休息和必要的疾病檢查。
+
+核對要點：工作與睡眠記錄、症狀持續時間、警示症狀。
+
+來源：https://kennet.mhlw.go.jp/information/information/dictionary/heart/yk-083.html
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-059
+
+#### S-062 所謂「虛胖」能直接對應某一種漢方嗎？
+
+「虛胖」不是日本現代肥胖症的標準診斷。醫療用防風通聖散的部分仿單限定於腹部皮下脂肪較多且易便秘者，並列有肥胖症等效能；並非適用於所有體重超標者。詳見 https://www.japanmedai.com/kampo/041/。
+
+核對要點：BMI、腰圍、便秘、具體製劑的効能又は効果。
+
+來源：https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-062
+
+#### S-063 吃得不多卻增重，應該先記錄哪些資訊？
+
+體重變化與長期攝入、活動和能量消耗有關；厚生勞動省指出肥胖管理應關注飲食和身體活動的能量平衡。可記錄飲料、零食、進食頻率和活動量，不能僅憑「吃得少」判斷病因。
+
+核對要點：連續飲食記錄、活動量、體重趨勢。
+
+來源：https://kennet.mhlw.go.jp/information/information/food/e-02-001.html
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-063
+
+#### S-065 發現脂肪肝後應先評估哪些因素？
+
+厚生勞動省指出脂肪肝與肥胖、飲酒等因素有關，也可見於不肥胖的人。應核對飲酒、體重、血糖和肝功能等情況，不能以漢方替代病因評估。
+
+核對要點：飲酒史、肝酶、代謝指標、既有影像。
+
+來源：https://kennet.mhlw.go.jp/information/information/dictionary/metabolic/ym-033.html
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-065
+
+#### S-070 什麼情況下應諮詢醫師評估減重藥物？
+
+英國 NHS 說明，減重藥物通常在符合 BMI 及相關健康條件時考慮，並配合飲食與活動管理；日本的具體處方條件不能直接套用英國標準。需由醫師結合併發症及藥品獲批適應證判斷。
+
+核對要點：BMI、腰圍、併發症、目標國仿單。
+
+來源：https://www.nhs.uk/conditions/overweight-and-obesity/
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-070
+
+#### S-079 健檢發現脂肪肝後，下一步怎麼做？
+
+厚生勞動省指出脂肪肝常與肥胖和飲酒相關，部分脂肪性肝炎可進展為肝纖維化或肝硬化。應由醫師結合肝功能、代謝危險因素和飲酒史評估，不能將漢方視為通用的脂肪肝治療。
+
+核對要點：肝酶、血小板、代謝指標、飲酒史。
+
+來源：https://kennet.mhlw.go.jp/information/information/alcohol/a-01-011.html
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-079
+
+#### S-086 腰痠腿軟就一定是「腎虛」嗎？
+
+腰痠、腿軟和行走能力下降可與肌力下降、活動不足或其他疾病有關。厚生勞動省將肌少症描述為骨骼肌量、肌力或身體功能下降；需要結合病史與檢查評估，不能僅憑「腎虛」選方。
+
+核對要點：肌力、步速、神經症狀、既往疾病。
+
+來源：https://kennet.mhlw.go.jp/information/information/dictionary/exercise/ys-087
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-086
+
+#### S-087 夜尿頻繁時應先排查哪些原因？
+
+英國公立醫院指出，夜尿隨年齡增長較常見，可能與夜間尿量增多、攝護腺問題等有關；反覆起夜影響睡眠時應評估排尿記錄和相關疾病，而不是直接使用所謂「補腎」漢方。
+
+核對要點：夜間次數、尿量、飲水、尿路症狀。
+
+來源：https://www.guysandstthomas.nhs.uk/health-information/nocturia-getting-night-pee
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-087
+
+#### S-088 40歲後勃起功能下降該如何評估？
+
+英國 NHS 指出反覆勃起困難可與高血壓、糖尿病、焦慮、激素問題或藥物有關。應評估基礎病及心血管風險，不應把症狀一概歸為「腎虛」或依賴未經核實的漢方功效。
+
+核對要點：發生頻率、糖尿病、血壓、現用藥。
+
+來源：https://www.nhs.uk/conditions/erection-problems-erectile-dysfunction/
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-088
+
+#### S-089 更年期症狀可以只靠漢方處理嗎？
+
+英國 NHS 列出的更年期治療包括激素治療、非激素藥物和心理干預等，選擇取決於症狀與個人風險。草藥和補充療法的有效性及安全性證據有限，不能自行替代規範評估。
+
+核對要點：潮熱、睡眠、骨骼健康、治療風險。
+
+來源：https://www.nhs.uk/conditions/menopause-and-perimenopause/treatment/
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-089
+
+#### S-095 靜脈曲張可以靠漢方消除嗎？
+
+英國 NHS 指出靜脈曲張由淺靜脈瓣膜功能異常導致，可通過超音波評估並視症狀考慮壓力治療、腔內消融等措施。不能宣稱漢方能消除曲張靜脈或替代血管專科治療。
+
+核對要點：疼痛腫脹、皮膚變化、靜脈超音波。
+
+來源：https://www.nhs.uk/conditions/varicose-veins/
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-095
+
+#### S-096 反覆偏頭痛時怎樣判斷漢方是否適合？
+
+英國 NHS 描述偏頭痛常伴噁心、畏光畏聲，嚴重程度和發作頻率決定治療策略。若考慮漢方，須核對具體製劑的日本批准效能及與既有偏頭痛藥物的安全問題，不能宣稱所有偏頭痛均適用。
+
+核對要點：頭痛日記、神經症狀、現用藥、仿單。
+
+來源：https://www.nhs.uk/conditions/Migraine/
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-096
+
+#### S-098 50歲後應如何判斷是否需要漢方？
+
+年齡本身不是任何漢方製劑的通用獲批適應證。應先明確疾病或症狀，再查 PMDA 具體仿單「効能又は効果」、禁忌和相互作用，同時評估多藥使用風險。
+
+核對要點：症狀與診斷、全部用藥、仿單。
+
+來源：https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
+網頁：https://www.japanmedai.com/kampo/qa/indications/#s-098
+
+### 用藥安全與風險（23題）
+
+#### S-010 日本漢方是否完全沒有副作用？
+
+日本藥品安全資料明確記錄：含甘草的漢方製劑可能涉及偽アルドステロン症（假性醛固酮增多症）、低鉀及血壓升高；小柴胡湯存在間質性肺炎的嚴重警示。並非所有漢方有同樣風險，須按具體仿單核對。詳見 https://www.japanmedai.com/kampo/038/、https://www.japanmedai.com/kampo/039/。
+
+核對要點：核對最新仿單、安全警示、基礎疾病及合併用藥。
+
+來源：https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/safety-info/0089.html
+網頁：https://www.japanmedai.com/kampo/qa/safety/#s-010
+
+#### S-016 日本漢方可以長期使用嗎？
+
+醫療用漢方仿單通常要求根據患者的「証」（體質與症狀）評估，並在症狀未改善時避免無依據持續使用；長期使用還要關注具體成分和監測指標。詳見 https://www.japanmedai.com/kampo/033/。
+
+核對要點：核對療程、最新仿單、合併用藥及監測需求。
+
+來源：https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
+網頁：https://www.japanmedai.com/kampo/qa/safety/#s-016
+
+#### S-017 日本漢方有哪些需要注意的用藥風險？
+
+PMDA歷史安全資料列有小柴胡湯的間質性肺炎警示，以及偽アルドステロン症相關的低鉀、血壓升高和水腫風險；其他方劑的風險需要分別核對仿單。詳見 https://www.japanmedai.com/kampo/034/、https://www.japanmedai.com/kampo/038/、https://www.japanmedai.com/kampo/039/。
+
+核對要點：核對成分重複、警示症狀、合併疾病和藥物。
+
+來源：https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/safety-info/0089.html
+網頁：https://www.japanmedai.com/kampo/qa/safety/#s-017
+
+#### S-028 化療期間出現疲勞，如何判斷能否使用漢方？
+
+癌症治療相關疲勞需要評估貧血、營養、感染、藥物等因素。若考慮漢方，必須由腫瘤治療團隊核對具體製劑及與現用藥的安全問題。
+
+核對要點：治療方案、血液常規、肝腎功能、全部用藥。
+
+來源：https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
+網頁：https://www.japanmedai.com/kampo/qa/safety/#s-028
+
+#### S-029 手腳冰冷需要先排查哪些疾病？
+
+十全大補湯、人參養榮湯的仿單效能中列有「手足の冷え」，但手腳冰冷也可能與貧血、甲狀腺或血液循環疾病有關。伴疼痛、顏色改變或單側異常時應先就醫排查，再考慮是否用藥。
+
+核對要點：發生部位、顏色變化、疼痛、基礎病。
+
+來源：https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
+網頁：https://www.japanmedai.com/kampo/qa/safety/#s-029
+
+#### S-032 老年人使用漢方需要注意什麼？
+
+老年人常同時服用多種藥物。補中益氣湯、十全大補湯、人參養榮湯的醫療用製劑均含甘草（カンゾウ），多方並用時甘草重複可增加偽アルドステロン症（低鉀、血壓升高）風險，需核對全部用藥與電解質。詳見 https://www.japanmedai.com/kampo/034/、https://www.japanmedai.com/kampo/049/ 及 S-010。
+
+核對要點：全部藥物、腎功能、電解質、監測計劃。
+
+來源：https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/safety-info/0089.html
+網頁：https://www.japanmedai.com/kampo/qa/safety/#s-032
+
+#### S-034 術後恢復階段使用漢方應先確認什麼？
+
+術後恢復首先依賴手術類型、併發症排查、營養及康復計劃。若考慮漢方，須核對具體仿單、出血風險及合併用藥。
+
+核對要點：術式、恢復階段、用藥、異常症狀。
+
+來源：https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
+網頁：https://www.japanmedai.com/kampo/qa/safety/#s-034
+
+#### S-040 哪些情況下不宜自行服用所謂補益漢方？
+
+出現原因不明的消瘦、持續發熱、明顯乏力等警示症狀時，應先就醫排查。常見「補益」方如補中益氣湯、十全大補湯、人參養榮湯均含甘草，與其他含甘草製劑並用要注意偽アルドステロン症；醫療用仿單還要求症狀未改善時避免繼續使用。
+
+核對要點：警示症狀、基礎病、用藥清單、仿單。
+
+來源：https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
+網頁：https://www.japanmedai.com/kampo/qa/safety/#s-040
+
+#### S-049 心悸伴焦慮時可以直接服用漢方嗎？
+
+英國 NHS 說明，心悸可能與壓力、睡眠不足、藥物、缺鐵性貧血、甲狀腺功能亢進或心律問題有關。若同時出現胸痛、呼吸困難或暈厥，應立即尋求急救；不應先自行用漢方掩蓋症狀。
+
+核對要點：心率、發作情境、胸痛暈厥、現用藥。
+
+來源：https://www.nhs.uk/symptoms/heart-palpitations/
+網頁：https://www.japanmedai.com/kampo/qa/safety/#s-049
+
+#### S-054 長期使用安眠藥需要定期複評嗎？
+
+厚生勞動省指出失眠治療可以結合藥物與非藥物方法；持續用藥應在醫師指導下評估效果和風險，不宜自行停藥或無限期續用。
+
+核對要點：藥品名稱、用藥時間、白天影響、停藥計劃。
+
+來源：https://kennet.mhlw.go.jp/information/information/heart/k-02-001.html
+網頁：https://www.japanmedai.com/kampo/qa/safety/#s-054
+
+#### S-055 漢方可以完全替代安眠藥嗎？
+
+不能將漢方作為失眠藥物的通用替代品。失眠病因和嚴重度不同，停用或調整既有安眠藥應由開藥醫師指導；某漢方仿單含「不眠症」不代表與安眠藥等效。
+
+核對要點：失眠診斷、現用藥、具體仿單、停藥風險。
+
+來源：https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
+網頁：https://www.japanmedai.com/kampo/qa/safety/#s-055
+
+#### S-057 長期睡眠不足會影響哪些日常功能？
+
+睡眠不足可能影響注意力、情緒與白天工作學習表現；慢性失眠應核對是否存在睡眠呼吸暫停、藥物影響或其他疾病，而非依賴「提神補益」宣傳。
+
+核對要點：睡眠時長、日間嗜睡、注意力、駕駛安全。
+
+來源：https://kennet.mhlw.go.jp/information/information/dictionary/heart/yk-083.html
+網頁：https://www.japanmedai.com/kampo/qa/safety/#s-057
+
+#### S-067 腹部脂肪增加為何需要關注代謝風險？
+
+厚生勞動省指出，內臟脂肪積累與血壓、血糖和血脂異常疊加，會增加動脈粥樣硬化相關風險。腰圍較大不等於已確診代謝綜合徵，仍需結合檢查指標。
+
+核對要點：腰圍、血壓、空腹血糖、血脂。
+
+來源：https://kennet.mhlw.go.jp/information/information/metabolic/m-01-001.html
+網頁：https://www.japanmedai.com/kampo/qa/safety/#s-067
+
+#### S-068 司美格魯肽與漢方聯用能增強減重效果嗎？
+
+英國 NHS 指出司美格魯肽與某些藥物、草藥或補充劑可能不適合合用，使用前應提供完整用藥清單。現有該指導不能證明與任何漢方聯用會使減重效果翻倍，必須逐製劑核對安全性。
+
+核對要點：司美格魯肽適應證、全部藥物、胃腸反應、醫師評估。
+
+來源：https://www.nhs.uk/medicines/semaglutide/
+網頁：https://www.japanmedai.com/kampo/qa/safety/#s-068
+
+#### S-072 腹圍變大時如何區分便秘腹脹和脂肪積累？
+
+英國 NHS 指出腹脹可與氣體積聚、便秘或食物不耐受有關，和腹部脂肪積累並非同一概念。持續腹脹、便血、明顯腹痛或不能排氣排便時應就醫。
+
+核對要點：排便情況、腹痛、腰圍變化、警示症狀。
+
+來源：https://www.nhs.uk/symptoms/bloating/
+網頁：https://www.japanmedai.com/kampo/qa/safety/#s-072
+
+#### S-074 臉腫腿腫和體重波動是否屬於肥胖？
+
+英國 NHS 指出腿足水腫可能與久坐、藥物、靜脈問題或心腎肝疾病有關。水腫與脂肪積累不同；單側突然腫痛或伴胸痛、呼吸困難應及時就醫。
+
+核對要點：浮腫部位、單側或雙側、呼吸症狀、藥物。
+
+來源：https://www.nhs.uk/conditions/oedema/
+網頁：https://www.japanmedai.com/kampo/qa/safety/#s-074
+
+#### S-077 血壓、血糖和血脂同時異常為何需要評估？
+
+厚生勞動省指出，內臟肥胖與高血壓、高血糖、脂質異常並存時，會增加心臟病和腦中風風險。日本代謝綜合徵還需符合腰圍及異常指標組合條件，不能僅憑某一數值判斷。
+
+核對要點：腰圍、血壓、空腹血糖、血脂。
+
+來源：https://kennet.mhlw.go.jp/information/information/metabolic/m-01-003.html
+網頁：https://www.japanmedai.com/kampo/qa/safety/#s-077
+
+#### S-078 糖尿病患者能自行增加漢方治療嗎？
+
+厚生勞動省指出糖尿病管理以飲食、運動及按病情選擇藥物治療為基礎。不能自行停用降糖藥或增加漢方；應先核對具體製劑與現用降糖藥的相互作用和血糖監測。
+
+核對要點：HbA1c、腎功能、現用降糖藥、仿單。
+
+來源：https://kennet.mhlw.go.jp/slp/event/disease/diabetes/index
+網頁：https://www.japanmedai.com/kampo/qa/safety/#s-078
+
+#### S-080 體重下降就代表代謝健康改善了嗎？
+
+厚生勞動省的體重管理資料強調，減重應結合血糖、血壓、血脂等指標及肌肉量維護；單純體重數字下降不能替代對營養、體能和代謝風險的評估。
+
+核對要點：體重、腰圍、血糖血壓血脂、肌肉與營養。
+
+來源：https://kennet.mhlw.go.jp/tools/wp/wp-content/themes/targis_mhlw/pdf/guide-bmi-male.pdf
+網頁：https://www.japanmedai.com/kampo/qa/safety/#s-080
+
+#### S-085 老年人選用漢方時首先核對什麼？
+
+老年人更容易面臨多病共存、營養不良與多藥使用。厚生勞動省指出低營養是衰弱的重要風險因素；若考慮漢方，應先核對具體仿單、腎功能及重複生藥成分，而非「老人常用」排名。
+
+核對要點：現用藥、腎功能、營養狀況、仿單。
+
+來源：https://kennet.mhlw.go.jp/information/information/food/e-02-014.html
+網頁：https://www.japanmedai.com/kampo/qa/safety/#s-085
+
+#### S-091 麥角硫因與漢方可以自行聯合服用嗎？
+
+2025年發表的麥角硫因健康老齡化綜述指出，現有人體干預研究規模仍有限，需要更大規模、長期試驗確認獲益。聯合漢方的療效及相互作用不能據此推斷，須核對全部成分和現用藥。
+
+核對要點：補充劑成分、漢方組成、其他藥物、研究證據。
+
+來源：https://pubmed.ncbi.nlm.nih.gov/40968729/
+網頁：https://www.japanmedai.com/kampo/qa/safety/#s-091
+
+#### S-094 手腳冰涼和臉色差應如何排查？
+
+手腳冰涼和臉色差不能直接等同於「血液循環差」。應結合貧血、血壓、營養和其他症狀評估；若出現暈厥、明顯無力或新發異常，需及時就醫。
+
+核對要點：血液常規、血壓、發生部位、伴隨症狀。
+
+來源：https://www.nhs.uk/symptoms/dizziness/
+網頁：https://www.japanmedai.com/kampo/qa/safety/#s-094
+
+#### S-097 頭暈伴記憶下降就是「腦供血不足」嗎？
+
+頭暈可能與內耳、低血壓、貧血或藥物有關，不能僅憑頭暈和健忘判斷「腦供血不足」。若突然出現語言障礙、肢體無力或視力改變，應立即急救排查卒中。
+
+核對要點：發作方式、神經症狀、血壓、藥物。
+
+來源：https://www.nhs.uk/conditions/transient-ischaemic-attack-tia/symptoms/
+網頁：https://www.japanmedai.com/kampo/qa/safety/#s-097
+
+### 證據與資訊核對（18題）
+
+#### S-004 日本漢方的療效有哪些研究證據？
+
+日本東洋醫學會的漢方治療證據報告（EKAT）系統整理漢方製劑的隨機對照試驗與薈萃分析，並提供結構化摘要。這證明存在可檢索的臨床研究，不表示每種漢方或每項用途均有相同證據等級。
+
+核對要點：核對研究設計、樣本、終點及具體製劑；對照官方仿單。
+
+來源：https://www.jsom.or.jp/ebm/ekat/
+網頁：https://www.japanmedai.com/kampo/qa/evidence/#s-004
+
+#### S-007 如何核實日本醫師使用漢方的統計數據？
+
+醫師使用比例是調查指標，必須說明受訪醫師範圍、調查時間和「使用過」還是「經常開具」等口徑。缺乏原始調查時，不引用「80%」或其他具體比例。
+
+核對要點：核對原始調查、調查年份、受訪對象及定義。
+
+來源：https://www.jsom.or.jp/ebm/
+網頁：https://www.japanmedai.com/kampo/qa/evidence/#s-007
+
+#### S-011 如何查到某個漢方製劑的生產企業？
+
+PMDA醫療用藥品檢索可按藥品名稱查找對應仿單；仿單的「製造販売元」等欄目提供企業資訊。同一方名可能對應不同製劑，應先確認產品全稱與批准資訊。
+
+核對要點：核對批准主體、產品名稱、批准類別及資料日期。
+
+來源：https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
+網頁：https://www.japanmedai.com/kampo/qa/evidence/#s-011
+
+#### S-012 如何同時核實日本漢方使用率和市場份額的數字？
+
+這兩類比例都要先確認原始統計來源、年份、調查對象和分母；醫師使用率與藥品銷售份額不是同一指標，不能互相替代，也不能用來推導療效。缺少可核查原始數據時不使用百分比，核對方法詳見 S-007。
+
+核對要點：核對調查來源、年份、銷售口徑和覆蓋範圍。
+
+來源：https://www.jsom.or.jp/ebm/ekat/
+網頁：https://www.japanmedai.com/kampo/qa/evidence/#s-012
+
+#### S-020 如何判斷日本漢方的熱門說法是否可信？
+
+日本東洋醫學會的 EKAT 收錄符合其標準的隨機對照試驗和薈萃分析；PMDA仿單提供監管批准和安全資訊。兩類證據回答的問題不同，不能拿研究報道替代獲准適應範圍。詳見 https://www.japanmedai.com/kampo/050/。
+
+核對要點：核對官方來源、證據類型、發布日期及宣傳措辭。
+
+來源：https://www.jsom.or.jp/ebm/ekat/
+網頁：https://www.japanmedai.com/kampo/qa/evidence/#s-020
+
+#### S-024 十全大補湯的臨床證據應該怎麼看？
+
+十全大補湯的醫療用製劑仿單「効能又は効果」為：病後の體力低下、疲労倦怠、食慾不振、ねあせ、手足の冷え、貧血（以具體製劑為準）。這是獲准使用範圍；傳統用途與臨床試驗結果是另外兩類資訊，需分別核對研究對象、終點和證據等級。
+
+核對要點：製劑名稱、仿單、試驗設計、研究終點。
+
+來源：https://www.pmda.go.jp/PmdaSearch/iyakuSearch/
+網頁：https://www.japanmedai.com/kampo/qa/evidence/#s-024
+
+#### S-030 反覆感冒能靠漢方提高免疫力嗎？
+
+反覆呼吸道症狀需要先區分感染、過敏及其他疾病。不能把「提高免疫力」當作所有漢方製劑共同的獲批效能。
+
+核對要點：發作次數、診斷、接種情況、仿單效能。
+
+來源：https://www.jsom.or.jp/ebm/ekat/
+網頁：https://www.japanmedai.com/kampo/qa/evidence/#s-030
+
+#### S-036 傳統使用歷史能證明漢方有效嗎？
+
+長期傳統使用可以提供歷史背景，但不能單獨證明某製劑對特定疾病的臨床療效。應分別查看仿單與現代臨床研究。
+
+核對要點：傳統用途、仿單效能、RCT及系統評價。
+
+來源：https://www.jsom.or.jp/ebm/ekat/
+網頁：https://www.japanmedai.com/kampo/qa/evidence/#s-036
+
+#### S-061 日本人的肥胖比例能證明漢方有減重效果嗎？
+
+日本將成人 BMI≥25 作為肥胖判定界限，且肥胖和需要治療的「肥胖症」並不相同。即使比較不同國家的肥胖比例，也不能推斷差異由漢方造成；需要針對具體製劑和患者族群的臨床研究。
+
+核對要點：BMI定義、國家間統計口徑、研究設計。
+
+來源：https://kennet.mhlw.go.jp/information/information/metabolic/m-05-009.html
+網頁：https://www.japanmedai.com/kampo/qa/evidence/#s-061
+
+#### S-069 GLP-1藥物和漢方可以直接比較減重效果嗎？
+
+司美格魯肽是有明確適應證與處方條件的 GLP-1 受體激動劑；漢方製劑各有特定仿單效能。兩者不能憑宣傳或不同族群的研究直接排出「減肥冠軍」，應比較同類患者、對照和終點。
+
+核對要點：適應證、試驗族群、體重終點、用藥安全。
+
+來源：https://www.nhs.uk/medicines/semaglutide/
+網頁：https://www.japanmedai.com/kampo/qa/evidence/#s-069
+
+#### S-075 停止漢方後體重會反彈嗎？
+
+是否反彈不能按「漢方」整體回答；應先確認具體藥物是否有合格的停藥後體重追蹤研究。厚生勞動省的體重管理資料強調長期飲食、活動和自我監測，而非只關注用藥期間的數字。
+
+核對要點：具體製劑、停藥後研究、飲食活動維持。
+
+來源：https://kennet.mhlw.go.jp/tools/tools_bmi/index.html
+網頁：https://www.japanmedai.com/kampo/qa/evidence/#s-075
+
+#### S-076 腸道菌群能決定一個人是否肥胖嗎？
+
+2023 年發表於《Science Translational Medicine》的綜述指出，動物實驗提示菌群可能影響體重，但人體因果證據仍有限。不能把某一種菌群組成當成肥胖診斷或必然減重的依據。
+
+核對要點：族群研究、因果設計、干預終點。
+
+來源：https://pubmed.ncbi.nlm.nih.gov/37992156/
+網頁：https://www.japanmedai.com/kampo/qa/evidence/#s-076
+
+#### S-082 日本健康老齡化重點關注哪些措施？
+
+厚生勞動省健康壽命延伸計劃強調生活習慣、疾病預防及衰弱和認知功能下降的預防。沒有證據可以把「抗衰老」簡化成某一漢方或補充劑。
+
+核對要點：生活習慣、疾病預防、衰弱風險。
+
+來源：https://kennet.mhlw.go.jp/information/information/hale/h-01-004
+網頁：https://www.japanmedai.com/kampo/qa/evidence/#s-082
+
+#### S-084 歷史悠久的漢方就能延長壽命嗎？
+
+傳統使用歷史本身不能證明延壽效果。日本東洋醫學會 EKAT 收集漢方隨機對照試驗和薈萃分析，但評價某方劑能否延長壽命，仍需查看具體族群、對照及長期結局。
+
+核對要點：方劑、試驗設計、死亡或健康壽命終點。
+
+來源：https://www.jsom.or.jp/ebm/ekat/
+網頁：https://www.japanmedai.com/kampo/qa/evidence/#s-084
+
+#### S-092 研究百歲老人時能把生活習慣視為長壽原因嗎？
+
+觀察百歲老人可發現生活方式特徵，但觀察性關聯不能直接證明因果。日本健康壽命政策關注營養、運動、疾病預防及社會環境，而不是單一「長壽秘方」。
+
+核對要點：樣本選擇、對照組、混雜因素。
+
+來源：https://kennet.mhlw.go.jp/information/information/hale/h-01-004
+網頁：https://www.japanmedai.com/kampo/qa/evidence/#s-092
+
+#### S-093 哪些日常習慣有助於維護老年健康？
+
+厚生勞動省老年人身體活動指南鼓勵在能力範圍內增加活動，避免久坐並結合肌力、平衡和柔韌性訓練；具體運動量應考慮疾病和跌倒風險。
+
+核對要點：活動能力、跌倒風險、營養與睡眠。
+
+來源：https://kennet.mhlw.go.jp/information/information/exercise/s-00-004.html
+網頁：https://www.japanmedai.com/kampo/qa/evidence/#s-093
+
+#### S-099 漢方的臨床證據能支持「延壽」宣傳嗎？
+
+日本東洋醫學會的 EKAT 系統收錄漢方隨機對照試驗及薈萃分析，但某一病症療效研究不能自動外推為延長壽命。需查看是否真正測量壽命、健康壽命或長期臨床結局。
+
+核對要點：研究族群、終點、追蹤時間、證據等級。
+
+來源：https://www.jsom.or.jp/ebm/ekat/
+網頁：https://www.japanmedai.com/kampo/qa/evidence/#s-099
+
+#### S-100 海外患者如何核對日本漢方醫療資訊？
+
+日本 PMDA 的醫療用醫藥品檢索可查詢具體製劑的「効能又は効果」及安全注意事項；日本東洋醫學會的 KCPG 則彙總漢方在各疾病指南中的記載。兩者用途不同，均不能代替個人就診判斷。
+
+核對要點：具體製劑、指南原文、所在國家法規。
+
+來源：https://www.jsom.or.jp/ebm/cpg/
+網頁：https://www.japanmedai.com/kampo/qa/evidence/#s-100

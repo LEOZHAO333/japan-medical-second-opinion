@@ -37,6 +37,8 @@ def pages():
     for d in sorted((ROOT / "kampo").iterdir()):
         if re.fullmatch(r"\d{3}", d.name) and indexable(f"kampo/{d.name}/index.html"):
             out.append((f"/kampo/{d.name}/", f"/kampo/zh-tw/{d.name}/", "kampo/sitemap.xml"))
+    # 2026-12-28 Leo：繁体汉方首页与简体首页、内容页显示一致 -> 由简体首页转换（台湾向文章与官方查证入口另行插入）
+    out.append(("/kampo/", "/kampo/zh-tw/", "kampo/sitemap.xml"))
     out.append(("/kampo/qa/", "/zh-hant/kampo-qa/", "sitemap.xml"))
     out.append(("/second-opinion/", "/zh-hant/second-opinion/", "sitemap.xml"))
     out.append(("/second-opinion/topics/", "/zh-hant/second-opinion-topics/", "sitemap.xml"))
@@ -129,18 +131,24 @@ def main():
         assert not bad, (t, bad)
         edits[t.strip("/") + "/index.html"] = out
         edit(sm, lambda x, t=t: sync_sitemap(x, t, "2026-12-27" if t.startswith("/zh-hant/guide/") else LASTMOD))
-        if t.startswith("/kampo/zh-tw/"):
+        if t.startswith("/kampo/zh-tw/") and t != "/kampo/zh-tw/":
             kampo_items.append((t, title_of(out)))
 
     n_kampo = len(kampo_items)
     n_so = sum(1 for _, t, _ in plist if t.startswith("/zh-hant/second-opinion-topics/") and t.count("/") == 4)
     n_drug = sum(1 for _, t, _ in plist if t.startswith("/zh-hant/guide/"))
     # list on the hand-written /kampo/zh-tw/ hub
-    klist = ('<section><h2>日本漢方文章（繁體版，共' + str(n_kampo) + '篇）</h2><ul>'
-             + "".join(f'<li><a href="{t}">{n}</a></li>' for t, n in kampo_items) + "</ul></section>")
+    tw_only = [(f"/kampo/zh-tw/{d.name}/", title_of((d / "index.html").read_text(encoding="utf-8")))
+               for d in sorted((ROOT / "kampo/zh-tw").iterdir())
+               if re.fullmatch(r"\d{3}", d.name) and not (ROOT / "kampo" / d.name / "index.html").exists()]
+    li = lambda rows: "".join(f'<li><a href="{t}">{n}</a></li>' for t, n in rows)
+    klist = ('<section class="section"><div class="wrap"><span class="kicker">TAIWAN</span><h2>臺灣讀者專文</h2><ul>' + li(tw_only)
+             + '</ul><h2>官方查證入口</h2><ul><li><a href="https://www.pmda.go.jp/PmdaSearch/iyakuSearch/">日本PMDA醫療用醫藥品檢索</a></li>'
+             '<li><a href="https://www.mhlw.go.jp/">日本厚生勞動省</a></li><li><a href="https://www.fda.gov.tw/">臺灣食品藥物管理署</a></li></ul>'
+             '</div></section>')
 
     def before_ofc(x, full):
-        i = x.find("<section><h2>官方查證入口")
+        i = x.find('<footer class="footer">')
         return x[:i] + full + x[i:]
     edit("kampo/zh-tw/index.html", lambda x: marker_sync(x, "hant-twins", klist, before_ofc))
     # links on /zh-hant/
@@ -182,3 +190,7 @@ def main():
 
 if __name__ == "__main__":
     main()
+    # Kampo AI indexes (/kampo/llms*.txt, /kampo/zh-tw/llms*.txt) list the Traditional twins, so keep them in step
+    import subprocess
+    subprocess.run([sys.executable, str(ROOT / "scripts/build_kampo_llms.py")] + (["--check"] if "--check" in sys.argv else []),
+                   check=True)
