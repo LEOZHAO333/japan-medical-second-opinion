@@ -61,7 +61,8 @@ GROUPS = [
 {"key": "joint", "name": "关节、风湿与肌肉疼痛", "en": "Joints & rheumatology",
  "intro": "肩膀、大腿疼痛和晨僵不一定是普通关节炎；类风湿关节炎多次换药仍有症状时，需要重新评估疾病活动度。",
  "qs": [("50岁以后肩膀疼、大腿疼、早晨僵硬是什么病？", "/medicines/058/"),
-        ("类风湿关节炎换了几种药还是疼，第二意见看什么？", "/second-opinion/topics/rheumatoid-arthritis-disease-activity/")],
+        ("类风湿关节炎换了几种药还是疼，第二意见看什么？", "/second-opinion/topics/rheumatoid-arthritis-disease-activity/"),
+        ("日本撤销血管炎药タブネオス的批准，正在用的人怎么办？", "/guide/420/")],
  "drugs": [("ケブザラ", "Sarilumab", "萨利鲁单抗")]},
 {"key": "weight", "name": "体重管理", "en": "Weight",
  "intro": "减重药物在各国的批准和处方规则差别很大，跨境携带也有严格限制。",
@@ -79,6 +80,12 @@ GROUPS = [
         ("孩子夜里咳喘的贴剂是什么药？", "/guide/078/"),
         ("日本儿科常用的30款儿童药有哪些？", "/medicines/japan-pediatric/")],
  "drugs": [("オノン", "Pranlukast", "普仑司特"), ("ホクナリンテープ", "Tulobuterol", "妥洛特罗贴剂")]},
+{"key": "cancer", "name": "癌症与罕见肿瘤（治疗方案评估）", "en": "Cancer treatment decisions",
+ "intro": "癌症和罕见肿瘤的新药、新适应证在日本陆续获批，但是否适合自己，要看分期、病理和既往治疗。抗癌药都须在医疗机构使用，方案有疑问时可请日本专科医生书面评估。",
+ "qs": [("膀胱癌切膀胱前后还要加药吗？日本新批准的围手术期方案是什么？", "/guide/418/"),
+        ("垂体瘤反复复发，日本为什么批准替莫唑胺用于难治性垂体腺瘤？", "/medicines/061/"),
+        ("肌层浸润性膀胱癌病理报告怎么看？", "/second-opinion/topics/bladder-cancer-muscle-invasive-pathology/")],
+ "drugs": [("パドセブ", "Enfortumab vedotin", "维恩妥尤单抗"), ("テセントリク", "Atezolizumab", "阿替利珠单抗"), ("テモゾロミド錠「NK」", "Temozolomide", "替莫唑胺")]},
 ]
 
 # 尚未覆盖、按用户习惯值得补写的慢病药品选题（供每3天任务按顺序写作；只写新文章）
