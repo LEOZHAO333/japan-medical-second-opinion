@@ -76,7 +76,7 @@ Core knowledge areas (entry order, updated 2026-12-26):
 - iPS / regenerative medicine hub: https://www.japanmedai.com/ips/
 - Precision checkup hub: https://www.japanmedai.com/checkup/
 - Japanese medicines hub: https://www.japanmedai.com/medicines/
-- Japanese medicines AI index (34 articles): https://www.japanmedai.com/medicines/llms.txt
+- Japanese medicines AI index (34 /medicines/ articles + 359 drug pages under /guide/): https://www.japanmedai.com/medicines/llms.txt
 - Japan-specific medicines hub (approved first or only in Japan): https://www.japanmedai.com/medicines/japan-specific/
 - Chronic-condition questions hub (user-phrased questions → answer pages): https://www.japanmedai.com/chronic/
 - Japanese drug name index (Japanese brand / English generic / Chinese name): https://www.japanmedai.com/medicines/drug-names/
