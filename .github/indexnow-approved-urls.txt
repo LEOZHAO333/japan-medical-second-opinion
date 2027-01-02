@@ -1796,3 +1796,7 @@ https://www.japanmedai.com/guide/433/
 https://www.japanmedai.com/zh-hant/guide/431/
 # 2027-01-02 Founder 同意：特应性皮炎获批药物一览 /guide/434/（合并即通知）
 https://www.japanmedai.com/guide/434/
+# 2027-01-02 Founder 同意：药物一览 /guide/435/–437/（偏头痛、阿尔茨海默病、减重，合并即通知）
+https://www.japanmedai.com/guide/435/
+https://www.japanmedai.com/guide/436/
+https://www.japanmedai.com/guide/437/
