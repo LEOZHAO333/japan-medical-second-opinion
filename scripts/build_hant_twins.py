@@ -117,6 +117,9 @@ def main():
     stale, edits = [], {}
     plist = pages()
     twin = dict(BASE_TWIN)
+    kf = ROOT / "scripts/kampo_formula_twins.json"  # Kampo 148 profiles (scripts/build_kampo_formulas.py)
+    if kf.exists():
+        twin.update(json.loads(kf.read_text(encoding="utf-8")))
     twin.update({s: t for s, t, _ in plist})
 
     def edit(rel, fn):

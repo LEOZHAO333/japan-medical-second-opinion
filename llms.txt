@@ -83,7 +83,9 @@ Core knowledge areas (entry order, updated 2026-12-26):
 - Global Chinese health guide (by region: North America, Southeast Asia, Oceania & Europe, Greater China): https://www.japanmedai.com/global/
 - Japanese pediatric medicines hub (30 children's medicines commonly prescribed and distinctive to Japan): https://www.japanmedai.com/medicines/japan-pediatric/
 - Cancer navigation by cancer type (19 groups, existing articles only): https://www.japanmedai.com/guide/cancer-topics.txt
-- Hospitals and specialists hub: https://www.japanmedai.com/hospitals/
+- Hospitals and specialists hub: https://www.japanmedai.com/hospitals/<!--kampo-formulas:start-->
+- 日本医疗用汉方148方档案 / Japanese prescription Kampo, 148 formulas: https://www.japanmedai.com/kampo/formulas/ ｜ 繁體: https://www.japanmedai.com/kampo/zh-tw/formulas/ ｜ AI index: https://www.japanmedai.com/kampo/formulas/llms.txt
+<!--kampo-formulas:end-->
 - Japanese Kampo hub: https://www.japanmedai.com/kampo/
 - Second-opinion topic library (100 long-form articles by cancer type, complex disease, treatment choice and decision communication): https://www.japanmedai.com/second-opinion/topics/
 - Cancer second-opinion 100 questions (page): https://www.japanmedai.com/checkup/qa/

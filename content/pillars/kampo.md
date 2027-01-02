@@ -55,6 +55,10 @@
  ],
  "directory": [
   {
+   "title": "日本医疗用汉方148方档案（每方一篇）",
+   "match": "^/kampo/formulas/$"
+  },
+  {
    "title": "汉方用药长文（具体方剂与场景）",
    "match": "^/kampo/0(5[1-9]|6[0-9]|7[0-9])/$"
   },
@@ -68,7 +72,7 @@
   },
   {
    "title": "繁体中文汉方内容",
-   "match": "^/kampo/zh-tw/"
+   "match": "^/kampo/zh-tw/(?!formulas/)"
   }
  ],
  "pharmacist_reviewed": "2026-11-14"
