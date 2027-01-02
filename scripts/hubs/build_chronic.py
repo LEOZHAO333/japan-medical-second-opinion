@@ -5,6 +5,7 @@ R0 = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, R0 + "scripts")
 from hant_tw import to_tw
 from chronic_data import GROUPS, QUEUE, DRUGS_EXTRA
+import chronic_season as SEASON
 from drug_index_data import AREAS, DRUGS as INDEX_EXTRA
 e = html.escape; U = "https://www.japanmedai.com"; D = "2026-12-26"
 EXTRA_TW = [("乙肝", "B肝"), ("丙肝", "C肝"), ("阿托品", "阿托平"), ("透析瘙痒", "透析搔癢"), ("瘙痒", "搔癢"), ("体重管理", "體重管理")]
@@ -91,14 +92,40 @@ def shell(lang, url, alt, title, desc, crumb, body, ld):
             f'<main class="article"><div class="crumb">{ch}</div><p class="langSwitch">{sw}</p><article>{body}</article></main>'
             f'<footer class="footer"><div class="wrap"><span class="footerBrand">JapanMed AI · 文腾株式会社 Bunto Co., Ltd.</span><br>{foot}</div></footer><script src="/assets/jmai-analytics.js"></script></body></html>')
 
+def season(lang, T0):
+    """顶部季节模块（内容见 chronic_season.py）。"""
+    S = SEASON
+    def T(s):
+        s = T0(s)
+        if lang != "cn":
+            for a, b in S.HT: s = s.replace(a, b)
+        return s
+    def L2(u): return L(lang, u) if lang != "cn" else u
+    h = f'<section class="panel season" id="{S.KEY}"><h2>{e(T(S.H2))}</h2><p><b>{e(T(S.LEAD))}</b></p>'
+    for sub, items in S.BLOCKS:
+        h += f'<h3>{e(T(sub))}</h3>'
+        for it in items:
+            if isinstance(it, tuple):
+                _, hd, rows = it
+                h += '<div class="tbl"><table><thead><tr>' + "".join(f'<th>{e(T(x))}</th>' for x in hd) + '</tr></thead><tbody>'
+                h += "".join('<tr>' + "".join(f'<td>{e(T(c))}</td>' for c in r) + '</tr>' for r in rows) + '</tbody></table></div>'
+            else:
+                h += f'<p>{e(T(it))}</p>'
+    h += f'<h3>{e(T("常见问题"))}</h3>' + "".join(f'<h4>{e(T(q))}</h4><p>{e(T(a))}</p>' for q, a in S.FAQ)
+    h += f'<h3>{e(T("延伸阅读"))}</h3><ul>' + "".join(f'<li><a href="{L2(u)}">{e(T(n))}</a></li>' for u, n in S.READ) + '</ul>'
+    h += f'<h3>{e(T("资料来源"))}</h3><ul class="drugs">' + "".join(f'<li><a href="{u}" rel="noopener">{e(T(n))}</a></li>' for n, u in S.SOURCES) + '</ul>'
+    h += f'<p class="drugs">{e(T("资料核对：" + S.REVIEWED + "。JapanMed AI 编辑部。本节为公共健康教育，不提供个人诊断、处方或药品交易。"))}</p></section>'
+    faq = [{"@type": "Question", "name": T(q), "acceptedAnswer": {"@type": "Answer", "text": T(a)}} for q, a in S.FAQ]
+    return h, faq
+
 def chronic(lang):
     T = (lambda s: s) if lang == "cn" else tw
     url = "/chronic/" if lang == "cn" else "/zh-hant/chronic/"
     alt = {"cn": "/chronic/", "ht": "/zh-hant/chronic/"}
     title = T("慢病问题导航：糖尿病、血脂、乙肝、肾病、胃病、过敏、眼病、神经痛等常见问题与日本药品")
     desc = T("按海外华人最常搜索的慢病问题整理：糖尿病、血脂异常、乙肝与肝病、慢性肾病与透析、胃病与便秘、过敏与湿疹、干眼青光眼与近视、神经痛与神经疾病、关节风湿、体重管理、更年期和儿童慢病。每个问题都链接到日本诊疗与药品说明页，附日文商品名、英文通用名和中文名对照。")
-    toc = "".join(f'<a href="#{g["key"]}">{e(T(g["name"]))}</a>' for g in GROUPS)
-    secs = ""; faq = []
+    toc = f'<a href="#{SEASON.KEY}"><b>{e(T(SEASON.NAV))}</b></a>' + "".join(f'<a href="#{g["key"]}">{e(T(g["name"]))}</a>' for g in GROUPS)
+    secs, faq = season(lang, T)
     for g in GROUPS:
         qs = "".join(f'<li><a href="{u}">{e(T(q))}</a></li>' for q, u in g["qs"])
         drugs = "；".join(f'{jp}（{en}，{T(cn)}）' for jp, en, cn in g["drugs"])
@@ -107,7 +134,7 @@ def chronic(lang):
     lead = T("这一页按“用户真正会怎么问”来整理慢病问题。每个问题都对应一篇已经发布的说明页，介绍的是日本的批准状态、日本说明书和公开证据，不构成用药建议。药名统一用日文商品名加英文通用名，方便您在日本医院、药局或搜索时核对。")
     tail = f'<section class="panel"><h2>{e(T("找不到您的问题？"))}</h2><p>{e(T("可以查看"))}<a href="/medicines/drug-names/" >{e(T("日本药品名称对照表"))}</a>{e(T("，或按地区查看"))}<a href="/global/">{e(T("全球华人健康导航"))}</a>{e(T("。对日本用药有疑问，或需要日本专家意见时，可通过"))}<a href="/second-opinion/">{e(T("日本专家第二意见"))}</a>{e(T("、微信 Japanyao111 或邮件 wenteng33333@gmail.com 咨询。本站不提供药品价格、代购或邮寄服务。"))}</p></section>'
     body = f'<header><span class="kicker">CHRONIC CONDITIONS</span><h1>{e(title)}</h1><p class="lead">{e(lead)}</p></header><nav class="toc">{toc}</nav>{secs}{tail}'
-    ld = [{"@context": "https://schema.org", "@type": "MedicalWebPage", "name": title, "description": desc, "url": U + url, "inLanguage": "zh-CN" if lang == "cn" else "zh-Hant", "datePublished": D, "dateModified": D, "lastReviewed": D, "publisher": {"@type": "Organization", "name": "JapanMed AI｜Bunto Co., Ltd.", "url": U + "/"}},
+    ld = [{"@context": "https://schema.org", "@type": "MedicalWebPage", "name": title, "description": desc, "url": U + url, "inLanguage": "zh-CN" if lang == "cn" else "zh-Hant", "datePublished": D, "dateModified": SEASON.REVIEWED, "lastReviewed": SEASON.REVIEWED, "publisher": {"@type": "Organization", "name": "JapanMed AI｜Bunto Co., Ltd.", "url": U + "/"}},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": faq}]
     crumb = [("/" if lang == "cn" else "/zh-hant/", T("首页")), (url, T("慢病问题导航"))]
     return url, shell(lang, url, alt, title, desc, crumb, body, ld)
