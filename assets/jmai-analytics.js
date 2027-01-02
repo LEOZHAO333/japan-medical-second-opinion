@@ -241,7 +241,7 @@
     }
   }
 
-  async function copyWechat(button) {
+  async function copyWechat(button, inModal) {
     let copied = false;
     try {
       await navigator.clipboard.writeText(WECHAT_ID);
@@ -266,20 +266,28 @@
 
     const head = (copied ? T.copied : T.manual) + WECHAT_ID + (LANG.indexOf("en") === 0 ? ". " : "。");
     const urlCode = getContentCode();
+    if (inModal) {
+      // 2026-12-31 fix: the popup already shows the optional note; never open a second layer over/under it.
+      trackWechat(urlCode || "官网", !!urlCode, copied ? "copy_success" : "copy_manual");
+      return;
+    }
     if (urlCode) {
       showToast(head + T.withCode + urlCode);
-      trackWechat(urlCode, true);
+      trackWechat(urlCode, true, copied ? "copy_success" : "copy_manual");
       return;
     }
     askForCode(function (entered) {
       showToast(head + T.withCode + (entered || T.site));
-      trackWechat(entered || "官网", false);
+      trackWechat(entered || "官网", false, copied ? "copy_success" : "copy_manual");
     });
   }
 
-  function trackWechat(code, fromUrl) {
+  /* wechat_click / email_click carry a fixed funnel_step so one click is never counted as several stages:
+     popup_open → copy_success | copy_manual (WeChat); popup_open → copy_email | mail_app (email).
+     None of these means a friend request was sent or accepted. Change date: 2027-01-02. */
+  function trackWechat(code, fromUrl, step) {
     const a = contactAnalytics();
-    if (a) a.track("wechat_click", { source_code: code, code_from_url: fromUrl });
+    if (a) a.track("wechat_click", { source_code: code, code_from_url: fromUrl, funnel_step: step });
   }
 
   /* Non-blocking in-page input (no prompt()/alert()). Finalizes once: on OK/Enter,
@@ -290,7 +298,7 @@
     const box = document.createElement("div");
     box.id = "jmaiCodeAsk";
     box.setAttribute("role", "dialog");
-    box.style.cssText = "position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:10002;width:min(92vw,420px);box-sizing:border-box;padding:14px;border-radius:16px;background:#fff;color:#10233f;border:1px solid #d9e7f5;box-shadow:0 14px 42px rgba(16,35,63,.24);font-size:15px;line-height:1.5";
+    box.style.cssText = "position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:10004;width:min(92vw,420px);box-sizing:border-box;padding:14px;border-radius:16px;background:#fff;color:#10233f;border:1px solid #d9e7f5;box-shadow:0 14px 42px rgba(16,35,63,.24);font-size:15px;line-height:1.5";
     const label = document.createElement("label");
     label.textContent = T.askTitle;
     label.style.cssText = "display:block;font-weight:700;margin-bottom:8px";
@@ -358,7 +366,8 @@
     if (!a) return;
 
     document.querySelectorAll('a[href^="mailto:"]').forEach(function (link) {
-      link.addEventListener("click", function () { a.track("email_click"); });
+      // Links turned into the email popup are counted there (funnel_step popup_open), not here.
+      link.addEventListener("click", function () { if (!link.dataset.kind) a.track("email_click", { funnel_step: "mail_app" }); });
     });
 
     document.querySelectorAll('a[href="/second-opinion/"],a[href^="/second-opinion/?"],a[href^="/second-opinion/#"]').forEach(function (link) {
@@ -376,7 +385,11 @@
     if (!(/^\/(?:bnct|checkup|ips|kampo|medicines|guide)\/\d{3}\/$/.test(P) ||
           /^\/(?:bnct|second-opinion|kampo|ips)\/guide\/$/.test(P) ||
           /^\/zh-hant\/(?:bnct|second-opinion|kampo|ips)-guide\/$/.test(P) ||
-          /^\/zh-hant\/(?:bnct|checkup|ips)-qa\/$/.test(P))) return;
+          /^\/zh-hant\/(?:bnct|checkup|ips)-qa\/$/.test(P) ||
+          // 2027-01-02: Traditional drug pages, Kampo zh-tw articles, Kampo 148 profiles and the drug/chronic entry pages
+          /^\/zh-hant\/guide\/\d{3}\/$/.test(P) || /^\/kampo\/zh-tw\/\d{3}\/$/.test(P) ||
+          /^\/kampo\/(?:zh-tw\/)?formulas\/(?:(?:tj|jp)-\d{3}\/)?$/.test(P) ||
+          /^\/(?:medicines\/drug-names|zh-hant\/drug-names|chronic|zh-hant\/chronic|medicines)\/$/.test(P))) return;
     const a = contactAnalytics();
     if (a) a.trackOnce("landing_view", {}, "numbered_article_view");
   }
@@ -389,15 +402,15 @@
   const C = LANG.indexOf("en") === 0 ? {
     wtitle: "Contact us on WeChat", wtip: "Scan the QR code with WeChat (on a phone, long-press it or save it), or search for the WeChat ID below.", wnoqr: "In WeChat, tap Add Contacts and search for this ID.", copyId: "Copy WeChat ID",
     etitle: "Contact us by email", etip: "Briefly describe your country or region and your question. We usually reply within 1–2 working days.", copyMail: "Copy email address", openMail: "Open email app", copiedMail: "✓ Email copied", close: "Close",
-    note: "In the friend-request note, please write: ", site: "website", subj: "Website inquiry", src: "Where did you hear about us (search / WeChat article / Zhihu / friend / other): ", region: "Country or region: ", ask: "My question: ", seen: "Page I was reading: "
+    note: "In the friend-request note, you may write: ", optional: " (optional; no medical details needed)", site: "website", subj: "Website inquiry", src: "Where did you hear about us (search / WeChat article / Zhihu / friend / other): ", region: "Country or region: ", ask: "My question: ", seen: "Page I was reading: "
   } : LANG.indexOf("zh-hant") === 0 ? {
     wtitle: "加微信詢問", wtip: "用微信掃描 QR Code（手機上可長按圖片辨識），或搜尋下方微信號加好友。", wnoqr: "打開微信 →「新增朋友」→ 搜尋下方微信號。", copyId: "複製微信號",
     etitle: "寄電子郵件詢問", etip: "請簡單說明所在國家或地區，以及想了解的問題。", copyMail: "複製電子郵件", openMail: "開啟郵件 App", copiedMail: "✓ 已複製", close: "關閉",
-    note: "加好友時，驗證訊息請寫：", site: "官網", subj: "官網詢問", src: "從哪裡知道我們（搜尋／公眾號／知乎／朋友介紹／其他）：", region: "所在國家或地區：", ask: "想了解的問題：", seen: "正在看的頁面："
+    note: "加好友時，驗證訊息可寫：", optional: "（可不填；不需要寫病情）", site: "官網", subj: "官網詢問", src: "從哪裡知道我們（搜尋／公眾號／知乎／朋友介紹／其他）：", region: "所在國家或地區：", ask: "想了解的問題：", seen: "正在看的頁面："
   } : {
     wtitle: "添加微信咨询", wtip: "用微信扫描二维码（手机上可长按图片识别），或搜索下方微信号添加好友。", wnoqr: "打开微信 →“添加朋友” → 搜索下方微信号。", copyId: "复制微信号",
     etitle: "发邮件咨询", etip: "请简单说明所在国家或地区，以及想了解的问题。", copyMail: "复制邮箱", openMail: "打开邮件应用", copiedMail: "✓ 已复制", close: "关闭",
-    note: "加好友时，验证消息请写：", site: "官网", subj: "官网咨询", src: "从哪里知道我们（搜索／公众号／知乎／朋友介绍／其他）：", region: "所在国家或地区：", ask: "想咨询的问题：", seen: "正在看的页面："
+    note: "加好友时，验证消息可写：", optional: "（可不填；不需要写病情）", site: "官网", subj: "官网咨询", src: "从哪里知道我们（搜索／公众号／知乎／朋友介绍／其他）：", region: "所在国家或地区：", ask: "想咨询的问题：", seen: "正在看的页面："
   };
 
   function contactStyles() {
@@ -418,25 +431,19 @@
     document.head.appendChild(s);
   }
 
-  /* 当前页面主题：药品页取结构化数据里的药名（中文名优先），其他页面不带 */
-  function pageTopic() {
-    try {
-      const s = document.querySelectorAll('script[type="application/ld+json"]');
-      for (let i = 0; i < s.length; i++) {
-        const d = JSON.parse(s[i].textContent); const list = Array.isArray(d) ? d : [d];
-        for (let j = 0; j < list.length; j++) {
-          const ab = list[j] && list[j].about;
-          if (ab && ab["@type"] === "Drug") return String(ab.alternateName || ab.name || "").slice(0, 24);
-        }
-      }
-    } catch (_) {}
-    return "";
+  /* 页面编号（用于来源归因，不含药名或病名）：/guide/411/ → G411，/kampo/042/ → K042，/kampo/formulas/tj-001/ → TJ-001 */
+  function pageCode() {
+    const p = location.pathname.replace(/^\/zh-hant/, "").replace(/^\/kampo\/zh-tw/, "/kampo");
+    let m = p.match(/^\/(guide|kampo|medicines|bnct|checkup|ips)\/(\d{3})\/$/);
+    if (m) return { guide: "G", kampo: "K", medicines: "M", bnct: "B", checkup: "C", ips: "I" }[m[1]] + m[2];
+    m = p.match(/^\/kampo\/formulas\/((?:tj|jp)-\d{3})\/$/);
+    return m ? m[1].toUpperCase() : "";
   }
 
   /* 邮件模板：主题带页面主题，正文请对方填写来源渠道 */
   function mailtoWithSource() {
-    const topic = pageTopic();
-    const subject = C.subj + (topic ? "｜" + topic : "");
+    const code = pageCode();
+    const subject = C.subj + (code ? "｜" + code : "");
     const body = C.seen + (document.title || "") + "\n" + location.origin + location.pathname + "\n\n" +
       C.src + "\n" + C.region + "\n" + C.ask + "\n";
     return "mailto:" + EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
@@ -458,11 +465,13 @@
       // 2026-12-27 Leo：新客户来源。验证消息自动带上“官网＋当前药名”，加好友时一眼看出从哪一页来
       const nt = document.createElement("p"); nt.className = "note";
       nt.append(document.createTextNode(C.note));
-      const nb = document.createElement("b"); nb.textContent = C.site + (pageTopic() ? " " + pageTopic() : ""); nt.appendChild(nb);
+      // 2026-12-31: optional, and only a page code (e.g. G411), never a drug name or diagnosis.
+      const nb = document.createElement("b"); nb.textContent = C.site + (pageCode() ? " " + pageCode() : ""); nt.appendChild(nb);
+      nt.append(document.createTextNode(C.optional));
       const img = document.createElement("img"); img.alt = "WeChat QR code Japanyao111"; img.src = QR;
       img.onerror = function () { img.remove(); tip.textContent = C.wnoqr; };
       const b = document.createElement("button"); b.type = "button"; b.textContent = C.copyId;
-      b.addEventListener("click", function () { copyWechat(b); });
+      b.addEventListener("click", function () { copyWechat(b, true); });
       row.appendChild(b);
       box.append(h, tip, img, val, nt, row);
     } else {
@@ -472,9 +481,10 @@
         let ok = false;
         try { await navigator.clipboard.writeText(EMAIL); ok = true; } catch (_) {}
         if (ok) { const o = b.textContent; b.textContent = C.copiedMail; setTimeout(function () { b.textContent = o; }, 1800); }
+        const t = contactAnalytics(); if (t) t.track("email_click", { funnel_step: ok ? "copy_email" : "copy_manual" });
       });
       const a = document.createElement("a"); a.href = mailtoWithSource(); a.className = "ghost"; a.textContent = C.openMail;
-      a.addEventListener("click", function () { const t = contactAnalytics(); if (t) t.track("email_click"); });
+      a.addEventListener("click", function () { const t = contactAnalytics(); if (t) t.track("email_click", { funnel_step: "mail_app" }); });
       row.append(b, a);
       box.append(h, tip, val, row);
     }
@@ -531,7 +541,8 @@
       const el = ev.target.closest && ev.target.closest('.jmaiChip,a[data-kind]');
       if (!el || el.closest("#jmaiContactModal")) return;
       ev.preventDefault();
-      if (el.dataset.kind === "wechat") { const t = contactAnalytics(); if (t) t.track("wechat_click", { source_code: "popup", code_from_url: false }); }
+      const t = contactAnalytics();
+      if (t) t.track(el.dataset.kind === "wechat" ? "wechat_click" : "email_click", { funnel_step: "popup_open" });
       openContactModal(el.dataset.kind === "wechat" ? "wechat" : "email");
     });
   }
