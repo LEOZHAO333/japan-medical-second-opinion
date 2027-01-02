@@ -136,7 +136,7 @@ Traditional Chinese versions for readers in Taiwan, Hong Kong and overseas. Each
 | Section | Hub | Content |
 |---|---|---|
 | Second opinion | https://www.japanmedai.com/second-opinion/ | guide + 100 topic articles (https://www.japanmedai.com/second-opinion/topics/) |
-| Decision guides | https://www.japanmedai.com/guide/ | 429 long-form articles (/guide/001/–/guide/395/, /guide/400/–/guide/433/) |
+| Decision guides | https://www.japanmedai.com/guide/ | 430 long-form articles (/guide/001/–/guide/395/, /guide/400/–/guide/434/) |
 | BNCT | https://www.japanmedai.com/bnct/ | 39 articles + glioblastoma page + guide + 100 QA |
 | iPS / regenerative medicine | https://www.japanmedai.com/ips/ | 22 articles + guide + 100 QA |
 | Precision checkup / cancer second opinion | https://www.japanmedai.com/checkup/ | 24 articles + 100 QA |
@@ -284,7 +284,7 @@ Common questions Chinese-speaking users ask about chronic conditions, each mappe
 - 乙肝与肝病 / Hepatitis B & liver: 乙肝表面抗原能转阴吗？日本乙肝新药是什么？ → https://www.japanmedai.com/medicines/051/；肝癌已经确诊，为什么还要看肝功能储备？ → https://www.japanmedai.com/second-opinion/topics/liver-cancer-reserve-function/；长期吃汉方会不会伤肝？ → https://www.japanmedai.com/kampo/039/
 - 慢性肾病与透析 / Kidney disease: 慢性肾病经常腿抽筋，能自己吃芍药甘草汤吗？ → https://www.japanmedai.com/kampo/054/；夜尿多、手脚麻木，牛车肾气丸要注意什么？ → https://www.japanmedai.com/kampo/046/
 - 胃病、反流与便秘 / Stomach & bowel: 胃痛反反复复，哪些情况要先做胃镜？ → https://www.japanmedai.com/kampo/069/；长期便秘靠含大黄的汉方，能一直吃吗？ → https://www.japanmedai.com/kampo/063/；胃口不好，六君子汤适合所有人吗？ → https://www.japanmedai.com/kampo/043/；胃癌术后分期和治疗建议不一致怎么办？ → https://www.japanmedai.com/second-opinion/topics/gastric-cancer-post-surgery-stage-review/
-- 过敏性鼻炎、荨麻疹与湿疹 / Allergy & skin: 花粉症能做脱敏治疗吗？日本舌下脱敏片是什么？ → https://www.japanmedai.com/guide/074/；尘螨过敏性鼻炎能做脱敏治疗吗？ → https://www.japanmedai.com/guide/087/；慢性荨麻疹总反复，日本新药适合哪些人？ → https://www.japanmedai.com/medicines/053/；特应性皮炎不想长期用激素，日本有什么药膏？ → https://www.japanmedai.com/guide/073/；非激素湿疹药膏有哪些，宝宝能用吗？ → https://www.japanmedai.com/guide/083/；日本抗过敏药アレロック是什么药？ → https://www.japanmedai.com/guide/089/
+- 过敏性鼻炎、荨麻疹与湿疹 / Allergy & skin: 花粉症能做脱敏治疗吗？日本舌下脱敏片是什么？ → https://www.japanmedai.com/guide/074/；尘螨过敏性鼻炎能做脱敏治疗吗？ → https://www.japanmedai.com/guide/087/；慢性荨麻疹总反复，日本新药适合哪些人？ → https://www.japanmedai.com/medicines/053/；日本批准了哪些特应性皮炎药？一张表看获批时间和适用年龄 → https://www.japanmedai.com/guide/434/；特应性皮炎不想长期用激素，日本有什么药膏？ → https://www.japanmedai.com/guide/073/；非激素湿疹药膏有哪些，宝宝能用吗？ → https://www.japanmedai.com/guide/083/；日本抗过敏药アレロック是什么药？ → https://www.japanmedai.com/guide/089/
 - 干眼、青光眼与近视 / Eyes: 干眼症只靠人工泪液不够怎么办？ → https://www.japanmedai.com/guide/065/；青光眼眼压降不下来，日本有什么眼药？ → https://www.japanmedai.com/guide/066/；孩子近视加深快，日本低浓度阿托品是什么？ → https://www.japanmedai.com/guide/059/；过敏性结膜炎一天只滴两次的眼药水是什么？ → https://www.japanmedai.com/guide/090/；眼压反复升高、角膜水肿，查出巨细胞病毒怎么办？ → https://www.japanmedai.com/guide/431/
 - 神经疾病与慢性疼痛 / Neurology & pain: 带状疱疹后神经痛、糖尿病神经痛日本用什么药？ → https://www.japanmedai.com/guide/068/；脊髓小脑变性走路不稳，日本有口服药吗？ → https://www.japanmedai.com/guide/067/；渐冻症为什么会用到高剂量甲钴胺？ → https://www.japanmedai.com/guide/064/；日本iPS帕金森治疗获批了，中国患者能申请吗？ → https://www.japanmedai.com/guide/054/；视神经炎反复发作，是多发性硬化、视神经脊髓炎还是MOG抗体病？ → https://www.japanmedai.com/guide/433/
 - 关节、风湿与肌肉疼痛 / Joints & rheumatology: 50岁以后肩膀疼、大腿疼、早晨僵硬是什么病？ → https://www.japanmedai.com/medicines/058/；类风湿关节炎换了几种药还是疼，第二意见看什么？ → https://www.japanmedai.com/second-opinion/topics/rheumatoid-arthritis-disease-activity/；日本撤销血管炎药タブネオス的批准，正在用的人怎么办？ → https://www.japanmedai.com/guide/420/
