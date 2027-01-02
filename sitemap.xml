@@ -339,10 +339,10 @@
   <url><loc>https://www.japanmedai.com/en/global/southeast-asia/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://www.japanmedai.com/en/global/oceania-europe/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://www.japanmedai.com/en/global/greater-china/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://www.japanmedai.com/chronic/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://www.japanmedai.com/zh-hant/chronic/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://www.japanmedai.com/medicines/drug-names/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://www.japanmedai.com/zh-hant/drug-names/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://www.japanmedai.com/chronic/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://www.japanmedai.com/zh-hant/chronic/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://www.japanmedai.com/medicines/drug-names/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://www.japanmedai.com/zh-hant/drug-names/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://www.japanmedai.com/tools/bnct-records/</loc><lastmod>2026-10-15</lastmod></url>
   <url><loc>https://www.japanmedai.com/tools/second-opinion-records/</loc><lastmod>2026-10-15</lastmod></url>
   <url><loc>https://www.japanmedai.com/tools/hospital-readiness/</loc><lastmod>2026-10-15</lastmod></url>
@@ -632,6 +632,9 @@
 <url><loc>https://www.japanmedai.com/guide/428/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://www.japanmedai.com/guide/429/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://www.japanmedai.com/guide/430/</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://www.japanmedai.com/guide/431/</loc><lastmod>2027-01-02</lastmod></url>
+<url><loc>https://www.japanmedai.com/guide/432/</loc><lastmod>2027-01-02</lastmod></url>
+<url><loc>https://www.japanmedai.com/guide/433/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://www.japanmedai.com/guide/254/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://www.japanmedai.com/guide/255/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://www.japanmedai.com/guide/256/</loc><lastmod>2026-12-27</lastmod></url>
@@ -1388,4 +1391,5 @@
   <url><loc>https://www.japanmedai.com/zh-hant/guide/393/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://www.japanmedai.com/zh-hant/guide/394/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://www.japanmedai.com/zh-hant/guide/395/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.japanmedai.com/zh-hant/guide/431/</loc><lastmod>2026-12-27</lastmod></url>
 </urlset>

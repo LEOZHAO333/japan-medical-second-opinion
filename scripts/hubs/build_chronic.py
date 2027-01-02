@@ -5,6 +5,8 @@ R0 = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, R0 + "scripts")
 from hant_tw import to_tw
 from chronic_data import GROUPS, QUEUE, DRUGS_EXTRA
+import chronic_season as SEASON
+sys.path.insert(0, R0 + "scripts"); from drug_consult_module import CONTROLLED
 from drug_index_data import AREAS, DRUGS as INDEX_EXTRA
 e = html.escape; U = "https://www.japanmedai.com"; D = "2026-12-26"
 EXTRA_TW = [("乙肝", "B肝"), ("丙肝", "C肝"), ("阿托品", "阿托平"), ("透析瘙痒", "透析搔癢"), ("瘙痒", "搔癢"), ("体重管理", "體重管理")]
@@ -55,6 +57,20 @@ AREA_OF = {"エドルミズ錠50mg": "抗癌与血液", "リジュセアミニ�
            "エザルミア": "抗癌与血液", "Hibsago": "胃肠与肝胆", "イムルリオ（Inluriyo）": "抗癌与血液", "Rhapsido": "皮肤", "マンジャロ／ゼップバウンド": "糖尿病",
            "オニバイド（Onivyde）": "抗癌与血液", "ツカイザ（Tukysa）": "抗癌与血液", "エパデールS900": "血脂", "ケブザラ": "疼痛与风湿",
            "サークリサ（Sarclisa）": "抗癌与血液", "イブトロジー": "抗癌与血液", "テモゾロミド錠「NK」": "抗癌与血液"}
+# 已核实的常用别名（中国等地区的同成分商品名）。只用于查找；剂型、规格与批准范围可能不同，页面上如实注明。
+ALIASES = {
+    "/guide/082/": ("速福达 速福達 xofluza 巴洛沙韦", "中国上市的同成分片剂商品名为速福达（Xofluza），剂型与日本颗粒剂不同"),
+    "/guide/240/": ("沃克 vocinti", "中国上市的同成分商品名为沃克（Vocinti）"),
+}
+def kampo_rows():
+    """日本医疗用汉方148方（content/kampo-formulas，独立类目，不计入药品数）——首页查找时作为第二组结果。"""
+    import glob
+    out = []
+    for f in sorted(glob.glob(R0 + "content/kampo-formulas/*.md")):
+        m = json.loads(re.match(r"<!--json\n(.*?)\n-->", open(f).read(), re.S).group(1))
+        out.append(m)
+    return sorted(out, key=lambda m: (m["id"][:2] != "TJ", m["id"]))
+
 def slug(en):
     return "d-" + re.sub(r"[^a-z0-9]+", "-", en.lower()).strip("-")[:48]
 def all_rows():
@@ -91,23 +107,51 @@ def shell(lang, url, alt, title, desc, crumb, body, ld):
             f'<main class="article"><div class="crumb">{ch}</div><p class="langSwitch">{sw}</p><article>{body}</article></main>'
             f'<footer class="footer"><div class="wrap"><span class="footerBrand">JapanMed AI · 文腾株式会社 Bunto Co., Ltd.</span><br>{foot}</div></footer><script src="/assets/jmai-analytics.js"></script></body></html>')
 
+def season(lang, T0):
+    """顶部季节模块（内容见 chronic_season.py）。"""
+    S = SEASON
+    def T(s):
+        s = T0(s)
+        if lang != "cn":
+            for a, b in S.HT: s = s.replace(a, b)
+        return s
+    def L2(u): return L(lang, u) if lang != "cn" else u
+    h = f'<section class="panel season" id="{S.KEY}"><h2>{e(T(S.H2))}</h2><p><b>{e(T(S.LEAD))}</b></p>'
+    for sub, items in S.BLOCKS:
+        h += f'<h3>{e(T(sub))}</h3>'
+        for it in items:
+            if isinstance(it, tuple):
+                _, hd, rows = it
+                h += '<div class="tbl"><table><thead><tr>' + "".join(f'<th>{e(T(x))}</th>' for x in hd) + '</tr></thead><tbody>'
+                h += "".join('<tr>' + "".join(f'<td>{e(T(c))}</td>' for c in r) + '</tr>' for r in rows) + '</tbody></table></div>'
+            else:
+                h += f'<p>{e(T(it))}</p>'
+    h += f'<h3>{e(T("常见问题"))}</h3>' + "".join(f'<h4>{e(T(q))}</h4><p>{e(T(a))}</p>' for q, a in S.FAQ)
+    h += f'<h3>{e(T("延伸阅读"))}</h3><ul>' + "".join(f'<li><a href="{L2(u)}">{e(T(n))}</a></li>' for u, n in S.READ) + '</ul>'
+    h += f'<h3>{e(T("资料来源"))}</h3><ul class="drugs">' + "".join(f'<li><a href="{u}" rel="noopener">{e(T(n))}</a></li>' for n, u in S.SOURCES) + '</ul>'
+    h += f'<p class="drugs">{e(T("资料核对：" + S.REVIEWED + "。JapanMed AI 编辑部。本节为公共健康教育，不提供个人诊断、处方或药品交易。"))}</p></section>'
+    faq = [{"@type": "Question", "name": T(q), "acceptedAnswer": {"@type": "Answer", "text": T(a)}} for q, a in S.FAQ]
+    return h, faq
+
 def chronic(lang):
     T = (lambda s: s) if lang == "cn" else tw
     url = "/chronic/" if lang == "cn" else "/zh-hant/chronic/"
     alt = {"cn": "/chronic/", "ht": "/zh-hant/chronic/"}
     title = T("慢病问题导航：糖尿病、血脂、乙肝、肾病、胃病、过敏、眼病、神经痛等常见问题与日本药品")
     desc = T("按海外华人最常搜索的慢病问题整理：糖尿病、血脂异常、乙肝与肝病、慢性肾病与透析、胃病与便秘、过敏与湿疹、干眼青光眼与近视、神经痛与神经疾病、关节风湿、体重管理、更年期和儿童慢病。每个问题都链接到日本诊疗与药品说明页，附日文商品名、英文通用名和中文名对照。")
-    toc = "".join(f'<a href="#{g["key"]}">{e(T(g["name"]))}</a>' for g in GROUPS)
-    secs = ""; faq = []
+    toc = f'<a href="#{SEASON.KEY}"><b>{e(T(SEASON.NAV))}</b></a>' + "".join(f'<a href="#{g["key"]}">{e(T(g["name"]))}</a>' for g in GROUPS)
+    secs, faq = season(lang, T)
     for g in GROUPS:
         qs = "".join(f'<li><a href="{u}">{e(T(q))}</a></li>' for q, u in g["qs"])
         drugs = "；".join(f'{jp}（{en}，{T(cn)}）' for jp, en, cn in g["drugs"])
-        secs += f'<section class="panel" id="{g["key"]}"><h2>{e(T(g["name"]))}</h2><p>{e(T(g["intro"]))}</p><h3>{e(T("常见问题"))}</h3><ul>{qs}</ul><p class="drugs">{e(T("相关日本药品名称："))}{e(drugs)}</p></section>'
+        dl = f'<p class="drugs">{e(T("相关日本药品名称："))}{e(drugs)}</p>' if drugs else ""
+        secs += f'<section class="panel" id="{g["key"]}"><h2>{e(T(g["name"]))}</h2><p>{e(T(g["intro"]))}</p><h3>{e(T("常见问题"))}</h3><ul>{qs}</ul>{dl}</section>'
+        if not drugs: continue
         faq.append({"@type": "Question", "name": T(f"{g['name']}方面，日本有哪些相关药品？"), "acceptedAnswer": {"@type": "Answer", "text": T(f"本站整理的{g['name']}相关日本药品包括：") + drugs + T("。药品是否适合，需要由医生根据诊断判断。")}})
     lead = T("这一页按“用户真正会怎么问”来整理慢病问题。每个问题都对应一篇已经发布的说明页，介绍的是日本的批准状态、日本说明书和公开证据，不构成用药建议。药名统一用日文商品名加英文通用名，方便您在日本医院、药局或搜索时核对。")
     tail = f'<section class="panel"><h2>{e(T("找不到您的问题？"))}</h2><p>{e(T("可以查看"))}<a href="/medicines/drug-names/" >{e(T("日本药品名称对照表"))}</a>{e(T("，或按地区查看"))}<a href="/global/">{e(T("全球华人健康导航"))}</a>{e(T("。对日本用药有疑问，或需要日本专家意见时，可通过"))}<a href="/second-opinion/">{e(T("日本专家第二意见"))}</a>{e(T("、微信 Japanyao111 或邮件 wenteng33333@gmail.com 咨询。本站不提供药品价格、代购或邮寄服务。"))}</p></section>'
     body = f'<header><span class="kicker">CHRONIC CONDITIONS</span><h1>{e(title)}</h1><p class="lead">{e(lead)}</p></header><nav class="toc">{toc}</nav>{secs}{tail}'
-    ld = [{"@context": "https://schema.org", "@type": "MedicalWebPage", "name": title, "description": desc, "url": U + url, "inLanguage": "zh-CN" if lang == "cn" else "zh-Hant", "datePublished": D, "dateModified": D, "lastReviewed": D, "publisher": {"@type": "Organization", "name": "JapanMed AI｜Bunto Co., Ltd.", "url": U + "/"}},
+    ld = [{"@context": "https://schema.org", "@type": "MedicalWebPage", "name": title, "description": desc, "url": U + url, "inLanguage": "zh-CN" if lang == "cn" else "zh-Hant", "datePublished": D, "dateModified": SEASON.REVIEWED, "lastReviewed": SEASON.REVIEWED, "publisher": {"@type": "Organization", "name": "JapanMed AI｜Bunto Co., Ltd.", "url": U + "/"}},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": faq}]
     crumb = [("/" if lang == "cn" else "/zh-hant/", T("首页")), (url, T("慢病问题导航"))]
     return url, shell(lang, url, alt, title, desc, crumb, body, ld)
@@ -115,6 +159,12 @@ def chronic(lang):
 def L(lang, u):
     """Traditional pages link to the /zh-hant/guide/NNN/ twin of a drug page (built by scripts/build_hant_twins.py)."""
     return "/zh-hant" + u if lang == "ht" and re.fullmatch(r"/guide/\d{3}/", u or "") else u
+
+DN_JS = ("<style>.dnsearch{margin:14px 0;padding:12px 14px;border:1px solid #d7e6f2;border-radius:12px;background:#fbfdff}.dnsearch input{padding:8px 10px;border:1px solid #c7d7ea;border-radius:8px;font-size:16px;width:min(100%,360px)}#dncount{color:#5b6b7a;font-size:14px}</style>"
+         "<script>(function(){function go(){var q=document.getElementById('dnq');if(!q)return;var rows=document.querySelectorAll('tr[data-k]'),c=document.getElementById('dncount'),no=document.getElementById('dnnone');"
+         "q.addEventListener('input',function(){var v=q.value.trim().toLowerCase().replace(/\\s+/g,''),n=0;rows.forEach(function(r){var s=!v||r.getAttribute('data-k').indexOf(v)>-1;r.hidden=!s;if(s)n++});"
+         "document.querySelectorAll('h2.dnarea').forEach(function(h){var tb=h.nextElementSibling,vis=tb&&tb.querySelector('tr[data-k]:not([hidden])');h.hidden=!vis;if(tb)tb.hidden=!vis});"
+         "c.textContent=v?n+' / '+rows.length:'';no.hidden=!(v&&n===0)})}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go()})();</script>")
 
 def names(lang):
     T = (lambda s: s) if lang == "cn" else tw
@@ -132,15 +182,22 @@ def names(lang):
         for r in sorted((r for r in rows if r["area"] == a), key=lambda r: (not r["page"], r["en"].lower())):
             name = f'<a href="{L(lang, r["url"])}"><b>{e(r["jp"])}</b></a>' if r["page"] else f'<b>{e(r["jp"])}</b>'
             cnh = e(T(r["cn"])) + ("" if lang == "ht" or r["cn"] == "—" else "<br><small>" + e(tw(r["cn"])) + "</small>")
+            al = ALIASES.get(r["url"])
+            if al: cnh += "<br><small>" + e(T(al[1])) + "</small>"
+            dk = " ".join(dict.fromkeys([r["jp"], r["en"], r["cn"], tw(r["cn"]), r["use"], tw(r["use"]), al[0] if al else ""])).lower().replace(" ", "")
             det = f'<a href="{L(lang, r["url"])}">{e(T("查看"))} →</a>' if r["page"] else f'<span class="soon">{e(T("整理中"))}</span>'
-            tr += f'<tr id="{r["id"]}"><td>{name}</td><td>{e(r["en"])}</td><td>{cnh}</td><td>{e(T(r["use"]))}</td><td>{e(T(r["feat"]))}</td><td>{det}</td></tr>'
-        secs += f'<h2 id="a{i}">{e(T(a))}</h2><div class="tbl"><table><thead><tr>' + "".join(f"<th>{c}</th>" for c in cols) + f'</tr></thead><tbody>{tr}</tbody></table></div>'
-    lead = T("同一种药在日本、中国和欧美往往名字不同，中文译名也常常不统一。这张表按疾病领域整理日本常用、具有日本特色的药品，以及在日本已经批准的跨国药企热销药：日文商品名、英文通用名和中文名一一对照，并注明日本原研或日本全球首批等特点。带链接的药品已有详细说明页，其余正在陆续整理。汉方药的名称与津村编号见“日本医生最常开的50种汉方”。")
+            tr += f'<tr id="{r["id"]}" data-k="{e(dk)}"><td>{name}</td><td>{e(r["en"])}</td><td>{cnh}</td><td>{e(T(r["use"]))}</td><td>{e(T(r["feat"]))}</td><td>{det}</td></tr>'
+        secs += f'<h2 id="a{i}" class="dnarea">{e(T(a))}</h2><div class="tbl"><table><thead><tr>' + "".join(f"<th>{c}</th>" for c in cols) + f'</tr></thead><tbody>{tr}</tbody></table></div>'
+    lead = T("同一种药在日本、中国和欧美往往名字不同，中文译名也常常不统一。这张表按疾病领域整理日本常用、具有日本特色的药品，以及在日本已经批准的跨国药企热销药：日文商品名、英文通用名和中文名一一对照，并注明日本原研或日本全球首批等特点。表中每一款药都有详细说明页，点击日文商品名即可查看；可以用下面的搜索框按日文名、英文通用名或中文名查找。日本医疗用汉方另见“日本医疗用汉方148方一览”。")
     body = (f'<header><span class="kicker">DRUG NAME INDEX</span><h1>{e(title)}</h1><p class="lead">{e(lead)}</p></header>'
+            + f'<p class="kampoTip"><b>{e(T("日本医疗用汉方另设专区："))}</b><a href="{"/kampo/formulas/" if lang == "cn" else "/kampo/zh-tw/formulas/"}">{e(T("148方一览（按症状查找，每方一篇）"))} →</a></p>'
+            + f'<div class="dnsearch" role="search"><label for="dnq">{e(T("查找药品："))}</label><input id="dnq" type="search" placeholder="{e(T("例如：タケキャブ、Vonoprazan、伏诺拉生、沃克"))}" autocomplete="off"> <span id="dncount" aria-live="polite"></span>'
+              f'<p id="dnnone" hidden>{e(T("没有找到。可以换成日文名或英文通用名再试；汉方药请查看"))}<a href="{"/kampo/formulas/" if lang == "cn" else "/kampo/zh-tw/formulas/"}">{e(T("日本医疗用汉方148方一览"))}</a>{e(T("。"))}</p></div>'
+              + DN_JS +
             f'<nav class="toc">{toc}</nav><section class="panel">{secs}'
             f'<p><small>{e(T("中文名仅为常见译名，以各国药监部门的正式名称为准。“—”表示尚无统一中文译名。“日本特色”一栏只写可以核实的原研企业或日本首批信息。注射剂、抗癌药和医院专用药须在医疗机构由医生使用。"))}</small></p></section>'
-            f'<section class="panel"><h2>{e(T("对药品还有疑问？"))}</h2><p>{e(T("不同国家和地区的批准情况、处方规则和入境携带规定都不一样。想进一步了解某款药在日本的使用情况，可以添加微信 Japanyao111 或发邮件至 wenteng33333@gmail.com，简单说明所在国家或地区和医生的诊断。抗癌药和注射剂需要在医疗机构使用，如果正在考虑到日本治疗，可以先了解"))}<a href="/second-opinion/">{e(T("日本专家二次会诊"))}</a>{e(T("。本站只提供药品信息，不在线销售药品，也不标示价格。"))}</p></section>'
-            f'<section class="panel"><h2>{e(T("相关导航"))}</h2><ul><li><a href="/chronic/">{e(T("慢病问题导航"))}</a></li><li><a href="/medicines/japan-specific/">{e(T("日本特色药一览"))}</a></li><li><a href="/medicines/japan-pediatric/">{e(T("日本儿童常用药30款"))}</a></li><li><a href="/kampo/080/">{e(T("日本医生最常开的50种汉方"))}</a></li><li><a href="/medicines/036/">{e(T("同一成分有多个商品名，怎么确认是不是同一种药？"))}</a></li></ul></section>')
+            f'<section class="panel"><h2>{e(T("对药品还有疑问？"))}</h2><p>{e(T("不同国家和地区的批准情况、处方规则和入境携带规定都不一样。想进一步了解某款药在日本的使用情况，可以添加微信 Japanyao111 或发邮件至 wenteng33333@gmail.com，简单说明所在国家或地区和想了解的公开资料。初次联系不需要提供诊断、病历或身份证件。抗癌药和注射剂需要在医疗机构使用，如果正在考虑到日本治疗，可以先了解"))}<a href="/second-opinion/">{e(T("日本专家二次会诊"))}</a>{e(T("。本站只提供药品信息，不在线销售药品，也不标示价格。"))}</p></section>'
+            f'<section class="panel"><h2>{e(T("相关导航"))}</h2><ul><li><a href="/chronic/">{e(T("慢病问题导航"))}</a></li><li><a href="/medicines/japan-specific/">{e(T("日本特色药一览"))}</a></li><li><a href="/medicines/japan-pediatric/">{e(T("日本儿童常用药30款"))}</a></li><li><a href="{"/kampo/formulas/" if lang == "cn" else "/kampo/zh-tw/formulas/"}">{e(T("日本医疗用汉方148方一览"))}</a></li><li><a href="/kampo/080/">{e(T("日本医生最常开的50种汉方"))}</a></li><li><a href="/medicines/036/">{e(T("同一成分有多个商品名，怎么确认是不是同一种药？"))}</a></li></ul></section>')
     items = [{"@type": "ListItem", "position": i + 1, "url": (U + L(lang, r["url"])) if r["page"] else f'{U}{url}#{r["id"]}', "item": {"@type": "Drug", "name": r["jp"], "nonProprietaryName": r["en"], "alternateName": [x for x in dict.fromkeys([r["cn"], tw(r["cn"])]) if x and x != "—"], "url": (U + L(lang, r["url"])) if r["page"] else f'{U}{url}#{r["id"]}'}} for i, r in enumerate(rows)]
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "description": desc, "url": U + url, "inLanguage": "zh-CN" if lang == "cn" else "zh-Hant", "datePublished": D, "dateModified": D, "mainEntity": {"@type": "ItemList", "numberOfItems": len(rows), "itemListElement": items}}]
     crumb = [("/" if lang == "cn" else "/zh-hant/", T("首页")), ("/medicines/" if lang == "cn" else "/zh-hant/japan-specific-medicines/", T("日本新药与新疗法") if lang == "cn" else "日本特色藥"), (url, T("日本药品名称对照表"))]
@@ -158,20 +215,29 @@ def home_block(lang):
     T = (lambda s: s) if lang == "cn" else tw
     P = {"cn": ("/medicines/drug-names/", "/chronic/", "/medicines/japan-specific/", "/medicines/japan-pediatric/"),
          "ht": ("/zh-hant/drug-names/", "/zh-hant/chronic/", "/zh-hant/japan-specific-medicines/", "/zh-hant/japan-pediatric-medicines/")}[lang]
-    lis = ""
+    lis = ""; shown = 0
     for r in all_rows():
+        if r["url"] in CONTROLLED: continue  # 受控药品不在首页推荐
+        shown += 1
         cn, jp, en, use = r["cn"], r["jp"], r["en"], r["use"]
         u = L(lang, r["url"]) if r["page"] else P[0] + "#" + r["id"]
-        k = " ".join(dict.fromkeys([jp, en, cn, tw(cn), use, tw(use)])).lower()
+        al = ALIASES.get(r["url"])
+        k = " ".join(dict.fromkeys([jp, en, cn, tw(cn), use, tw(use), al[0] if al else ""])).lower()
         sub = en + ("" if cn == "—" else " · " + T(cn))
         lis += (f'<li data-k="{e(k)}"><a href="{u}" data-jmai-track="home_drug" data-jmai-id="home_drug_{re.sub(r"[^A-Za-z0-9]+", "_", u).strip("_")}" data-jmai-position="home">'
                 f'<b>{e(jp)}</b><span>{e(sub)}</span></a></li>')
+    kb = "/kampo/formulas/" if lang == "cn" else "/kampo/zh-tw/formulas/"
+    kl = "".join(f'<li data-k="{e(" ".join(dict.fromkeys([m["cn"], tw(m["cn"]), m["jp"], m["id"].lower()])).lower())}" hidden><a href="{kb}{m["slug"]}/" data-jmai-track="home_kampo" data-jmai-id="home_kampo_{m["slug"].replace("-", "_")}" data-jmai-position="home">'
+                 f'<b>{e(T(m["cn"]))}</b><span>{e(m["jp"])} · {e(T("日本医疗用汉方"))}</span></a></li>' for m in kampo_rows())
     js = ("<script>(function(){var q=document.getElementById('drugq'),l=document.getElementById('druglist'),n=document.getElementById('drugnone');if(!q||!l)return;"
-          "var it=l.children;q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),c=0;for(var i=0;i<it.length;i++){var s=!v||it[i].getAttribute('data-k').indexOf(v)>-1;"
-          "it[i].hidden=!s;if(s)c++}n.hidden=c>0})})();</script>")
-    return (HS + f'<div class="drugbox" id="drug-lookup" role="search" aria-labelledby="drug-title"><div class="sheethd"><h2 id="drug-title">{T("查日本药品")}</h2><span class="count">{N} {T("款")}</span></div>'
+          "var it=l.children,kl=document.getElementById('kampolist'),kh=document.getElementById('kampohd'),kt=kl?kl.children:[];"
+          "q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),c=0,k=0;for(var i=0;i<it.length;i++){var s=!v||it[i].getAttribute('data-k').indexOf(v)>-1;"
+          "it[i].hidden=!s;if(s)c++}var kw=/^(汉方|漢方|kampo|かんぽう)$/.test(v);for(var j=0;j<kt.length;j++){var ks=!!v&&(kw||kt[j].getAttribute('data-k').indexOf(v)>-1)&&k<8;kt[j].hidden=!ks;if(ks)k++}"
+          "if(kh)kh.hidden=!(v&&(k>0||kw));n.hidden=c>0||k>0||kw})})();</script>")
+    return (HS + f'<div class="drugbox" id="drug-lookup" role="search" aria-labelledby="drug-title"><div class="sheethd"><h2 id="drug-title">{T("查日本药品")}</h2><span class="count">{shown} {T("款")}</span></div>'
             f'<div class="dq"><label for="drugq">{T("输入日文名、英文通用名或中文名")}</label><input id="drugq" type="search" placeholder="{e(T("例如：マンジャロ、Tirzepatide、替尔泊肽"))}" autocomplete="off"></div>'
-            f'<ul class="druglist" id="druglist">{lis}</ul><p class="dnone" id="drugnone" hidden>{e(T("没有找到这款药。可以先看慢病问题导航，或通过微信、邮件咨询。"))}</p>'
+            f'<ul class="druglist" id="druglist">{lis}</ul><div id="kampohd" hidden><p class="dnone"><b>{e(T("日本汉方"))}</b> · <a href="{kb}">{e(T("148方一览"))} →</a></p><ul class="druglist" id="kampolist">{kl}</ul></div>'
+            f'<p class="dnone" id="drugnone" hidden>{e(T("没有找到。可以换成日文名或英文通用名再试，或查看完整药名对照表；汉方药请查看日本医疗用汉方148方一览。"))}</p>'
             f'<p class="drugchips"><a href="{P[1]}">{T("慢病问题导航")}</a><a href="{P[2]}">{T("日本特色药")}</a><a href="{P[3]}">{T("儿童常用药30款")}</a><a href="/kampo/080/">{T("常用汉方50种")}</a></p>'
             f'<div class="sheetft"><p>{e(T("本站只提供药品信息，不在线销售药品，也不标示价格。"))}</p><a class="btn small" href="{P[0]}">{T("完整药名对照表")}</a></div></div>' + js + HE)
 for lang, hp in (("cn", "index.html"), ("ht", "zh-hant/index.html")):

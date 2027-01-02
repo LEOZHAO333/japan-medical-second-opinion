@@ -1,8 +1,7 @@
 # 一次性批量通知名单（workflow_dispatch mode=batch）。只会发送同时在 indexnow-approved-urls.txt 和 sitemap 中、且与线上一致的网址。
-# 2026-12-29：新指南 /guide/426/–430/ 与指南索引（Founder 2026-12-29 同意推送）。
+# 2027-01-02 第3批：卫生动态跟进新指南 431–433 及繁体 431，另含指南索引（Founder 2027-01-02 同意推送）。
+https://www.japanmedai.com/guide/431/
+https://www.japanmedai.com/guide/432/
+https://www.japanmedai.com/guide/433/
+https://www.japanmedai.com/zh-hant/guide/431/
 https://www.japanmedai.com/guide/
-https://www.japanmedai.com/guide/426/
-https://www.japanmedai.com/guide/427/
-https://www.japanmedai.com/guide/428/
-https://www.japanmedai.com/guide/429/
-https://www.japanmedai.com/guide/430/
