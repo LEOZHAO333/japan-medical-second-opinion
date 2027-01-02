@@ -51,3 +51,24 @@ def carry(out_path, html_):  # noqa: F811  (extends the back-link carry with the
         return html_
     m = _HRX.search(cur)
     return insert_head(html_, m.group(0)) if m else html_
+
+
+KSTART, KEND = "<!--kampo-formula:start-->", "<!--kampo-formula:end-->"  # written by build_kampo_formulas.py
+_KRX = re.compile(re.escape(KSTART) + ".*?" + re.escape(KEND), re.S)
+_carry_hreflang = carry
+
+
+def carry(out_path, html_):  # noqa: F811  (also keeps the Kampo 148 back-link block)
+    html_ = _carry_hreflang(out_path, html_)
+    try:
+        cur = out_path.read_text(encoding="utf-8")
+    except FileNotFoundError:
+        return html_
+    m = _KRX.search(cur)
+    if not m or KSTART in html_:
+        return html_
+    for a in ('<section class="evidencePanel drugConsult">', "</article>", "</main>"):
+        i = html_.find(a)
+        if i > 0:
+            return html_[:i] + m.group(0) + html_[i:]
+    return html_

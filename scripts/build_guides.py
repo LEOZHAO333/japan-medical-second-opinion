@@ -9,7 +9,7 @@ verified date present, no internal/workflow words, related links resolve to repo
 import html, json, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from expert_opinion_module import module_html
-from drug_consult_module import consult_html
+from drug_consult_module import consult_html, CONTROLLED, controlled_html
 import pillar_links  # keeps pillar back-links
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 SITE = "https://www.japanmedai.com"
@@ -129,7 +129,7 @@ def render(meta, body):
          body_html(body),
          '<section class="faq"><h2>常见问题</h2>' + "".join("<h3>" + e(f["q"]) + "</h3><p>" + e(f["a"]) + "</p>" for f in meta["faqs"]) + "</section>",
          '<section class="evidencePanel"><h2>参考资料</h2><ul>' + "".join(f'<li><a href="{e(s["url"])}" target="_blank" rel="noopener">{e(s["label"])}</a></li>' for s in meta["sources"]) + f'</ul><p>资料核对日期：{meta["verified"]}。医院流程与费用可能调整，申请前请以各机构最新公开信息为准。</p></section>',
-         (consult_html("drug", gid) if is_drug else ""),
+         (controlled_html(f"/guide/{gid}/") if f"/guide/{gid}/" in CONTROLLED else consult_html("drug", gid) if is_drug else ""),
          module_html(),
          '<section class="decisionPath"><h2>延伸阅读</h2><div class="relatedGrid">' + "".join(f'<a href="{e(r["url"])}">{e(r["text"])} →</a>' for r in meta["related"]) + '<a href="/second-opinion/">了解日本癌症第二意见服务 →</a></div></section>',
          ('<p class="small">本文首发于“德川在東京”知乎专栏，官网版补充了来源核对与常见问题。本页为医学信息教育，不替代医生诊断、处方或治疗决定；不承诺任何医疗机构接诊。</p>' if meta.get("zhihu_url") else '<p class="small">本文为JapanMedAI原创医学科普。内容基于公开医学与监管资料，不替代医生诊断、处方或治疗决定，也不承诺任何医疗机构接诊。</p>'),
