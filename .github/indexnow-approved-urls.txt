@@ -1484,6 +1484,12 @@ https://www.japanmedai.com/guide/423/
 https://www.japanmedai.com/guide/424/
 # 2026-12-28 Founder 同意通知 Bing：新指南 /guide/425/（日本儿科常用儿童剂型药名单）
 https://www.japanmedai.com/guide/425/
+# 2026-12-29 Founder 同意通知 Bing：新指南 /guide/426/–/guide/430/（TEPOXX、肾性贫血、DMD新药、氨溴索戈谢病、Enzomenib）
+https://www.japanmedai.com/guide/426/
+https://www.japanmedai.com/guide/427/
+https://www.japanmedai.com/guide/428/
+https://www.japanmedai.com/guide/429/
+https://www.japanmedai.com/guide/430/
 # 2027-01-02 日本医疗用汉方148方档案（简繁，Founder 同意推送）
 https://www.japanmedai.com/kampo/formulas/
 https://www.japanmedai.com/kampo/formulas/jp-009/
