@@ -190,6 +190,7 @@ def names(lang):
         secs += f'<h2 id="a{i}" class="dnarea">{e(T(a))}</h2><div class="tbl"><table><thead><tr>' + "".join(f"<th>{c}</th>" for c in cols) + f'</tr></thead><tbody>{tr}</tbody></table></div>'
     lead = T("同一种药在日本、中国和欧美往往名字不同，中文译名也常常不统一。这张表按疾病领域整理日本常用、具有日本特色的药品，以及在日本已经批准的跨国药企热销药：日文商品名、英文通用名和中文名一一对照，并注明日本原研或日本全球首批等特点。表中每一款药都有详细说明页，点击日文商品名即可查看；可以用下面的搜索框按日文名、英文通用名或中文名查找。日本医疗用汉方另见“日本医疗用汉方148方一览”。")
     body = (f'<header><span class="kicker">DRUG NAME INDEX</span><h1>{e(title)}</h1><p class="lead">{e(lead)}</p></header>'
+            + f'<p class="kampoTip"><b>{e(T("日本医疗用汉方另设专区："))}</b><a href="{"/kampo/formulas/" if lang == "cn" else "/kampo/zh-tw/formulas/"}">{e(T("148方一览（按症状查找，每方一篇）"))} →</a></p>'
             + f'<div class="dnsearch" role="search"><label for="dnq">{e(T("查找药品："))}</label><input id="dnq" type="search" placeholder="{e(T("例如：タケキャブ、Vonoprazan、伏诺拉生、沃克"))}" autocomplete="off"> <span id="dncount" aria-live="polite"></span>'
               f'<p id="dnnone" hidden>{e(T("没有找到。可以换成日文名或英文通用名再试；汉方药请查看"))}<a href="{"/kampo/formulas/" if lang == "cn" else "/kampo/zh-tw/formulas/"}">{e(T("日本医疗用汉方148方一览"))}</a>{e(T("。"))}</p></div>'
               + DN_JS +

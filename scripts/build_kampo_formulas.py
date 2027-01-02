@@ -280,13 +280,13 @@ def main():
         rel = u.strip("/") + "/index.html"
         edits[rel] = marker_sync((ROOT / rel).read_text(encoding="utf-8"), "kampo-formula", backlink_block(u, ms), anchor_before_footer_modules)
     # /kampo/ entry block
-    entry = ('<section class="section kampoFormulaEntry"><div class="wrap"><span class="kicker">KAMPO 148</span><h2>日本医疗用汉方148方档案</h2>'
-             '<p>日本医保收载的148个医疗用汉方，每方一篇档案：适应证、生药组成、禁忌与重大不良反应，按感冒、胃肠、便秘、排尿、女性、失眠、疼痛、皮肤等症状分类查找。</p>'
-             f'<div class="priorityLinks"><a href="{LIST}">148方一览</a>' + "".join(f'<a href="{LIST}#{k2}">{n}</a>' for k2, n in GROUPS[:8]) + '</div></div></section>')
+    entry = ('<section class="evidencePanel kampoFormulaEntry"><h2>日本医疗用汉方148方档案</h2>'
+             '<p>日本医保收载的148个医疗用汉方，每方一篇档案：适应证、生药组成、禁忌与重大不良反应。按症状查找：</p>'
+             f'<p><a class="btn" href="{LIST}">进入148方一览 →</a></p><div class="topicGrid">' + "".join(f'<a class="topicPill" href="{LIST}#{k2}">{n}</a>' for k2, n in GROUPS) + '</div></section>')
     k = (ROOT / "kampo/index.html").read_text(encoding="utf-8")
     def after_header(t, full):
-        i = t.find('<section class="section hubQa">')
-        assert i > 0, "kampo/index.html: no hubQa anchor"
+        i = t.find("<!--pillar-callout:start-->")  # 2027-01-02 Leo：148方放在汉方首页最上面（标题和导语之后）
+        assert i > 0, "kampo/index.html: no pillar-callout anchor"
         return t[:i] + full + t[i:]
     edits["kampo/index.html"] = marker_sync(k, "kampo-formula", entry, after_header)
     # sitemap
